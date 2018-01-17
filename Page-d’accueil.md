@@ -1,4 +1,4 @@
-# Bienvenue sur la page Wiki d'ESGALE!
+# Bienvenue sur le Wiki
 
 
 <p align="center">

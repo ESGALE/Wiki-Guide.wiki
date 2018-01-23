@@ -6,4 +6,4 @@
 
 * [Introduction](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki)
 
-* [Contrainte et facteur facilitant] (https://github.com/ESGALE/Wiki-Guide/wiki/Contraintes-et-facteurs-facilitants)
+* [Contrainte et facteur facilitant](https://github.com/ESGALE/Wiki-Guide/wiki/Contraintes-et-facteurs-facilitants)

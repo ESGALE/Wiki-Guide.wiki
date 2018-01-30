@@ -8,4 +8,4 @@
 
 * [Contrainte et facteur facilitant](https://github.com/ESGALE/Wiki-Guide/wiki/Contraintes-et-facteurs-facilitants)
 
-* [Les méthodes] (https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)
+* [Les méthodes](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)

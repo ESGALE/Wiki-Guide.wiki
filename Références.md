@@ -4,6 +4,8 @@
 # AHP
 * Malczewski, J., Rinner, C. (2015) Multicriteria Decision Analysis in Geographic Information Science. Springer, New York, 331 p.
 
+* [Saaty, T. (1990)](Saaty, T. (1990) How to make a decision: The Analytic Hierarchy Process. European Journal of Operational Research, 48: 9-26) How to make a decision: The Analytic Hierarchy Process. European Journal of Operational Research, 48: 9-26
+
 # Contrainte et facteurs facilitants
 
 > Est-ce que les projet APP des dernières années sont disponibles sur internet

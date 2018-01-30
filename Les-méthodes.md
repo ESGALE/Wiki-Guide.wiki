@@ -14,4 +14,7 @@ AHP pour _Analytic Hierarchy Process_ est une méthode de comparaison par paires
 ## Vérification de la cohérence du poids des critères
 * Insertion du tableau RCI
 
-# Promethee
+# PROMETHEE
+La méthode PROMETHEE est une méthode de surclassement et de comparaisons par paires. 
+
+# ELECTRE

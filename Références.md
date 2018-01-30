@@ -1,0 +1,1 @@
+* Malczewski, J., Rinner, C. (2015) Multicriteria Decision Analysis in Geographic Information Science. Springer, New York, 331 p.

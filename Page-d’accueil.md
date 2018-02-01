@@ -7,6 +7,7 @@
 
 ***
 > Ajouter de la documentation sur les MNT
+
 > Ajouter un lexique dans le Wiki (À chaque fois qu'on met une Abréviation (AHP, MNT...) l'utilisateur peut cliquer sur le mot et sa l'apporte sur la page de lexique)
 
 Ce Wiki présente les grandes étapes à suivre afin d'établir de futurs sites de sentiers pédestres potentiels à l'intérieur d'une zone d'étude prédéfinis. Pour ce faire, plusieurs outils géomatiques vont être mis à contribution, dont l'utilisation d'un Modèle Numérique de Terrain (MNT) provenant de données collectées par _Light Detection and Ranging_ (LiDAR) et des analyses multicritères comme les méthodes _Analytic Hierarchy Process_ et ÉLimination et Choix Traduisant la RÉalité (ELECTRE) TRI pour la pondération et le classement de nos éléments importants pour la mise en place de sentiers. 

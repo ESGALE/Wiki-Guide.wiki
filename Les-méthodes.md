@@ -1,5 +1,9 @@
 > Faire le lien entre les contraintes et FF et les méthodes à venir.
 
+
+# Détermination des critères
+
+
 Une fois que  les critères ont été déterminé comme vu à la page des [Contraintes et Facteurs Facilitants](https://github.com/ESGALE/Wiki-Guide/wiki/Contraintes-et-facteurs-facilitants), il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 

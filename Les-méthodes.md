@@ -39,7 +39,7 @@ AHP pour _Analytic Hierarchy Process_ est une méthode de comparaison par paires
 
 ## Évaluation de chacun des critères
 * Insertion de la matrice originale
-![](https://image.ibb.co/focM9R/g31.png)
+![](https://image.ibb.co/h6unZR/g33.png)
 * Insertion de la matrice des priorités
 * Insertion de la matrice originale complété
 

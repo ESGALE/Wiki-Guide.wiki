@@ -3,7 +3,7 @@
 
 # Détermination des critères
 
-# Contraintes
+## Contraintes
 ### Projet Hereford
 Réserve naturelle   
 Flore   
@@ -17,7 +17,7 @@ Ligne HQ
 
 
 
-# Facteurs facilitants
+## Facteurs facilitants
 ### Projet Hereford
 **Classe de drainage**   
 1. Bien drainé (RsGL, Glr, M, Bl, Dg)

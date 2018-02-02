@@ -38,8 +38,13 @@ AHP pour _Analytic Hierarchy Process_ est une méthode de comparaison par paires
 > Une fois la description globale écrite, il faut expliquer comment faire pour l'utiliser
 
 ## Évaluation de chacun des critères
+Dès que les critères pour atteindre l'objectif ont été choisit, il faut leur attribuer un poids. Ce poids va être déterminé en réalisant une comparaison par paire (critère 1 vs critère 2). Tout d'abord, il faut créer la matrice originale qui consiste à insérer les critères dans un tableau comme l'image ci-dessous.
 * Insertion de la matrice originale
-![](https://image.ibb.co/h6unZR/g33.png)
+![](https://image.ibb.co/h6unZR/g33.png)   
+> Matrice originale
+Dans cette exemple, neuf critères ont été choisit pour déterminer les meilleurs zones de sentiers pédestres.   
+Une fois la matrice originale complétée, il faut définir les priorités pour chacun des critères. Afin de rendre cette tâche plus facile, il existe une matrice des priorités indiquant le degré d'importance qu'un critère peut avoir face d'un autre **(Glavez et al., 2015 ; Caillet, 2003 ; Turcksin et al., 2011)**
+
 * Insertion de la matrice des priorités
 * Insertion de la matrice originale complété
 

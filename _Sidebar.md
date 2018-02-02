@@ -6,8 +6,6 @@
 
 * [Introduction](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki)
 
-* [Contraintes et facteurs facilitants](https://github.com/ESGALE/Wiki-Guide/wiki/Contraintes-et-facteurs-facilitants)
-
 * [Les méthodes](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)
 
 * [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/wiki/Exercices)

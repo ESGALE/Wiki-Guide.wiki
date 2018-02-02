@@ -14,3 +14,5 @@
 
 * [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)
 
+* [Lexique](https://github.com/ESGALE/Wiki-Guide/wiki/Lexique)
+

@@ -1,1 +1,0 @@
-Page de test pour les images.

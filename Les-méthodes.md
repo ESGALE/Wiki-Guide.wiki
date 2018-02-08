@@ -25,6 +25,17 @@
 * Proximité d'un point d'intérêt
 * Proximité d'un cours d'eau permanent
 
+## Pour notre APP, voici la liste des critères retenues;
+**Orientation** de la pente avec le MNT. Versant nord = moins bon.   
+**Drainage:** Vérification de la carte de l'IRDA avec les codes Cansis. Vérification avec la carte des dépôts de surfaces.   
+**Pente:** Pente directionnel. Lieux d'intérêts.   
+**Cours d'eau:** Contraintes: Zone inondable (10m et moins). Lieux d'intérêt si près (11m et plus).     
+**Érosion:** Principe de USLE.   
+**Habitats des espèces vulnérables:** Mettre une zone tampon de X mètre.
+
+
+
+
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 

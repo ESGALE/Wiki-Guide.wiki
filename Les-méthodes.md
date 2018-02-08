@@ -25,14 +25,19 @@
 * Proximité d'un point d'intérêt
 * Proximité d'un cours d'eau permanent
 
-## Pour notre APP, voici la liste des critères retenues;
-**Orientation** de la pente avec le MNT. Versant nord = moins bon.   
-**Drainage:** Vérification de la carte de l'IRDA avec les codes Cansis. Vérification avec la carte des dépôts de surfaces.   
+## Pour notre APP, voici la liste des critères retenus;
+**Orientation** du versant avec le MNT. Versant nord = moins bon.   
+**Drainage:** Vérification de la carte de l'IRDA avec les codes Cansis. Vérification avec la carte des dépôts de surfaces. Carte écoforestière 4e inventaire.   
 **Pente:** Pente directionnel. Lieux d'intérêts.   
 **Cours d'eau:** Contraintes: Zone inondable (10m et moins). Lieux d'intérêt si près (11m et plus).     
 **Érosion:** Principe de USLE.   
-**Habitats des espèces vulnérables:** Mettre une zone tampon de X mètre.
+**Habitats des espèces vulnérables:** Contrainte. Mettre une zone tampon de X mètre.   
+**Aménagement anthropique:** Contrainte. Mettre une zone tampon de X mètre.   
+**Type de végétation:** Visite de multiples types. Attrait.   
+**Milieu humide:** zone tampon de x mètres.   
+**Lac:** Contrainte totale    
 
+**Gravière:** Trouver une façon de spotter les places où il y aurait des gravières. Relevé terrain.   
 
 
 

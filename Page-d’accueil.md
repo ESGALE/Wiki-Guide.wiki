@@ -1,5 +1,4 @@
 # Comment bien établir des sentiers pédestres à l'aide d'outil géomatique
-[asda](https://github.com/ESGALE/Wiki-Guide/wiki/Page-d%E2%80%99accueil)
 
 <p align="center">
 <img src="https://image.ibb.co/iDjs2R/PageWiki.png">

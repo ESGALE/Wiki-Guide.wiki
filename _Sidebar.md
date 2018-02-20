@@ -2,8 +2,6 @@
 
 * [Page d'accueil](https://github.com/ESGALE/Wiki-Guide/wiki)
 
-* [Table des matières](https://github.com/ESGALE/Wiki-Guide/wiki/Table-des-mati%C3%A8res)
-
 * [Introduction](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki)
 
 * [Les méthodes](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)

@@ -1,8 +1,8 @@
 ![](https://image.ibb.co/dBMiqn/Untitled_Diagram.png)
 
-#Données
+# Données
 ***
-##Drainage
+## Drainage
 Pour le classes de drainage
 On vérifie ce que l'IRDA offre en format KML https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/   
 Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   

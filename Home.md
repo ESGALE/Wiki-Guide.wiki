@@ -22,7 +22,7 @@ Le but d'utiliser des outils géomatiques pour l'élaboration de sentiers pédes
   4. [Electre](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#electre)
   5. [Analyse des graphs](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#analyse-des-graphs)
 * Exercices pratiques
-  1. [Téléchargement]()
+  1. [Téléchargement](https://github.com/ESGALE/Wiki-Guide/releases)
 * L'outil QGIS
-  1. [Téléchargement]()
+  1. [Téléchargement](https://github.com/ESGALE/Wiki-Guide/releases)
 * [Référence](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)

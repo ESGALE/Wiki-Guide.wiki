@@ -13,6 +13,12 @@
 * Ligne HQ
 
 ## Facteurs facilitants
+Pour le classes de drainage
+On vérifie ce que l'IRDA offre en format KML   
+Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   
+De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières. 
+
+
 * **Classe de drainage**   
 1. Bien drainé (RsGL, Glr, M, Bl, Dg)
 2. Imparfait drainé (Ca, Wo)

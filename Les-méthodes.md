@@ -1,37 +1,11 @@
 ![](https://image.ibb.co/dBMiqn/Untitled_Diagram.png)
 
-
-
-## Contraintes
-* Réserve naturelle   
-* Flore   
-* Salamandres   
-* Milieux humides   
-* Ruisseaux   
-* Espèces menacées (Herpétofaune)   
-* Ail des bois   
-* Ligne HQ
-
 ## Facteurs facilitants
-Pour le classes de drainage
-On vérifie ce que l'IRDA offre en format KML   
-Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   
-De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières. 
+> Pour le classes de drainage
+> On vérifie ce que l'IRDA offre en format KML https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/   
+> Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   
+> De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières. 
 
-
-* **Classe de drainage**   
-1. Bien drainé (RsGL, Glr, M, Bl, Dg)
-2. Imparfait drainé (Ca, Wo)
-3. Très mal drainé (Mare)   
-
-* **Pente**
-1. Favorable
-2. Forte
-3. Extrême
-4. Non favorable   
-
-* Proximité d'un point d'intérêt
-* Proximité d'un cours d'eau permanent
 
 # Détermination des critères
 

@@ -9,12 +9,12 @@ Par la suite, on regarde dans la charte les types de drainage: https://www.irda.
 De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières.   
 
 ## Écoforestière
-Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: ftp://ftp.mffp.gouv.qc.ca/Public/DGIF_Diffusion/Foret/DONNEES_FOR_ECO_SUD/Cartes_ecoforestieres_perturbations/     
+Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici:      
 Le document explicatif peut être retrouvé ici: https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf   
 
 ## Dépôt de surface
-Les données des dépôts de surface peuvent être téléchargée ici: ftp://ftp.mffp.gouv.qc.ca/Public/DGIF_Diffusion/Foret/DONNEES_FOR_ECO_SUD/Depots_surface/   
-Le document explicatif des codes peut être retrouvé ici:https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf   
+Les données des dépôts de surface peuvent être téléchargée ici:   
+Le document explicatif des codes peut être retrouvé ici: https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf   
 
 # Détermination des critères
 

@@ -8,6 +8,8 @@ On vérifie ce que l'IRDA offre en format KML https://www.irda.qc.ca/fr/outils-e
 Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   
 De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières. ftp://ftp.mffp.gouv.qc.ca/Public/DGIF_Diffusion/Foret/DONNEES_FOR_ECO_SUD/Cartes_ecoforestieres_perturbations/   
 
+## Écoforestière
+Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: ftp://ftp.mffp.gouv.qc.ca/Public/DGIF_Diffusion/Foret/DONNEES_FOR_ECO_SUD/Cartes_ecoforestieres_perturbations/   
 
 # Détermination des critères
 

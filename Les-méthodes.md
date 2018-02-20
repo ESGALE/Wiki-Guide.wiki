@@ -1,10 +1,12 @@
 ![](https://image.ibb.co/dBMiqn/Untitled_Diagram.png)
 
-## Facteurs facilitants
-> Pour le classes de drainage
-> On vérifie ce que l'IRDA offre en format KML https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/   
-> Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   
-> De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières. ftp://ftp.mffp.gouv.qc.ca/Public/DGIF_Diffusion/Foret/DONNEES_FOR_ECO_SUD/Cartes_ecoforestieres_perturbations/   
+#Données
+***
+##Drainage
+Pour le classes de drainage
+On vérifie ce que l'IRDA offre en format KML https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/   
+Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   
+De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières. ftp://ftp.mffp.gouv.qc.ca/Public/DGIF_Diffusion/Foret/DONNEES_FOR_ECO_SUD/Cartes_ecoforestieres_perturbations/   
 
 
 # Détermination des critères

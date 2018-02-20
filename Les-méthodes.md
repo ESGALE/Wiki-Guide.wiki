@@ -1,4 +1,6 @@
-# Détermination des critères
+![](https://image.ibb.co/dBMiqn/Untitled_Diagram.png)
+
+
 
 ## Contraintes
 * Réserve naturelle   
@@ -24,6 +26,8 @@
 
 * Proximité d'un point d'intérêt
 * Proximité d'un cours d'eau permanent
+
+# Détermination des critères
 
 ## Pour notre APP, voici la liste des critères retenus;
 **Orientation** du versant avec le MNT. Versant nord = moins bon.   

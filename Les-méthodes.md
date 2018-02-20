@@ -9,10 +9,12 @@ Par la suite, on regarde dans la charte les types de drainage: https://www.irda.
 De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières.   
 
 ## Écoforestière
+La carte écoforestière permet d'avoir accès à plein de donnée intéressante pour l'élaboration d'un sentier.
 Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici:      
 Le document explicatif peut être retrouvé ici: https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf   
 
 ## Dépôt de surface
+Les informations de dépôts de surface peuvent provenir de deux sources gratuites. La première est dans les cartes écoforestières. La deuxième provient de cartes de dépôts de surface sur le FTP du MFFP. Les résultats obtenus sont semblables à ce qui se retrouvaient dans la carte écoforestière. Veuillez comparer vos données et prenez la source qui est le plus détaillé pour votre territoire.
 Les données des dépôts de surface peuvent être téléchargée ici:   
 Le document explicatif des codes peut être retrouvé ici: https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf   
 

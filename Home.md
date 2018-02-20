@@ -15,6 +15,7 @@ Le but d'utiliser des outils géomatiques pour l'élaboration de sentiers pédes
 
 * [Introduction du Wiki](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki)
 * [Méthodes](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)
+  1. [Les données](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#donn%C3%A9es)   
   1. [Détermination des critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#d%C3%A9termination-des-crit%C3%A8res)
   2. [AHP](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#ahp)
   3. [Promethee](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#promethee)

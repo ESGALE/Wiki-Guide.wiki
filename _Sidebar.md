@@ -6,8 +6,6 @@
 
 * [Méthodologie](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)
 
-* [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/wiki/Exercices)
-
 * [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)
 
 * [Lexique](https://github.com/ESGALE/Wiki-Guide/wiki/Lexique)

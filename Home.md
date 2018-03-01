@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://image.ibb.co/hD1A8H/Image_Page_accueil_Wiki.png">
+<img src="https://image.ibb.co/jvf3tH/Image_Acceuil_Wiki.png">
 </p>
 
 ***

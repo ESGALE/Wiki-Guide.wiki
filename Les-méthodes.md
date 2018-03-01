@@ -1,5 +1,7 @@
 ![](https://image.ibb.co/dBMiqn/Untitled_Diagram.png)
 
+Sur cette page, les méthodes pour arriver à l'objectif seront vues étapes par étapes. 
+
 La méthodologie choisie comporte cinq étapes principales qui suivent un ordre logique. La première étape consiste donc à la préparation des couches spatiales, car c’est avec ces dernières que nous allons effectuer nos analyses. Il est important d’avoir les données les plus à jour pour votre site d'étude. Ensuite, il faut déterminer les critères avec des facteurs facilitants et des contraintes pour élaborer les meilleurs options d’aménagement. Après vient la détermination du poids pour chaque critère car chacun n’est pas égal dans l’importance. Ce qui nous amène à l’étape de la détermination des sentiers potentiels avec les analyses multicritères pour nous conduire enfin à la création des produits finaux ainsi que de leur validation. En ce qui concerne la troisième étape, elle est divisée en deux sous-étapes. La première sous étape consiste à utiliser la méthode AHP afin de pondérer les critères. La deuxième sous étape réside à créer une carte de potentialité.
 
 `Insérer l'image du schéma méthodologique` 

@@ -1,6 +1,6 @@
 ![](https://image.ibb.co/b96ziH/Image_Methodologie_Wiki.png)
 
-Sur cette page, les méthodes pour arriver à l'objectif seront vues étapes par étapes. 
+Sur cette page, les méthodes pour arriver à l'objectif seront vues étapes par étapes.   
 
 La méthodologie choisie comporte cinq étapes principales qui suivent un ordre logique. La première étape consiste donc à la préparation des couches spatiales, car c’est avec ces dernières que nous allons effectuer nos analyses. Il est important d’avoir les données les plus à jour pour votre site d'étude. Ensuite, il faut déterminer les critères avec des facteurs facilitants et des contraintes pour élaborer les meilleurs options d’aménagement. Après vient la détermination du poids pour chaque critère car ils n'ont pas tous une importance égale. Ce qui nous amène à l’étape de la détermination des sentiers potentiels avec les analyses multicritères pour nous conduire finalement à la création des produits finaux ainsi que de leur validation. En ce qui concerne la troisième étape, elle est divisée en deux sous-étapes. La première sous étape consiste à utiliser la méthode AHP afin de pondérer les critères. La deuxième sous étape réside à créer une carte de potentialité.
 
@@ -12,6 +12,7 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## Drainage
+Il est possible de déterminer les types de drainage qui se trouvent sur le site d'étude avec des données à références spatiales. Toutefois, dépendamment de l'emplacement du site d'étude, ce ne seront pas les mêmes données qui seront utilisées. En effet, l'IRDA propose des données très détaillées pour le drainage dans des sites agricoles. Cependant, en milieu forestier, les codes inclus dans les attributs des cartes écoforestière du 4e inventaire seront plus précis. 
 Pour le classes de drainage
 On vérifie ce que l'IRDA offre en format KML https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/   
 Par la suite, on regarde dans la charte les types de drainage: https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf   

@@ -15,9 +15,11 @@ Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il fa
 Il est possible de déterminer les types de drainage qui se trouvent sur le site d'étude avec des données à références spatiales. Toutefois, dépendamment de l'emplacement du site d'étude, ce ne seront pas les mêmes données qui seront utilisées. En effet, l'IRDA propose des données très détaillées pour le drainage dans des sites agricoles. Cependant, en milieu forestier, les codes inclus dans les attributs des cartes écoforestière du 4e inventaire seront plus précis.    
 ### Téléchargement des données
 **IRDA**   
-On vérifie ce que l'IRDA offre pour le site d'étude. Pour ce faire, il faut téléchargée les données à l'adresse suivante:  [Téléchargement](https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/)   
-Le document expliquant les données se télécharge à l'adresse suivante : [Téléchargement](https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf)   
-De plus, si les codes ne sont pas très précis (comme dans notre cas) il faut vérifier les codes de drainage dans les cartes écoforestières.   
+* On vérifie ce que l'IRDA offre pour le site d'étude. Les données vectorielles de l'IRDA sont payantes. Cependant, les données matricielles sont disponibles gratuitement. Pour ce faire, il faut téléchargée les données en format KML à l'adresse suivante:  [Téléchargement](https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/)   
+* Le document expliquant les données se télécharge à l'adresse suivante : [Téléchargement](https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf)    
+
+**Écoforestière**
+* Si les codes de l'IRDA n'offre pas une classification précise pour votre site d'étude, il faut alors se pencher sur les données présente dans la carte écoforestière. Les données peuvent être téléchargées à cette adresse. [Téléchargement](Ajouter l'adresse de la carte écoforestière).   
 
 ## Écoforestière
 La carte écoforestière permet d'avoir accès à plein de donnée intéressante pour l'élaboration d'un sentier.

@@ -1,4 +1,4 @@
-![](https://image.ibb.co/dBMiqn/Untitled_Diagram.png)
+![](https://image.ibb.co/b96ziH/Image_Methodologie_Wiki.png)
 
 Sur cette page, les méthodes pour arriver à l'objectif seront vues étapes par étapes. 
 

@@ -74,16 +74,40 @@ Dès que les critères pour atteindre l'objectif ont été choisit, il faut leur
 Dans cette exemple, neuf critères ont été choisit pour déterminer les meilleurs zones de sentiers pédestres.   
 Une fois la matrice originale complétée, il faut définir les priorités pour chacun des critères. Afin de rendre cette tâche plus facile, il existe une matrice des priorités indiquant le degré d'importance qu'un critère peut avoir face d'un autre **(Glavez et al., 2015 ; Caillet, 2003 ; Turcksin et al., 2011)**
 
-* Insertion de la matrice des priorités
-* Insertion de la matrice originale complété
+> Insertion de la matrice des priorités
+
+Avec l’aide de ce tableau, il est maintenant plus facile de faire la comparaison entre les paires. Pour ce faire, la matrice originale doit être complétée. 
+
+> Insertion de la matrice originale complété
+
+Cette matrice sert à évaluer les critères entre eux, qui servira à leur donner un poids pondéré. Cette matrice se remplit en comparant les critères dans les rangées avec les critères dans les colonnes. Afin de bien cerner la façon de procéder, voici quelques exemples. 
+* Comparons le sol bien drainé (rangée) avec le sol bien drainé (colonne). Comme on peut le voir dans la matrice originale complété, leur importance est égale, car il s’agit du même critère. Il en est de même pour l’entièreté de la diagonale.
+* Si l’on compare le sol bien drainé (rangée) avec le sol mal drainé (colonne), une valeur de trois a été appliquée, car il faut accorder plus d’importance à un sol bien drainé qu’à un sol mal drainé.
+*  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale. Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, le sol mal drainé (rangée) face au sol bien drainé (colonne) est un tiers, car le contraire a été évalué à trois. Pour que cette matrice soit complète, il ne reste plus qu’à faire le total des colonnes.
 
 ## Normalisation du poids des critères
-* Insertion de la matrice normalisée
+Cette matrice a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.
+> Insertion de la matrice normalisée
+
+* Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) (1 / 6,41=0,16).
+* Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 +0,22 +0,17 +0,12 +0,19 +0,15 +0,17+, 023 +0,17=1,56). 
+*  Par la suite, le **nombre de critères** doit être inscrit au tableau. Dans ce cas-ci, neuf critères sont présents, donc un neuvième doit être inscrit à l’entièreté de la colonne.
 
 ## Vérification de la cohérence du poids des critères
+Par la suite, c’est à cette étape-ci que le poids réel de chaque critère est obtenu. 
+*  Pour ce faire, une multiplication de la **somme des rangées** par le **nombre de critères** doit être faite. Par exemple, pour le sol bien drainé, le poids est calculé ainsi (1,56 × 0,11). 
 * Insertion du tableau RCI
 
+
+
+
+
 > Pour AHP, est-ce que je montre des sites internet qui font cette méthode presque automatiquement comme vu l'an passé?
+
+
+
+
+
 
 # Création de la matrice de potentialité
 

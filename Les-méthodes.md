@@ -14,6 +14,8 @@ Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il fa
 ## Drainage
 Ce que signifie le drainage: Le temps que prend l'eau pour pénétrer dans le sol. Plus ce temps est long, plus le drainage est mauvais. De nombreux paramètres conditionne le drainage. En effet, la topographie joue un rôle important car selon (l'orientation et l'inclinaison de la pente) car plus la pente est abrupte, moins le drainage va être possible. (Thé glacé) tandis qu'avec une pente faible, le drainage sera plus facile. De plus, un versant nord
 
+`In general, for the northern hemisphere, south-facing slopes receive more sunlight and become more xeric and warmer, supporting drought-resistant vegetation and less conducive for tree growth, while north-facing slopes retain moisture and are cold and humid, supporting moisture-loving plants. https://www.sciencedirect.com/science/article/pii/S0140196315001378 
+
 Il est possible de déterminer les types de drainage qui se trouvent sur le site d'étude avec des données à références spatiales. Toutefois, dépendamment de l'emplacement du site d'étude, ce ne seront pas les mêmes données qui seront utilisées. En effet, l'IRDA propose des données très détaillées pour le drainage dans des sites agricoles. Cependant, en milieu forestier, les codes inclus dans les attributs des cartes écoforestière du 4e inventaire seront plus précis.    
 ### Téléchargement des données
 **IRDA**   

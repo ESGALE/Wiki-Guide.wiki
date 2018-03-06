@@ -12,6 +12,8 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## Drainage
+Ce que signifie le drainage: Le temps que prend l'eau pour pénétrer dans le sol. Plus ce temps est long, plus le drainage est mauvais. De nombreux paramètres conditionne le drainage. En effet, la topographie joue un rôle important car selon (l'orientation et l'inclinaison de la pente) car plus la pente est abrupte, moins le drainage va être possible. (Thé glacé) tandis qu'avec une pente faible, le drainage sera plus facile. De plus, un versant nord
+
 Il est possible de déterminer les types de drainage qui se trouvent sur le site d'étude avec des données à références spatiales. Toutefois, dépendamment de l'emplacement du site d'étude, ce ne seront pas les mêmes données qui seront utilisées. En effet, l'IRDA propose des données très détaillées pour le drainage dans des sites agricoles. Cependant, en milieu forestier, les codes inclus dans les attributs des cartes écoforestière du 4e inventaire seront plus précis.    
 ### Téléchargement des données
 **IRDA**   

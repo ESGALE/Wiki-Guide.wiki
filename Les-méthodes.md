@@ -8,7 +8,7 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 
 
 
-# Données et pré-traitement
+# Prétraitement des données et choix des critères
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## Drainage

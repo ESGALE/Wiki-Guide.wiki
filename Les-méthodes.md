@@ -102,6 +102,23 @@ Une fois la matrice originale complétée, il faut définir les priorités pour 
 * Pour 40 et plus `“Slope” <= 1085 Donne “Slope1085” | “Slope1085” - “Slope40” Donne “Slope40_1085”`
 * Mettre la valeur des trois Raster résultants avec la valeur que AHP donne
 
+## Méthode pour le drainage
+1. Intégrer la donnée écoforestière   
+`Selon la carte écoforestière, la valeur “CL_DRAI” correspond au drainage.`
+2. Ajuster les classes de drainage
+`Les codes 0-1 signifie un bon drainage = 1   
+Les codes 2-3-4 signifie un drainage correcte = 2   
+Les codes 5-6 signifie un drainage mauvais = 3   
+Les codes 9 siginifie de la présence d’eau`   
+* Créer un nouveau champs Drain dans la table attributaire (nombre entier)
+3. Faire une donnée matricielle avec la donnée vecteur
+* Polygon vers raster avec le nouveau champs Drain (Threshold de 3000)
+4. Raster Calculator
+* Pour les valeurs à enlever `RasterForet <= 0 OR RasterForet => 9 Donne RF0to9`
+* Pour les valeurs de drainage bon `RasterForet = 1 Donne RF1`
+* Pour les valeurs de drainage mésique `RasterForet = 2 Donne RF2`
+* Pour les valeurs de drainage mauvais `RasterForet = 3 Donne RF3`   
+Mettre la valeur des Raster résultants avec la valeur que AHP donne
 
 
 

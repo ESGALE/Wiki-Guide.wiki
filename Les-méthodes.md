@@ -85,6 +85,26 @@ Une fois la matrice originale complétée, il faut définir les priorités pour 
 
 > Pour AHP, est-ce que je montre des sites internet qui font cette méthode presque automatiquement comme vu l'an passé?
 
+# Création de la matrice de potentialité
+
+## Méthode pour la pente en pourcentage
+1. Intégrer le MNT dans QGIS
+2. Avec l’outil R.Slope.Aspect
+* Mettre en pourcentage
+* Cocher seulement le traitement Slope
+`Donne le raster “Slope”`   
+`INSÉRER UNE IMAGE DE LA FENÊTRE DES MANIPULATIONS DE QGIS`
+3. Raster Calculator
+* Pour 0 à 3%
+`“Slope” <= 3 Donne “Slope3”`
+* Pour 4 à 40% `“Slope” <= 40 Donne “Slope40”`
+* “Slope40” - “Slope3” `Donne “Slope3_40”`
+* Pour 40 et plus `“Slope” <= 1085 Donne “Slope1085” | “Slope1085” - “Slope40” Donne “Slope40_1085”`
+* Mettre la valeur des trois Raster résultants avec la valeur que AHP donne
+
+
+
+
 # PROMETHEE
 > Faire une description de la méthode
 

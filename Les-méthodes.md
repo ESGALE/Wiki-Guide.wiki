@@ -121,13 +121,15 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 ## Méthode pour le drainage
 1. Intégrer la donnée écoforestière   
 `Selon la carte écoforestière, la valeur “CL_DRAI” correspond au drainage.`
-2. Ajuster les classes de drainage   
+2. Ajuster les classes de drainage    
+* Créer un nouveau champs Drain dans la table attributaire (nombre entier).   
+* Mettre dans le champs Drain les valeurs suivantes:   
 `Les codes 0-1 signifie un bon drainage = 1`    
-`Les codes 2-3-4 signifie un drainage correcte = 2`   
-`Les codes 5-6 signifie un drainage mauvais = 3`   
-`Les codes 9 siginifie de la présence d’eau`   
-* Créer un nouveau champs Drain dans la table attributaire (nombre entier)
-3. Faire une donnée matricielle avec la donnée vecteur
+`Les codes 2-3-4 signifie un drainage correcte = 2`    
+`Les codes 5-6 signifie un drainage mauvais = 3`    
+`Le code 9 signifie de la présence d’eau = p`   
+
+3. Faire une donnée matricielle avec la donnée vectorielle   
 * Polygon vers raster avec le nouveau champs Drain (Threshold de 3000)
 4. Raster Calculator
 * Pour les valeurs à enlever `RasterForet => 9 Donne RF9`

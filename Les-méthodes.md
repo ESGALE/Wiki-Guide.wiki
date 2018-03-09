@@ -117,6 +117,9 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 * “Slope40” - “Slope3” `Donne “Slope3_40”`
 * Pour 40 et plus `“Slope” <= 1085 Donne “Slope1085” | “Slope1085” - “Slope40” Donne “Slope40_1085”`
 5. `Mettre la valeur des trois Raster résultants avec la valeur que AHP donne
+* Pour Slope3 `Slope3 * ValeurAHP`   
+* Pour Slope3_40 `Slope3_40 * ValeurAHP`   
+* Pour Slope40_1085 `Slope40_1085 * ValeurAHP`   
 
 ## Méthode pour le drainage
 1. Intégrer la donnée écoforestière   
@@ -130,11 +133,15 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 3. Faire une donnée matricielle avec la donnée vecteur
 * Polygon vers raster avec le nouveau champs Drain (Threshold de 3000)
 4. Raster Calculator
-* Pour les valeurs à enlever `RasterForet <= 0 OR RasterForet => 9 Donne RF0to9`
+* Pour les valeurs à enlever `RasterForet => 9 Donne RF9`
 * Pour les valeurs de drainage bon `RasterForet = 1 Donne RF1`
 * Pour les valeurs de drainage mésique `RasterForet = 2 Donne RF2`
 * Pour les valeurs de drainage mauvais `RasterForet = 3 Donne RF3`   
 5. Mettre la valeur des Raster résultants avec la valeur que AHP donne
+* Pour le raster RF1 `RF1 * ValeurAHP`
+* Pour le raster RF2 `RF2 * ValeurAHP`
+* Pour le raster RF3 `RF3 * ValeurAHP`
+* Pour le raster RF9 `RF9 * ValeurAHP`
 
 
 

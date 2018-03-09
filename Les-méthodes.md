@@ -32,7 +32,7 @@ Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.
 
 ## Dépôt de surface
 Les informations de dépôts de surface peuvent provenir de deux sources gratuites. La première est dans les cartes écoforestières. La deuxième provient de cartes de dépôts de surface sur le FTP du MFFP. Les résultats obtenus sont semblables à ce qui se retrouvaient dans la carte écoforestière. Veuillez comparer vos données et prenez la source qui est le plus détaillé pour votre territoire.
-Les données des dépôts de surface peuvent être téléchargée ici:   
+Les données des dépôts de surface peuvent être téléchargée ici:   [Téléchargement](Ajouter l'adresse des dépôts de surface).   
 Le document explicatif des codes peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
 ## Pentes
@@ -42,22 +42,7 @@ Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséd
 Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. [Téléchargement](https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995)
 
 
-# Détermination des critères
-
-## Pour notre APP, voici la liste des critères retenus;
-**Orientation** du versant avec le MNT. Versant nord = moins bon.   
-**Drainage:** Vérification de la carte de l'IRDA avec les codes Cansis. Vérification avec la carte des dépôts de surfaces. Carte écoforestière 4e inventaire.   
-**Pente:** Pente directionnel. Lieux d'intérêts.   
-**Cours d'eau:** Contraintes: Zone inondable (10m et moins). Lieux d'intérêt si près (11m et plus).     
-**Érosion:** Principe de USLE.   
-**Habitats des espèces vulnérables:** Contrainte. Mettre une zone tampon de X mètre.   
-**Aménagement anthropique:** Contrainte. Mettre une zone tampon de X mètre.   
-**Type de végétation:** Visite de multiples types. Attrait.   
-**Milieu humide:** zone tampon de x mètres.   
-**Lac:** Contrainte totale    
-
-**Gravière:** Trouver une façon de spotter les places où il y aurait des gravières. Relevé terrain.   
-
+***
 
 
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.

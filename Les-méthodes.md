@@ -28,18 +28,18 @@ Il est possible de déterminer les types de drainage qui se trouvent sur le site
 ## Peuplements forestiers
 La carte écoforestière permet d'avoir accès à plein de donnée intéressante pour l'élaboration d'un sentier.
 Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: [Téléchargement](Ajouter l'adresse de la carte écoforestière).      
-Le document explicatif peut être retrouvé ici: https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf   
+Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
 ## Dépôt de surface
 Les informations de dépôts de surface peuvent provenir de deux sources gratuites. La première est dans les cartes écoforestières. La deuxième provient de cartes de dépôts de surface sur le FTP du MFFP. Les résultats obtenus sont semblables à ce qui se retrouvaient dans la carte écoforestière. Veuillez comparer vos données et prenez la source qui est le plus détaillé pour votre territoire.
 Les données des dépôts de surface peuvent être téléchargée ici:   
-Le document explicatif des codes peut être retrouvé ici: https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf   
+Le document explicatif des codes peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
 ## Pentes
-[Téléchargement](Ajouter l'adresse du MNT).
 Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits. Voici les sources principales avec une description de la donnée.   
-* Canada Ouvert
-Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. (Téléchargement)[https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995]
+
+**Canada Ouvert**   
+Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. [Téléchargement](https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995)
 
 
 # Détermination des critères

@@ -51,11 +51,8 @@ Une fois que les critères ont été déterminé, il faut maintenant les pondér
 
 
 # AHP
-> Faire une description de la méthode
-
 AHP pour _Analytic Hierarchy Process_ est une méthode de comparaison par paires. Cela permet donc de cibler les critères qui ont une plus grande importance pour l'objectif ([Saaty, 1990](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)). Afin d'appliquer cette méthode de comparaison par paires, il faut suivre trois étapes ([Malczewski et Rinner, 2015](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)).
 
-> Une fois la description globale écrite, il faut expliquer comment faire pour l'utiliser
 
 ## Évaluation de chacun des critères
 Dès que les critères pour atteindre l'objectif ont été choisit, il faut leur attribuer un poids. Ce poids va être déterminé en réalisant une comparaison par paire (critère 1 vs critère 2). Tout d'abord, il faut créer la matrice originale qui consiste à insérer les critères dans un tableau comme l'image ci-dessous.
@@ -138,10 +135,10 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 * Pour les valeurs de drainage mésique `RasterForet = 2 Donne RF2`
 * Pour les valeurs de drainage mauvais `RasterForet = 3 Donne RF3`   
 5. Mettre la valeur des Raster résultants avec la valeur que AHP donne
-* Pour le raster RF1 `RF1 * ValeurAHP`
-* Pour le raster RF2 `RF2 * ValeurAHP`
-* Pour le raster RF3 `RF3 * ValeurAHP`
-* Pour le raster RF9 `RF9 * ValeurAHP`
+* Pour le raster RF1 `RF1 * ValeurAHP`   
+* Pour le raster RF2 `RF2 * ValeurAHP`   
+* Pour le raster RF3 `RF3 * ValeurAHP`   
+* Pour le raster RF9 `RF9 * ValeurAHP`    
 
 
 

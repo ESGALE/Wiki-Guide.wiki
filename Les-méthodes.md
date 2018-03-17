@@ -6,7 +6,7 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 
 ## Schéma méthodologique
 
-![](https://image.ibb.co/gC1D0H/Sch_ma2018v1.jpg)
+![](https://image.ibb.co/inyCUc/Sch_ma2018v2.jpg)
 
 
 

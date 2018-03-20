@@ -10,10 +10,10 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 
 
 
-# Prétraitement des données et choix des critères
+# 1. Prétraitement des données et choix des critères
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
-## Drainage
+## 1.1Drainage
 Ce que signifie le drainage: Le temps que prend l'eau pour pénétrer dans le sol. Plus ce temps est long, plus le drainage est mauvais. De nombreux paramètres conditionne le drainage. En effet, la topographie joue un rôle important car selon (l'orientation et l'inclinaison de la pente) car plus la pente est abrupte, moins le drainage va être possible. (Thé glacé) tandis qu'avec une pente faible, le drainage sera plus facile. De plus, un versant nord
 
 `In general, for the northern hemisphere, south-facing slopes receive more sunlight and become more xeric and warmer, supporting drought-resistant vegetation and less conducive for tree growth, while north-facing slopes retain moisture and are cold and humid, supporting moisture-loving plants. https://www.sciencedirect.com/science/article/pii/S0140196315001378` 
@@ -27,7 +27,7 @@ Il est possible de déterminer les types de drainage qui se trouvent sur le site
 **Écoforestière**
 * Si les codes de l'IRDA n'offre pas une classification précise pour votre site d'étude, il faut alors se pencher sur les données présente dans la carte écoforestière. Les données peuvent être téléchargées à cette adresse. [Téléchargement](Ajouter l'adresse de la carte écoforestière).   
 
-## Peuplements forestiers
+## 1.2 Peuplements forestiers
 La carte écoforestière permet d'avoir accès à plein de donnée intéressante pour l'élaboration d'un sentier.
 Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: [Téléchargement](Ajouter l'adresse de la carte écoforestière).      
 Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
@@ -37,7 +37,7 @@ Les informations de dépôts de surface peuvent provenir de deux sources gratuit
 Les données des dépôts de surface peuvent être téléchargée ici:   [Téléchargement](Ajouter l'adresse des dépôts de surface).   
 Le document explicatif des codes peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
-## Pentes
+## 1.3 Pentes
 Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits. Voici les sources principales avec une description de la donnée.   
 
 **Canada Ouvert**   

@@ -13,5 +13,9 @@ Tout d'abord, il faut ouvrir l'outil "RasterCalculator"
 **Étape pour la classe 1**    
 Il faut écrire ce code afin de créer le raster des pentes entre 0 et 3% : `"Slope" <= 3`   où "Slope" est votre raster de pente créé à la deuxième étape.   
 Cela crée votre raster "Slope3"   
-Afin de créer le raster entre 41 et 60%, il faut écrire ce code: `"Slope" > 40 AND "Slope" <= 60`
+Afin de créer le raster entre 41 et 60%, il faut écrire ce code: `"Slope" > 40 AND "Slope" <= 60`    
+Cela crée votre raster "Slope40_60"   
+**Étape pour les classes 2 et 3**   
+Faire la même logique que pour la classe 1 afin d'avoir en votre possession les différents raster.   
 
+4. Bla bla bla

@@ -110,11 +110,17 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 `Donne le raster “Slope”`   
 > INSÉRER UNE IMAGE DE LA FENÊTRE DES MANIPULATIONS DE QGIS
 3. Raster Calculator
-* Pour 0 à 3%
-`“Slope” <= 3 Donne “Slope3”`
-* Pour 4 à 40% `“Slope” <= 40 Donne “Slope40”`
-* “Slope40” - “Slope3” `Donne “Slope3_40”`
-* Pour 40 et plus `“Slope” <= 1085 Donne “Slope1085” | “Slope1085” - “Slope40” Donne “Slope40_1085”`
+* Pour 0 à 3%   
+   `"Slope" <= 3`  
+   Donne "Slope3"   
+* Pour 4 à 40%   
+  `“Slope” > 3 AND "Slope" <= 40`   
+  Donne "Slope40"   
+* Pour 40 à 60%   
+  `“Slope” > 40 AND "Slope" <= 60`    
+   Donne "Slope40_60"   
+* Pour 60% et plus   
+  "Slope" > 60   
 5. `Mettre la valeur des trois Raster résultants avec la valeur que AHP donne
 * Pour Slope3 `Slope3 * ValeurAHP`   
 * Pour Slope3_40 `Slope3_40 * ValeurAHP`   

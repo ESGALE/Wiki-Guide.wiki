@@ -120,11 +120,16 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
   `“Slope” > 40 AND "Slope" <= 60`    
    Donne "Slope40_60"   
 * Pour 60% et plus   
-  "Slope" > 60   
+  `"Slope" > 60`   
+   Donne "Slope60" 
 5. `Mettre la valeur des trois Raster résultants avec la valeur que AHP donne
-* Pour Slope3 `Slope3 * ValeurAHP`   
-* Pour Slope3_40 `Slope3_40 * ValeurAHP`   
-* Pour Slope40_1085 `Slope40_1085 * ValeurAHP`   
+* Pour 0 à 3% et 40 à 60%   
+  `Slope3 * ValeurAHP`    
+  `Slope40_60 * ValeurAHP`   
+* Pour 4 à 40%   
+  `Slope40 * ValeurAHP`    
+* Pour 60% et plus   
+  `Slope60 * -90"` 
 
 ## Méthode pour le drainage
 1. Intégrer la donnée écoforestière   

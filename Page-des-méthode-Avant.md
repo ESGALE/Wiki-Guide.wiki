@@ -159,7 +159,10 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 La méthode PROMETHEE est une méthode de surclassement et de comparaisons par paires. Une notion importante de cette méthode est de pouvoir utiliser différents types d'unités de mesure quantitatives et qualitatives sans devoir unifier un quelconque code.
 
 # ELECTRE
+bla bla bla   
 
 # Analyse des Graphs
+bla bla bla   
+***
 
 [Page précédente](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki) --- [Revenir en haut de la page](https://github.com/ESGALE/Wiki-Guide/wiki/Page-des-m%C3%A9thode-Avant) --- [Page suivante](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)

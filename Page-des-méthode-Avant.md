@@ -162,4 +162,4 @@ La méthode PROMETHEE est une méthode de surclassement et de comparaisons par p
 
 # Analyse des Graphs
 
-[Page précédente](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki) --- revenir en haut de la page --- [Page suivante](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)
+[Page précédente](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki) --- [Revenir en haut de la page](https://github.com/ESGALE/Wiki-Guide/wiki/Page-des-m%C3%A9thode-Avant) --- [Page suivante](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)

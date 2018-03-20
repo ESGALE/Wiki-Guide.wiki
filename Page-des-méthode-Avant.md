@@ -161,3 +161,5 @@ La méthode PROMETHEE est une méthode de surclassement et de comparaisons par p
 # ELECTRE
 
 # Analyse des Graphs
+
+Page précédente --- revenir en haut de la page --- Page suivante

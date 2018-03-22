@@ -51,11 +51,13 @@ Une fois que les critères ont été déterminé, il faut maintenant les pondér
 
 
 
-# 3. AHP
+# 3. Modèle de potnetialité
+
+## 3.1 AHP
 AHP pour _Analytic Hierarchy Process_ est une méthode de comparaison par paires. Cela permet donc de cibler les critères qui ont une plus grande importance pour l'objectif ([Saaty, 1990](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)). Afin d'appliquer cette méthode de comparaison par paires, il faut suivre trois étapes ([Malczewski et Rinner, 2015](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)).
 
 
-## 3.1 Évaluation de chacun des critères
+### 3.1.1 Évaluation de chacun des critères
 Dès que les critères pour atteindre l'objectif ont été choisit, il faut leur attribuer un poids. Ce poids va être déterminé en réalisant une comparaison par paire (critère 1 vs critère 2). Tout d'abord, il faut créer la matrice originale qui consiste à insérer les critères dans un tableau comme l'image ci-dessous.
 * Insertion de la matrice originale
 ![](https://image.ibb.co/h6unZR/g33.png)   
@@ -75,7 +77,7 @@ Cette matrice sert à évaluer les critères entre eux, qui servira à leur donn
 * Si l’on compare le sol bien drainé (rangée) avec le sol mal drainé (colonne), une valeur de trois a été appliquée, car il faut accorder plus d’importance à un sol bien drainé qu’à un sol mal drainé.
 *  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale. Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, le sol mal drainé (rangée) face au sol bien drainé (colonne) est un tiers, car le contraire a été évalué à trois. Pour que cette matrice soit complète, il ne reste plus qu’à faire le total des colonnes.
 
-## 3.2 Normalisation du poids des critères
+### 3.1.2 Normalisation du poids des critères
 Cette matrice a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.
 > Insertion de la matrice normalisée
 
@@ -83,7 +85,7 @@ Cette matrice a pour objectif de déterminer le poids réel des critères défin
 * Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 +0,22 +0,17 +0,12 +0,19 +0,15 +0,17+, 023 +0,17=1,56). 
 *  Par la suite, le **nombre de critères** doit être inscrit au tableau. Dans ce cas-ci, neuf critères sont présents, donc un neuvième doit être inscrit à l’entièreté de la colonne.
 
-## 3.3 Vérification de la cohérence du poids des critères
+### 3.1.3 Vérification de la cohérence du poids des critères
 Par la suite, c’est à cette étape-ci que le poids réel de chaque critère est obtenu. 
 *  Pour ce faire, une multiplication de la **somme des rangées** par le **nombre de critères** doit être faite. Par exemple, pour le sol bien drainé, le poids est calculé ainsi (1,56 × 0,11). 
 * Insertion du tableau RCI
@@ -99,9 +101,9 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 
 
 
-# 3.4 Création de la matrice de potentialité
+## 3.2 Création de la matrice de potentialité
 
-## Méthode pour la pente en pourcentage
+### 3.2.1 Méthode pour la pente en pourcentage
 1. Intégrer le MNT dans QGIS
 2. Avec l’outil R.Slope.Aspect
 * Mettre en pourcentage
@@ -130,7 +132,7 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 * Pour 60% et plus   
   `Slope60 * -90"` 
 
-## Méthode pour le drainage
+### 3.2.2 Méthode pour le drainage
 1. Intégrer la donnée écoforestière   
 `Selon la carte écoforestière, la valeur “CL_DRAI” correspond au drainage.`
 2. Ajuster les classes de drainage    
@@ -155,12 +157,4 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 * Pour le raster RF9 `RF9 * ValeurAHP`    
 
 
-
-# PROMETHEE
-> Faire une description de la méthode
-
-La méthode PROMETHEE est une méthode de surclassement et de comparaisons par paires. Une notion importante de cette méthode est de pouvoir utiliser différents types d'unités de mesure quantitatives et qualitatives sans devoir unifier un quelconque code.
-
-# ELECTRE
-
-# Analyse des Graphs
+# 4. Analyse des Graphs

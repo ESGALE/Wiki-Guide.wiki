@@ -24,4 +24,4 @@ Il faut écrire ce code afin d'y attribuer la valeur AHP: `"Slope3" * 0.05`<br><
 Cela va donc mettre la valeur 0,05 à tous les pixels qui ont une pente qui se situe entre 0 et 3%<br>
 Le même processus doit être fait pour l'ensemble des raster de pente.
 
-**Voilà vous avez maintenant créé vos pentes en pourcentage à l'aide d'un MNT LiDAR, créé des classes de pentes selon vos critères et vous avez attribué la pondération AHP!**
+**Voilà vous avez maintenant créé vos pentes en pourcentage à l'aide d'un MNT LiDAR, créé des classes de pentes selon vos critères et vous leurs avez attribué la pondération AHP!**

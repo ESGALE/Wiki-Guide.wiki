@@ -1,14 +1,11 @@
 
 ***
-
 <p align="center">
 <img src="https://image.ibb.co/jvf3tH/Image_Acceuil_Wiki.png">
 </p>
 
 ***
-
-<p align="center"><font size="6">Bienvenue sur le Wiki</p>
-
+<h1>Bienvenue sur le Wiki!</h1>
 
 Ce Wiki présente les grandes étapes à suivre afin d'établir de futurs sites de sentiers pédestres potentiels à l'intérieur d'une zone d'étude prédéfinie. Pour ce faire, plusieurs outils géomatiques vont être mis à contribution. Il est question ici de l'utilisation d'un Modèle Numérique de Terrain (MNT) provenant de données collectées par LiDAR, d'analyses multicritères par la méthode AHP pour la pondération des critères importants pour la mise en place de sentiers. Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée la version [QGIS](https://www.qgis.org/fr/site/forusers/download.html) 2.18.
 

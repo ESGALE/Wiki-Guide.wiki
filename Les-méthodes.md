@@ -1,18 +1,17 @@
 ![](https://image.ibb.co/b96ziH/Image_Methodologie_Wiki.png)
 
-Sur cette page, les méthodes pour arriver à l'objectif seront vues étapes par étapes.   
-
-La méthodologie choisie comporte cinq étapes principales qui suivent un ordre logique. La **première étape** consiste donc à déterminer les critères pour élaborer des sentiers pédestres. Pour vous aidez, une section références est disponible directement sur ce wiki. La **deuxième étape** sert à la préparation des couches spatiales, car c’est avec ces dernières que nous allons effectuer nos analyses. Il est important d’avoir les données les plus à jour pour votre site d'étude. La **troisième étape** détermine le poids pour chaque critère car ils n'ont pas tous une importance égale. À partir de cette pondération, il sera possible de créer une matrice de potentiel d'aménagement. Ce qui nous amène à **l’étape quatre** qui consiste de relier les points d'intérêt afin de créer des corridors de sentiers potentiels avec un outil de moindre coûts grâce à la matrice de potentialité. Cela nous emmène à **l'étape cinq** pour nous conduire finalement à la création des corridors finaux ainsi que de leur validation. 
+***
+La méthodologie choisie comporte cinq étapes principales qui suivent un ordre logique. La première étape **(1)** consiste donc à déterminer les critères pour élaborer des sentiers pédestres. Pour vous aidez, une section références est disponible directement sur ce wiki. La deuxième étape **(2)** sert à la préparation des couches spatiales, car c’est avec ces dernières que nous allons effectuer nos analyses. Il est important d’avoir les données les plus à jour pour votre site d'étude. La troisième étape **(3)** détermine le poids pour chaque critère car ils n'ont pas tous une importance égale. À partir de cette pondération, il sera possible de créer une matrice de potentiel d'aménagement. Ce qui nous amène à l’étape quatre **(4)** qui consiste de relier les points d'intérêt afin de créer des corridors de sentiers potentiels avec un outil de moindre coûts grâce à la matrice de potentialité. Finalement l'étape cinq **(5)** conduit à la création des corridors finaux ainsi que de leur validation. 
 ## Schéma méthodologique
 
 ![](https://image.ibb.co/inyCUc/Sch_ma2018v2.jpg)
 
 
 
-# 1. Prétraitement des données et choix des critères
+# 2. Prétraitement des données et choix des critères
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
-## 1.1Drainage
+## 2.1 Drainage
 Ce que signifie le drainage: Le temps que prend l'eau pour pénétrer dans le sol. Plus ce temps est long, plus le drainage est mauvais. De nombreux paramètres conditionne le drainage. En effet, la topographie joue un rôle important car selon (l'orientation et l'inclinaison de la pente) car plus la pente est abrupte, moins le drainage va être possible. (Thé glacé) tandis qu'avec une pente faible, le drainage sera plus facile. De plus, un versant nord
 
 `In general, for the northern hemisphere, south-facing slopes receive more sunlight and become more xeric and warmer, supporting drought-resistant vegetation and less conducive for tree growth, while north-facing slopes retain moisture and are cold and humid, supporting moisture-loving plants. https://www.sciencedirect.com/science/article/pii/S0140196315001378` 
@@ -26,36 +25,37 @@ Il est possible de déterminer les types de drainage qui se trouvent sur le site
 **Écoforestière**
 * Si les codes de l'IRDA n'offre pas une classification précise pour votre site d'étude, il faut alors se pencher sur les données présente dans la carte écoforestière. Les données peuvent être téléchargées à cette adresse. [Téléchargement](Ajouter l'adresse de la carte écoforestière).   
 
-## 1.2 Peuplements forestiers
+## 2.2 Peuplements forestiers
 La carte écoforestière permet d'avoir accès à plein de donnée intéressante pour l'élaboration d'un sentier.
 Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: [Téléchargement](Ajouter l'adresse de la carte écoforestière).      
 Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
-## Dépôt de surface
-Les informations de dépôts de surface peuvent provenir de deux sources gratuites. La première est dans les cartes écoforestières. La deuxième provient de cartes de dépôts de surface sur le FTP du MFFP. Les résultats obtenus sont semblables à ce qui se retrouvaient dans la carte écoforestière. Veuillez comparer vos données et prenez la source qui est le plus détaillé pour votre territoire.
+## 2.X Dépôt de surface
+<blockquote>Les informations de dépôts de surface peuvent provenir de deux sources gratuites. La première est dans les cartes écoforestières. La deuxième provient de cartes de dépôts de surface sur le FTP du MFFP. Les résultats obtenus sont semblables à ce qui se retrouvaient dans la carte écoforestière. Veuillez comparer vos données et prenez la source qui est le plus détaillé pour votre territoire.
 Les données des dépôts de surface peuvent être téléchargée ici:   [Téléchargement](Ajouter l'adresse des dépôts de surface).   
-Le document explicatif des codes peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
+Le document explicatif des codes peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)</blockquote>
 
-## 1.3 Pentes
+## 2.3 Pentes
 Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits. Voici les sources principales avec une description de la donnée.   
 
 **Canada Ouvert**   
 Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. [Téléchargement](https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995)
 
 
-***
+## 2.4 Site d'étude
+bla bla bla
 
-
+## 2.5 Uniformiser les données avec la zone d'étude
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 
 
 
-# AHP
+# 3. AHP
 AHP pour _Analytic Hierarchy Process_ est une méthode de comparaison par paires. Cela permet donc de cibler les critères qui ont une plus grande importance pour l'objectif ([Saaty, 1990](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)). Afin d'appliquer cette méthode de comparaison par paires, il faut suivre trois étapes ([Malczewski et Rinner, 2015](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)).
 
 
-## Évaluation de chacun des critères
+## 3.1 Évaluation de chacun des critères
 Dès que les critères pour atteindre l'objectif ont été choisit, il faut leur attribuer un poids. Ce poids va être déterminé en réalisant une comparaison par paire (critère 1 vs critère 2). Tout d'abord, il faut créer la matrice originale qui consiste à insérer les critères dans un tableau comme l'image ci-dessous.
 * Insertion de la matrice originale
 ![](https://image.ibb.co/h6unZR/g33.png)   
@@ -75,7 +75,7 @@ Cette matrice sert à évaluer les critères entre eux, qui servira à leur donn
 * Si l’on compare le sol bien drainé (rangée) avec le sol mal drainé (colonne), une valeur de trois a été appliquée, car il faut accorder plus d’importance à un sol bien drainé qu’à un sol mal drainé.
 *  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale. Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, le sol mal drainé (rangée) face au sol bien drainé (colonne) est un tiers, car le contraire a été évalué à trois. Pour que cette matrice soit complète, il ne reste plus qu’à faire le total des colonnes.
 
-## Normalisation du poids des critères
+## 3.2 Normalisation du poids des critères
 Cette matrice a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.
 > Insertion de la matrice normalisée
 
@@ -83,7 +83,7 @@ Cette matrice a pour objectif de déterminer le poids réel des critères défin
 * Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 +0,22 +0,17 +0,12 +0,19 +0,15 +0,17+, 023 +0,17=1,56). 
 *  Par la suite, le **nombre de critères** doit être inscrit au tableau. Dans ce cas-ci, neuf critères sont présents, donc un neuvième doit être inscrit à l’entièreté de la colonne.
 
-## Vérification de la cohérence du poids des critères
+## 3.3 Vérification de la cohérence du poids des critères
 Par la suite, c’est à cette étape-ci que le poids réel de chaque critère est obtenu. 
 *  Pour ce faire, une multiplication de la **somme des rangées** par le **nombre de critères** doit être faite. Par exemple, pour le sol bien drainé, le poids est calculé ainsi (1,56 × 0,11). 
 * Insertion du tableau RCI
@@ -99,7 +99,7 @@ Par la suite, c’est à cette étape-ci que le poids réel de chaque critère e
 
 
 
-# Création de la matrice de potentialité
+# 3.4 Création de la matrice de potentialité
 
 ## Méthode pour la pente en pourcentage
 1. Intégrer le MNT dans QGIS

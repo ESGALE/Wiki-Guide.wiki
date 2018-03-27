@@ -57,8 +57,9 @@ où <br>
 * `Dans ce cas-ci, le **CI** est égal à 0,074` <br><br>
 
 **RCI** <br>
-Le **RCI** est une valeur constante dans la méthode AHP. Ces valeurs sont représentées dans le tableau suivant. <br>
+Le **RCI** est une valeur constante dans la méthode AHP qui dépend du nombre de critères. Ces valeurs sont représentées dans le tableau suivant. <br>
 ![](https://image.ibb.co/nqWqFS/Tableau_RCI.png) <br>
+> Valeur que peut prendre RCI
 
 Dans ce cas-ci, la valeur de **RCI** est de 1,45. <br><br>
 

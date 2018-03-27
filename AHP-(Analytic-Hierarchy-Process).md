@@ -37,18 +37,31 @@ Le paramètre LamdaMax est un paramètre afin de vérifier la cohérence de la p
 
 # **3.0 Vérification de la cohérence du poids des critères** <br>
 
-Cette étape est cruciale pour s'assurer que les pondérations mises à l'étape 1 sont cohérentes. Il faut donc procéder à une suite de calcul afin de la vérifier. La première étape consiste à calculer la valeur Lamda max qui représente si la pondération est équitable. Cela aurait comme effet de mettre en valeur seulement un certain nombre de critères et non l’ensemble. 
+Cette étape est cruciale pour s'assurer que les pondérations mises à l'étape 1 sont cohérentes. Il faut donc procéder à une suite de calcul afin de la vérifier. La première étape consiste à calculer la valeur **Lambda max** qui représente si la pondération est équitable. S'il s'avère négatif, cela aurait comme effet de mettre en valeur seulement un certain nombre de critères et non l’ensemble. <br>
+* Pour ce faire, il faut multiplier le poids du critère (étape 2) par sa valeur totale dans la **matrice originale** (étape 1). Par exemple, pour le **sol bien drainé**, le résultat est calculé en réalisant cette équation (0,17 × 6,41).<br>
+* La prochaine étape consiste à faire la sommation de l'ensemble de colonne Lambda max (1,11 + 1,17 + 0,93 + 0,89 + 1,00 + 1,06 + 0,89 + 1,30 + 1,24 = 9,59)
 
-La cohérence de la matrice est calculée avec l'équation suivante <br>
+Une fois que la valeur du Lambda max totale est connu, la cohérence de la matrice doit être calculée avec l'équation suivante <br>
 `CR = CI / RCI` <br>
 où <br>
 * CR représente le ratio de cohérence (consistency ratio) <br>
 * CI représente l'indice de cohérence (consistency index) <br>
 * RCI représente l'indice de cohérence aléatoire (random consistency index) <br><br>
 
+**CI** <br>
+Pour calculer le **CI**, il faut utiliser la fonction suivante <br>
+`CI= λmax-n (n-1)` <br>
+où <br>
+* λmax représente Lambda max total qui est déjà calculé <br>
+* n représente le nombre de critère <br>
+* `Dans ce cas-ci, le **CI** est égal à 0,074` <br><br>
+
+**RCI** <br>
+Le **RCI** est une valeur constante dans la méthode AHP. Ces valeurs sont représentées dans le tableau suivant. <br>
+![](https://image.ibb.co/nqWqFS/Tableau_RCI.png) <br>
+
+Dans ce cas-ci, la valeur de **RCI** est de 1,45. <br><br>
+
 **CR** <br>
-
-
-
-
- 
+La valeur du **CR** dans ce cas-ci est 0,051. <br>
+Le but de l'exercice ici est d'avoir une valeur de **CR en bas de 10%, soit en bas de 0,10** qui est la valeur seuil normale pour la méthode AHP. Si le résultat avait été plus grand que 0,10, cela aurait signifié qu’un critère pèse trop dans la pondération. Les étapes 1 à 3 doivent donc être recommencé jusqu'à temps que le CR est en bas de 10%. 

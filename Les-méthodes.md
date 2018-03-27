@@ -33,11 +33,6 @@ La carte écoforestière permet d'avoir accès à plein de donnée intéressante
 Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: [Téléchargement](Ajouter l'adresse de la carte écoforestière).      
 Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
-## 2.X Dépôt de surface
-<blockquote>Les informations de dépôts de surface peuvent provenir de deux sources gratuites. La première est dans les cartes écoforestières. La deuxième provient de cartes de dépôts de surface sur le FTP du MFFP. Les résultats obtenus sont semblables à ce qui se retrouvaient dans la carte écoforestière. Veuillez comparer vos données et prenez la source qui est le plus détaillé pour votre territoire.
-Les données des dépôts de surface peuvent être téléchargée ici:   [Téléchargement](Ajouter l'adresse des dépôts de surface).   
-Le document explicatif des codes peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)</blockquote>
-
 ## 2.3 Pentes
 Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits. Voici les sources principales avec une description de la donnée.   
 
@@ -54,85 +49,18 @@ Une fois que les critères ont été déterminé, il faut maintenant les pondér
 
 
 
-# 3. Modèle de potnetialité
+# 3. Modèle de potentialité
+Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br><br>
 
 ## 3.1 AHP
-AHP pour _Analytic Hierarchy Process_ est une méthode de comparaison par paires. Cela permet donc de cibler les critères qui ont une plus grande importance pour l'objectif ([Saaty, 1990](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)). Afin d'appliquer cette méthode de comparaison par paires, il faut suivre trois étapes ([Malczewski et Rinner, 2015](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences#ahp)).
-
-
-### 3.1.1 Évaluation de chacun des critères
-Dès que les critères pour atteindre l'objectif ont été choisit, il faut leur attribuer un poids. Ce poids va être déterminé en réalisant une comparaison par paire (critère 1 vs critère 2). Tout d'abord, il faut créer la matrice originale qui consiste à insérer les critères dans un tableau comme l'image ci-dessous.
-* Insertion de la matrice originale
-![](https://image.ibb.co/h6unZR/g33.png)   
-> Matrice originale
-
-Dans cette exemple, neuf critères ont été choisit pour déterminer les meilleurs zones de sentiers pédestres. Une fois la matrice originale complétée, il faut définir les priorités pour chacun des critères. Afin de rendre cette tâche plus facile, il existe une matrice des priorités indiquant le degré d'importance qu'un critère peut avoir face d'un autre. **(Glavez et al., 2015 ; Caillet, 2003 ; Turcksin et al., 2011)**
-
-> Insertion de la matrice des priorités
-
-Avec l’aide de ce tableau, il est maintenant plus facile de faire la comparaison entre les paires. Pour ce faire, la matrice originale doit être complétée. 
-
-> Insertion de la matrice originale complété
-
-Cette matrice sert à évaluer les critères entre eux, qui servira à leur donner un poids pondéré. Cette matrice se remplit en comparant les critères dans les rangées avec les critères dans les colonnes. Afin de bien cerner la façon de procéder, voici quelques exemples. 
-* Comparons le sol bien drainé (rangée) avec le sol bien drainé (colonne). Comme on peut le voir dans la matrice originale complété, leur importance est égale, car il s’agit du même critère. Il en est de même pour l’entièreté de la diagonale.
-* Si l’on compare le sol bien drainé (rangée) avec le sol mal drainé (colonne), une valeur de trois a été appliquée, car il faut accorder plus d’importance à un sol bien drainé qu’à un sol mal drainé.
-*  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale. Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, le sol mal drainé (rangée) face au sol bien drainé (colonne) est un tiers, car le contraire a été évalué à trois. Pour que cette matrice soit complète, il ne reste plus qu’à faire le total des colonnes.
-
-### 3.1.2 Normalisation du poids des critères
-Cette matrice a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.
-> Insertion de la matrice normalisée
-
-* Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) (1 / 6,41=0,16).
-* Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 +0,22 +0,17 +0,12 +0,19 +0,15 +0,17+, 023 +0,17=1,56). 
-*  Par la suite, le **nombre de critères** doit être inscrit au tableau. Dans ce cas-ci, neuf critères sont présents, donc un neuvième doit être inscrit à l’entièreté de la colonne.
-
-### 3.1.3 Vérification de la cohérence du poids des critères
-Par la suite, c’est à cette étape-ci que le poids réel de chaque critère est obtenu. 
-*  Pour ce faire, une multiplication de la **somme des rangées** par le **nombre de critères** doit être faite. Par exemple, pour le sol bien drainé, le poids est calculé ainsi (1,56 × 0,11). 
-* Insertion du tableau RCI
-
-
-
-
-
-> Pour AHP, est-ce que je montre des sites internet qui font cette méthode presque automatiquement comme vu l'an passé?
-
-
-
-
+Pour la première étape, il est nécessaire d'utiliser la méthode AHP pour y arriver. Si vous n'êtes pas familier avec cette méthodes, [cliquez ici afin de connaitre les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process)) N'oubliez pas de vérifier la cohérence dans votre pondération afin d'avoir des résultats logiques.
 
 
 ## 3.2 Création de la matrice de potentialité
+Trois étapes sont nécessaires afin de créer la matrice de potentialité. En effet, il faut tout d’abord faire un prétraitement sur les données afin qu’ils correspondent aux critères de AHP. Deuxièmement, il faut attribuer la valeur obtenue par la méthode AHP aux différentes couches de données. Finalement, il faut additionner ces couches afin d’avoir la résultante, soit la matrice de potentialité. 
 
 ### 3.2.1 Méthode pour la pente en pourcentage
-1. Intégrer le MNT dans QGIS
-2. Avec l’outil R.Slope.Aspect
-* Mettre en pourcentage
-* Cocher seulement le traitement Slope
-`Donne le raster “Slope”`   
-> INSÉRER UNE IMAGE DE LA FENÊTRE DES MANIPULATIONS DE QGIS
-3. Raster Calculator
-* Pour 0 à 3%   
-   `"Slope" <= 3`  
-   Donne "Slope3"   
-* Pour 4 à 40%   
-  `“Slope” > 3 AND "Slope" <= 40`   
-  Donne "Slope40"   
-* Pour 40 à 60%   
-  `“Slope” > 40 AND "Slope" <= 60`    
-   Donne "Slope40_60"   
-* Pour 60% et plus   
-  `"Slope" > 60`   
-   Donne "Slope60" 
-5. `Mettre la valeur des trois Raster résultants avec la valeur que AHP donne
-* Pour 0 à 3% et 40 à 60%   
-  `Slope3 * ValeurAHP`    
-  `Slope40_60 * ValeurAHP`   
-* Pour 4 à 40%   
-  `Slope40 * ValeurAHP`    
-* Pour 60% et plus   
-  `Slope60 * -90"` 
+En ce qui concerne ce critère, il faut utiliser le MNT afin de créer les pentes en pourcentage et de les classifier selon les différentes classes qui sont présente dans la matrice AHP. Par la suite, il faut leur associer la pondération déterminé avec AHP. [Cliquez ici afin de connaitre les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Pente) <br><br>
 
 ### 3.2.2 Méthode pour le drainage
 1. Intégrer la donnée écoforestière   

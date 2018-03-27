@@ -1,5 +1,5 @@
 Sur cette page, l’ensemble des étapes à suivre seront détaillé, à l'aide d'exemple, afin de de pondérer les critères qui seront utilisés pour mettre des valeurs de pixels dans la matrice de potentialité. Pour ce faire, l'utilisation d'une méthode de comparaison par paires sera utilisé. Dans ce cas-ci, la méthode retenue est AHP. AHP se décompose en trois grandes étapes, soit l'évaluation de chacun des critères, la normalisation du poids des critères et la vérification de la cohérence du poids des critères. <br><br>
-1.0 **Évaluation de chacun des critères** <br>
+# 1.0 **Évaluation de chacun des critères** <br>
 Le principe ici est d'insérer dans un tableau, **la matrice originale**, l'ensemble des critères sur l'axe des x et l'axe des y, comme présenté ici.<br>
 ![](https://image.ibb.co/h6unZR/g33.png) <br>
 >Matrice originale <br>
@@ -22,17 +22,22 @@ Cette matrice sert à évaluer les critères entre eux, qui servira à leur donn
 
 La première étape est maintenant complétée, il faut donc normaliser les poids.
 
-2.0 **Normalisation du poids des critères** <br>
+# 2.0 **Normalisation du poids des critères** <br>
 
 La matrice normalisée a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.<br>
 ![](https://image.ibb.co/e6Og5S/Matrice_Normalis_e.png)
 >Matrice normalisée
 
-* Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) (1 / 6,41=0,16).
+* Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) donc (1 / 6,41=0,16).
 * Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 + 0,22 + 0,17 + 0,12 + 0,19 + 0,15 + 0,17 + 0,23 + 0,17 = 1,56). 
 * Par la suite, le **nombre de critères** doit être inscrit au tableau. Dans ce cas-ci, neuf critères sont présents, donc un neuvième (0,11) doit être inscrit à l’entièreté de la colonne.
+* Afin d'obtenir la valeur du poids de chacun des critères, il faut multiplier la **somme des rangs** par le **nombre de critères**. Par exemple, le poids du critère du **sol bien drainé** est calculé ainsi (1,56 x 0,11)<br>
 
-Le paramètre LamdaMax est un paramètre afin de vérifier la cohérence de la pondération, ce qui nous emmène à à la prochaine étape.
+Le paramètre LamdaMax est un paramètre afin de vérifier la cohérence de la pondération, ce qui nous emmène à la prochaine étape.
+
+# **3.0 Vérification de la cohérence du poids des critères** <br>
+
+Cette étape est cruciale pour s'assurer que les pondérations mises à l'étape 1 sont cohérentes. Il faut donc procéder à une suite de calcul afin de la vérifier. <br><br>
 
 
 

@@ -63,8 +63,7 @@ Dès que les critères pour atteindre l'objectif ont été choisit, il faut leur
 ![](https://image.ibb.co/h6unZR/g33.png)   
 > Matrice originale
 
-Dans cette exemple, neuf critères ont été choisit pour déterminer les meilleurs zones de sentiers pédestres.   
-Une fois la matrice originale complétée, il faut définir les priorités pour chacun des critères. Afin de rendre cette tâche plus facile, il existe une matrice des priorités indiquant le degré d'importance qu'un critère peut avoir face d'un autre **(Glavez et al., 2015 ; Caillet, 2003 ; Turcksin et al., 2011)**
+Dans cette exemple, neuf critères ont été choisit pour déterminer les meilleurs zones de sentiers pédestres. Une fois la matrice originale complétée, il faut définir les priorités pour chacun des critères. Afin de rendre cette tâche plus facile, il existe une matrice des priorités indiquant le degré d'importance qu'un critère peut avoir face d'un autre. **(Glavez et al., 2015 ; Caillet, 2003 ; Turcksin et al., 2011)**
 
 > Insertion de la matrice des priorités
 

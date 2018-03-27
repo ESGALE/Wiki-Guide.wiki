@@ -37,7 +37,17 @@ Le paramètre LamdaMax est un paramètre afin de vérifier la cohérence de la p
 
 # **3.0 Vérification de la cohérence du poids des critères** <br>
 
-Cette étape est cruciale pour s'assurer que les pondérations mises à l'étape 1 sont cohérentes. Il faut donc procéder à une suite de calcul afin de la vérifier. <br><br>
+Cette étape est cruciale pour s'assurer que les pondérations mises à l'étape 1 sont cohérentes. Il faut donc procéder à une suite de calcul afin de la vérifier. La première étape consiste à calculer la valeur Lamda max qui représente si la pondération est équitable. Cela aurait comme effet de mettre en valeur seulement un certain nombre de critères et non l’ensemble. 
+
+La cohérence de la matrice est calculée avec l'équation suivante <br>
+`CR = CI / RCI` <br>
+où <br>
+* CR représente le ratio de cohérence (consistency ratio) <br>
+* CI représente l'indice de cohérence (consistency index) <br>
+* RCI représente l'indice de cohérence aléatoire (random consistency index) <br><br>
+
+**CR** <br>
+
 
 
 

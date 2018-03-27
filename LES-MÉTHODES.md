@@ -5,13 +5,13 @@
 
 ***
 La méthodologie choisie comporte cinq étapes principales qui suivent un ordre logique. La première étape **(1)** consiste donc à déterminer les critères pour élaborer des sentiers pédestres. Pour vous aidez, une section références est disponible directement sur ce wiki. La deuxième étape **(2)** sert à la préparation des couches spatiales, car c’est avec ces dernières que nous allons effectuer nos analyses. Il est important d’avoir les données les plus à jour pour votre site d'étude. La troisième étape **(3)** détermine le poids pour chaque critère car ils n'ont pas tous une importance égale. À partir de cette pondération, il sera possible de créer une matrice de potentiel d'aménagement. Ce qui nous amène à l’étape quatre **(4)** qui consiste de relier les points d'intérêt afin de créer des corridors de sentiers potentiels avec un outil de moindre coûts grâce à la matrice de potentialité. Finalement l'étape cinq **(5)** conduit à la création des corridors finaux ainsi que de leur validation. 
-## Schéma méthodologique
+## SCHÉMA MÉTHODOLOGIQUE
 
 ![](https://image.ibb.co/inyCUc/Sch_ma2018v2.jpg)
 
 
 
-# 2. Prétraitement des données et choix des critères
+# 2. PRÉTRAITEMENT DES DONNÉES ET CHOIX DES CRITÈRES
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## 2.1 Drainage
@@ -49,7 +49,7 @@ Une fois que les critères ont été déterminé, il faut maintenant les pondér
 
 
 
-# 3. Modèle de potentialité
+# 3. MODÈLE DE POTENTIALITÉ
 Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br><br>
 
 ## 3.1 AHP

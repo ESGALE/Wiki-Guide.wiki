@@ -18,4 +18,22 @@ Avec l’aide de cette matrice, il est maintenant possible de faire la comparais
 Cette matrice sert à évaluer les critères entre eux, qui servira à leur donner un poids pondéré. Cette matrice se remplit en comparant les critères dans les rangées avec les critères dans les colonnes. Afin de bien cerner la façon de procéder, voici quelques exemples. 
 * Comparons le **sol bien drainé** (rangée) avec le **sol bien drainé** (colonne). Comme on peut le voir dans la matrice originale complété, leur importance est égale, car il s’agit du même critère. Il en est de même pour l’entièreté de la diagonale (les cases grises dans la matrice).
 * Si l’on compare le **sol bien drainé** (rangée) avec le **sol mal drainé** (colonne), une valeur de 3 a été appliquée, car il faut accorder plus d’importance à un sol bien drainé qu’à un sol mal drainé.
-*  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale (les cases vertes). Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, le **sol mal drainé** (rangée) face au **sol bien drainé** (colonne) est un tiers (1/3), car le contraire a été évalué à trois. Pour que cette matrice soit complète, il ne reste plus qu’à faire le **total** des colonnes (la dernière ligne de la matrice).
+*  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale (les cases vertes). Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, le **sol mal drainé** (rangée) face au **sol bien drainé** (colonne) est un tiers (1/3), car le contraire a été évalué à trois. Pour que cette matrice soit complète, il ne reste plus qu’à faire le **total** des colonnes (la dernière ligne de la matrice).<br><br>
+
+La première étape est maintenant complétée, il faut donc normaliser les poids.
+
+2.0 **Normalisation du poids des critères** <br>
+
+La matrice normalisée a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.<br>
+![](https://image.ibb.co/e6Og5S/Matrice_Normalis_e.png)
+>Matrice normalisée
+
+* Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) (1 / 6,41=0,16).
+* Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 + 0,22 + 0,17 + 0,12 + 0,19 + 0,15 + 0,17 + 0,23 + 0,17 = 1,56). 
+* Par la suite, le **nombre de critères** doit être inscrit au tableau. Dans ce cas-ci, neuf critères sont présents, donc un neuvième (0,11) doit être inscrit à l’entièreté de la colonne.
+
+Le paramètre LamdaMax est un paramètre afin de vérifier la cohérence de la pondération, ce qui nous emmène à à la prochaine étape.
+
+
+
+ 

@@ -12,7 +12,7 @@ Le but d'utiliser des outils géomatiques pour l'élaboration de corridor pour s
 
 `Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée la version [QGIS](https://www.qgis.org/fr/site/forusers/download.html) 2.18.`
 
-# Table des matières
+## Table des matières
 
 * [Introduction du Wiki](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki)
 * [Méthodes](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)

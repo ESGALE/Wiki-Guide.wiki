@@ -36,7 +36,7 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 * Pour les valeurs de drainage mauvais<br>
  `RasterDrainage = 3 Donne DrainageMauvais`   
 
-5. Mettre la valeur des Raster résultants avec la valeur que AHP donne
+5. Mettre la valeur des Raster résultants avec la valeur calculé avec AHP
 * Ouvrir l'outil **Raster Calculator**
 * Pour le raster DrainageBon<br>
  `DrainageBon * ValeurAHP`   

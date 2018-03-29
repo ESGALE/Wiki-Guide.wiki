@@ -10,8 +10,8 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 `Les codes CL_DRAI 0-1-2 signifie un bon drainage = 1`    
 `Les codes CL_DRAI 3-4 signifie un drainage correcte = 2`    
 `Les codes CL_DRAI 5-6 signifie un drainage mauvais = 3`    
-`Le code CL_DRAI 9 signifie de la présence d’eau = 9`   
-* Prendre note que la valeur 9 est considérée comme étant interdite<br>
+`Le code CO_TER **"EAU"** signifie de la présence d’eau = 9`   
+* Prendre note que la valeur 9 est considérée comme étant interdite, car il s'agit d'un lac<br>
 
 3. Faire une donnée matricielle avec la donnée vectorielle   
 * Polygon vers raster avec le nouveau champs Drain (Threshold de 3000) donne le RasterDrainage <br>

@@ -1,8 +1,7 @@
 
 ***
-<p align="center">
-<img src="https://image.ibb.co/jvf3tH/Image_Acceuil_Wiki.png">
-</p>
+
+![](https://image.ibb.co/eOwMs7/Image_Page_Home.png)
 
 ***
 <h1>Bienvenue sur le Wiki!</h1>

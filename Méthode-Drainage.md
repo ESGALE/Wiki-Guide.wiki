@@ -46,4 +46,6 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 * Pour le raster DrainageMauvais<br>
  `DrainageMauvais * ValeurAHP`   
 * Pour le raster DrainageInterdit<br>
- `DrainageInterdit* ValeurAHP`    
+ `DrainageInterdit* ValeurAHP`<br><br>
+
+**Voilà, vous avez maintenant créé un nouveau champ de drainage à partir de la donnée écoforestière, créé des classes de drainage selon vos critères et vous leurs avez attributé la pondération AHP!**

@@ -4,21 +4,22 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 * Tout d'abord, dans un SIG, il faut intégrer la donnée écoforestière, soit la carte écoforestière 4e inventaire. <br><br>
 `La valeur “CL_DRAI” correspond au drainage.` <br>
 
-2. Attribuer la valeur des codes CL_DRAI dans un nouveau champ de drainage  
-* Créer un nouveau champ **Drain** dans la table attributaire (nombre entier).<br><br>
+2. Attribuer la valeur des codes CL_DRAI dans un nouveau champ de drainage. Le but de cette étape servira à faciliter la technique pour créer des rasters pour chaque classes de drainage. Ici, nous allons simuler qu'on désire avoir 4 classe de drainages.
+
+* Tout d'abord, créer un nouveau champ **Drain** dans la table attributaire (nombre entier).<br><br>
 ![](https://image.ibb.co/cLxcFS/New_Champ_Drain.png)
 > Création d'un nouveau champ
 
-* Mettre dans le champ **Drain** les valeurs suivantes:<br><br>
-`Les codes CL_DRAI 0-1-2 signifie un bon drainage = 1`    
-`Les codes CL_DRAI 3-4 signifie un drainage correcte = 2`    
-`Les codes CL_DRAI 5-6 signifie un drainage mauvais = 3`    
-`Le code CO_TER **"EAU"** signifie de la présence d’eau = 9`   
+* Par la suite, il faut mettre dans le champ **Drain** les valeurs suivantes afin de créer les 4 classes:<br><br>
+`Les codes CL_DRAI 0-1-2 signifie un bon drainage --> 1`    
+`Les codes CL_DRAI 3-4 signifie un drainage correcte --> 2`    
+`Les codes CL_DRAI 5-6 signifie un drainage mauvais --> 3`    
+`Le code CO_TER **"EAU"** signifie de la présence d’eau --> 9`   
 * Prendre note que la valeur 9 est considérée comme étant interdite, car il s'agit d'un lac<br><br>
 ![](https://image.ibb.co/hu2SFS/Champ_Drain_Vs_Cl_Drain.png)
 > Exemple de résultat suite à la manipulation
 
-3. Faire une donnée matricielle avec la donnée vectorielle   
+3. Faire une donnée matricielle avec la donnée vectorielle (Polygon to Raster) <br>
 * Pour ce faire, il faut utiliser l'outil "Rastériser" <br><br>
 ![](https://image.ibb.co/kBdsFS/Rasteriser.png) <br>
 * Dans l'outil, il faut le rastériser avec le champ **Drain**. <br><br>
@@ -36,7 +37,7 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 * Pour les valeurs de drainage mauvais<br>
  `RasterDrainage = 3 Donne DrainageMauvais`   
 
-5. Mettre la valeur des Raster résultants avec la valeur calculé avec AHP
+5. Il ne reste plus qu'à attribuer la valeur AHP aux différents raster crées à partir de l'étape 3. Pour ce faire:
 * Ouvrir l'outil **Raster Calculator**
 * Pour le raster DrainageBon<br>
  `DrainageBon * ValeurAHP`   

@@ -1,12 +1,14 @@
 Sur cette page, l'ensemble des étapes à suivre seront détaillé afin de créer les matrices des pentes pour finalement les inclure dans la matrice de potentialité. Le but de cette étape est de classifier les types de pentes (nul, faible, élevé...) afin de pouvoir mettre un poids sur ces classes. Le poids a été déterminé à l'étape précédente avec la méthode AHP. 
 
-1. Tout d'abord, il faut importer le MNT dans le SIG QGis.<br><br>
+1. Tout d'abord, il faut importer le MNT dans le SIG.<br><br>
 `Importer le MNT dans Qgis`   
      
 2. La prochaine étape consiste à calculer les pentes en pourcentage. Pour ce faire il faut utiliser l'outil "R.Slope.Aspect".<br><br>
 `Dans la fenêtre de boite à outils à droite, écrire "R.Slope.Aspect"`   
 `Cocher seulement le traitement Slope`<br><br>
-Le résultat est un raster qui affiche une valeur de pente en pourcentage pour chaque pixel.   
+Le résultat est un raster qui affiche une valeur de pente en pourcentage pour chaque pixel.<br><br>
+![](https://image.ibb.co/dSOjC7/RSlope_Aspect.png) 
+> Fenêtre de traitement par l'outil R.Slope.Aspect
 
 3. Afin de créer des raster pour différente classe de pente, il faut utiliser l'outil "RasterCalculator" de QGis. Ici nous allons créer des classes fictives de pentes. Supposons que nous désirons créer trois classes. La première serait la classe à faible potentiel, soit entre 0 et 3% ainsi qu'entre 41 et 60%. La deuxième classe représenterait la classe à fort potentiel, soit entre 4% et 40%. La dernière classe serait les zones où les pentes sont très élevé, par conséquent il faudrait les éviter le plus possible.<br><br>
 Tout d'abord, il faut ouvrir l'outil "RasterCalculator"<br><br>

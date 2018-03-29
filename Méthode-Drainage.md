@@ -2,25 +2,37 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 
 1. Intégration de la donnée écorforestières dans un SIG. <br>
 * Tout d'abord, dans un SIG, il faut intégrer la donnée écoforestière, soit la carte écoforestière 4e inventaire. <br><br>
-`Selon la carte écoforestière, la valeur “CL_DRAI” correspond au drainage.` <br>
+`La valeur “CL_DRAI” correspond au drainage.` <br>
 
-2. Ajuster les classes de drainage    
+2. Attribuer la valeur des codes CL_DRAI dans un nouveau champs de drainage  
 * Créer un nouveau champs **Drain** dans la table attributaire (nombre entier).   
 * Mettre dans le champs **Drain** les valeurs suivantes:<br><br>
-`Les codes 0-1-2 signifie un bon drainage = 1`    
-`Les codes 3-4 signifie un drainage correcte = 2`    
-`Les codes 5-6 signifie un drainage mauvais = 3`    
-`Le code 9 signifie de la présence d’eau = p`   
+`Les codes CL_DRAI 0-1-2 signifie un bon drainage = 1`    
+`Les codes CL_DRAI 3-4 signifie un drainage correcte = 2`    
+`Les codes CL_DRAI 5-6 signifie un drainage mauvais = 3`    
+`Le code CL_DRAI 9 signifie de la présence d’eau = 9`   
 
 3. Faire une donnée matricielle avec la donnée vectorielle   
-* Polygon vers raster avec le nouveau champs Drain (Threshold de 3000) donne le RasterForet
-4. Raster Calculator
-* Pour les valeurs à enlever `RasterForet => 9 Donne DrainageEnlever`
-* Pour les valeurs de drainage bon `RasterForet = 1 Donne DrainageBon`
-* Pour les valeurs de drainage mésique `RasterForet = 2 Donne DrainageMesique`
-* Pour les valeurs de drainage mauvais `RasterForet = 3 Donne DrainageMauvais`   
+* Polygon vers raster avec le nouveau champs Drain (Threshold de 3000) donne le RasterDrainage <br>
+
+4. Création des rasters pour chacun des types de drainage
+* Ouvrir l'outil **Raster Calculator**
+* Pour les valeurs à enlever <br>
+`RasterDrainage => 9 Donne DrainageInterdit`
+* Pour les valeurs de drainage bon<br>
+ `RasterDrainage = 1 Donne DrainageBon`
+* Pour les valeurs de drainage mésique<br>
+ `RasterDrainage = 2 Donne DrainageMesique`
+* Pour les valeurs de drainage mauvais<br>
+ `RasterDrainage = 3 Donne DrainageMauvais`   
+
 5. Mettre la valeur des Raster résultants avec la valeur que AHP donne
-* Pour le raster RF1 `RF1 * ValeurAHP`   
-* Pour le raster RF2 `RF2 * ValeurAHP`   
-* Pour le raster RF3 `RF3 * ValeurAHP`   
-* Pour le raster RF9 `RF9 * ValeurAHP`    
+* Ouvrir l'outil **Raster Calculator**
+* Pour le raster DrainageBon<br>
+ `DrainageBon * ValeurAHP`   
+* Pour le raster DrainageMesique<br>
+ `DrainageMesique * ValeurAHP`   
+* Pour le raster DrainageMauvais<br>
+ `DrainageMauvais * ValeurAHP`   
+* Pour le raster DrainageInterdit<br>
+ `DrainageInterdit* ValeurAHP`    

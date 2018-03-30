@@ -10,18 +10,16 @@ Plusieurs défis doivent être relevés pour mener à bien l'objectif. Tout d'ab
 
 Le but d'utiliser des outils géomatiques pour l'élaboration de corridor pour sentiers pédestres est d'éliminer du temps sur le terrain afin d'optimiser les déplacements. En utilisant un MNT très précis (1m-2m), il est possible de calculer la pente du versant en plus de générer un réseau hydrographique détaillé. De plus, en intégrant les données des cartes écoforestières du 4e inventaire, les différents peuplements de la zone ainsi que leur drainage peuvent être connus. Cependant, une validation sur le terrain est indispensable afin de vérifier les résultats.
 
-`Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée la version [QGIS](https://www.qgis.org/fr/site/forusers/download.html) 2.18.`
+Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée la version [QGIS](https://www.qgis.org/fr/site/forusers/download.html) 2.18.
 
 ## Table des matières
 
 * [Introduction du Wiki](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki)
 * [Méthodes](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)
   1. [Les données](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#donn%C3%A9es)   
-  1. [Détermination des critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#d%C3%A9termination-des-crit%C3%A8res)
-  2. [AHP](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#ahp)
-  3. [Promethee](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#promethee)
-  4. [Electre](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#electre)
-  5. [Analyse des graphs](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#analyse-des-graphs)
+  2. [Détermination des critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#d%C3%A9termination-des-crit%C3%A8res)
+  3. [AHP](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#ahp)
+  4. [Analyse des graphs](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#analyse-des-graphs)
 * Exercices pratiques
   1. [Téléchargement](https://github.com/ESGALE/Wiki-Guide/releases)
 * L'outil QGIS

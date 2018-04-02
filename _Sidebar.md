@@ -1,12 +1,14 @@
 **Hyperlien pour le Wiki**
 
-* [Page d'accueil](https://github.com/ESGALE/Wiki-Guide/wiki)
+* [Page d'accueil](https://github.com/ESGALE/Wiki-Guide/wiki)<br>
 
-* [Introduction](https://github.com/ESGALE/Wiki-Guide/wiki/Introduction-du-Wiki)
+* [Méthodologie](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)<br>
+   * [Critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#choix-des-crit%C3%A8res)<br>
+   * [Prétraitement](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#2-pr%C3%89traitement-des-donn%C3%89es)<br>
+   * [Modèle de potentialité](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-mod%C3%88le-de-potentialit%C3%89)<br>
+   * [Analyse des graps](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4-analyse-des-graphs)<br>
 
-* [Méthodologie](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)
-
-* [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)
+* [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)<br>
 
 * [Lexique](https://github.com/ESGALE/Wiki-Guide/wiki/Lexique)
 

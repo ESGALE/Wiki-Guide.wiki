@@ -23,7 +23,7 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 ![](https://image.ibb.co/kAqiex/Couche_foresti_res.png)
 
 3. Exemple de matrice de potentialité <br>
-> Intégrer l'image de la matrice
+![](https://image.ibb.co/jkiEmc/Matrice_Potentialit.png)
 
 4. Analyse des graphs <br>
 > Intégrer une image avec différents corridor possible

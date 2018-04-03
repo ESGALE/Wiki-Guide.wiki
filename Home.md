@@ -16,7 +16,7 @@ Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée 
 En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous aurez des corridors de sentier pédestre ressemblant à les images ci-dessous. <br>
 
 1. Site au départ <br>
-![](https://ibb.co/ntiKKx)
+![](https://image.ibb.co/dktx6c/Zone_d_tude.png)
 
 2. Intégration des données géomatique <br>
 > Intégrer le MNT avec les cours d'eau <br>

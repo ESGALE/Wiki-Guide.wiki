@@ -1,12 +1,14 @@
-**Hyperlien pour le Wiki**
+**Table des matières**
 
-* [Page d'accueil](https://github.com/ESGALE/Wiki-Guide/wiki)<br>
+* [Introduction](https://github.com/ESGALE/Wiki-Guide/wiki)<br>
 
 * [Méthodologie](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)<br>
    * [Critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#choix-des-crit%C3%A8res)<br>
    * [Prétraitement](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#2-pr%C3%89traitement-des-donn%C3%89es)<br>
    * [Modèle de potentialité](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-mod%C3%88le-de-potentialit%C3%89)<br>
    * [Analyse des graps](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4-analyse-des-graphs)<br>
+
+* [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/releases)<br>
 
 * [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)<br>
 

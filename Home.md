@@ -19,7 +19,7 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 ![](https://image.ibb.co/dktx6c/Zone_d_tude.png)
 
 2. Intégration des données géomatique <br>
-> Intégrer le MNT avec les cours d'eau <br>
+![](https://image.ibb.co/mNjbzx/MNT_et_cours_d_eau.png)
 > Intégrer les polygones forestiers
 
 3. Exemple de matrice de potentialité <br>

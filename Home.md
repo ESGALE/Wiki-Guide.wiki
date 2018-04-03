@@ -1,5 +1,5 @@
 
-![](https://image.ibb.co/eOwMs7/Image_Page_Home.png) <br>
+![](https://image.ibb.co/bJ7OUx/i_NTRODUCTION.png) <br>
 
 
 Ce Wiki présente les grandes étapes à suivre afin d'établir de futurs sites de sentiers pédestres potentiels à l'intérieur d'une zone d'étude prédéfinie. Pour ce faire, plusieurs outils géomatiques vont être mis à contribution. Il est question ici de l'utilisation d'un Modèle Numérique de Terrain (MNT) provenant de données collectées par LiDAR, d'analyses multicritères par la méthode AHP pour la pondération des critères importants pour la mise en place de sentiers pédestres. 

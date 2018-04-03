@@ -7,6 +7,7 @@
    * [Prétraitement](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#2-pr%C3%89traitement-des-donn%C3%89es)<br>
    * [Modèle de potentialité](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-mod%C3%88le-de-potentialit%C3%89)<br>
    * [Analyse des graps](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4-analyse-des-graphs)<br>
+* [Les résultats](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats)
 
 * [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/releases)<br>
 

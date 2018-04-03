@@ -64,28 +64,7 @@ Trois étapes sont nécessaires afin de créer la matrice de potentialité. En e
 En ce qui concerne ce critère, il faut utiliser le MNT afin de créer les pentes en pourcentage et de les classifier selon les différentes classes qui sont présente dans la matrice AHP. Par la suite, il faut leur associer la pondération déterminé avec AHP. [Cliquez ici afin de connaitre les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Pente) <br><br>
 
 ### 3.2.2 Méthode pour le drainage
-1. Intégrer la donnée écoforestière   
-`Selon la carte écoforestière, la valeur “CL_DRAI” correspond au drainage.`
-2. Ajuster les classes de drainage    
-* Créer un nouveau champs Drain dans la table attributaire (nombre entier).   
-* Mettre dans le champs Drain les valeurs suivantes:   
-`Les codes 0-1 signifie un bon drainage = 1`    
-`Les codes 2-3-4 signifie un drainage correcte = 2`    
-`Les codes 5-6 signifie un drainage mauvais = 3`    
-`Le code 9 signifie de la présence d’eau = p`   
-
-3. Faire une donnée matricielle avec la donnée vectorielle   
-* Polygon vers raster avec le nouveau champs Drain (Threshold de 3000)
-4. Raster Calculator
-* Pour les valeurs à enlever `RasterForet => 9 Donne RF9`
-* Pour les valeurs de drainage bon `RasterForet = 1 Donne RF1`
-* Pour les valeurs de drainage mésique `RasterForet = 2 Donne RF2`
-* Pour les valeurs de drainage mauvais `RasterForet = 3 Donne RF3`   
-5. Mettre la valeur des Raster résultants avec la valeur que AHP donne
-* Pour le raster RF1 `RF1 * ValeurAHP`   
-* Pour le raster RF2 `RF2 * ValeurAHP`   
-* Pour le raster RF3 `RF3 * ValeurAHP`   
-* Pour le raster RF9 `RF9 * ValeurAHP`    
+Ce critère se trouve dans la donnée écoforestière. Les codes de drainages doivent être divisés afin de les classifier selon les différentes classes qui sont présente dans la matrice AHP. Ensuite, il faut leur attribuer la pondération déterminé par la méthode AHP. [Cliquez ici afin de développer les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Drainage) <br><br>
 
 
 # 4. Analyse des Graphs

@@ -16,7 +16,7 @@ Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée 
 En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous aurez des corridors de sentier pédestre ressemblant à les images ci-dessous. <br>
 
 1. Site au départ <br>
-> Intégrer une image avec fond satellitaire et notre zone à l'étude (polygone)
+![](https://ibb.co/ntiKKx)
 
 2. Intégration des données géomatique <br>
 > Intégrer le MNT avec les cours d'eau <br>

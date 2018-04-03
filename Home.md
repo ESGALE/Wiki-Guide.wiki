@@ -25,3 +25,22 @@ Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée 
 * L'outil QGIS
   1. [Téléchargement](https://github.com/ESGALE/Wiki-Guide/releases)
 * [Référence](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)
+
+## Des corridors de sentier à la porté de votre main <br>
+
+En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous aurez des corridors de sentier pédestre ressemblant à les images ci-dessous. <br>
+
+1. Site au départ <br>
+> Intégrer une image avec fond satellitaire et notre zone à l'étude (polygone)
+
+2. Intégration des données géomatique <br>
+> Intégrer le MNT avec les cours d'eau <br>
+> Intégrer les polygones forestiers
+
+3. Exemple de matrice de potentialité <br>
+> Intégrer l'image de la matrice
+
+4. Analyse des graphs <br>
+> Intégrer une image avec différents corridor possible
+
+

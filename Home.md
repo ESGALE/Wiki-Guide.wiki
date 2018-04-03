@@ -20,7 +20,7 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 
 2. Intégration des données géomatique <br>
 ![](https://image.ibb.co/mNjbzx/MNT_et_cours_d_eau.png)
-> Intégrer les polygones forestiers
+![](https://image.ibb.co/kAqiex/Couche_foresti_res.png)
 
 3. Exemple de matrice de potentialité <br>
 > Intégrer l'image de la matrice

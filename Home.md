@@ -26,6 +26,6 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 ![](https://image.ibb.co/jkiEmc/Matrice_Potentialit.png)
 
 4. Analyse des graphs <br>
-> Intégrer une image avec différents corridor possible
+![](https://image.ibb.co/fjgjmc/Corridors.png)
 
 

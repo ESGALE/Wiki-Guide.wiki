@@ -17,15 +17,21 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 
 1. Site au départ <br>
 ![](https://image.ibb.co/dktx6c/Zone_d_tude.png)
+> Notre zone à l'étude se situait à la réserve naturelle des montagnes vertes
 
 2. Intégration des données géomatique <br>
 ![](https://image.ibb.co/mNjbzx/MNT_et_cours_d_eau.png)
+> Avec le MNT, il est possible d'extraire les pentes et les cours d'eau
+
 ![](https://image.ibb.co/kAqiex/Couche_foresti_res.png)
+> L'ajout des données écoforestière permet d'extraire le type de drainage
 
 3. Exemple de matrice de potentialité <br>
 ![](https://image.ibb.co/jkiEmc/Matrice_Potentialit.png)
+> En additionnant l'ensemble des critères pondéré avec AHP, nous obtenons une matrice de potentialité 
 
 4. Analyse des graphs <br>
 ![](https://image.ibb.co/fjgjmc/Corridors.png)
+> Avec l'analyse des graphs permet d'obtenir des corridors de sentiers potentiels.
 
 

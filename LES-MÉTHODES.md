@@ -54,7 +54,7 @@ Une fois que les critères ont été déterminé, il faut maintenant les pondér
 Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br><br>
 
 ## 3.1 AHP
-Pour la première étape, il est nécessaire d'utiliser la méthode AHP pour y arriver. Si vous n'êtes pas familier avec cette méthodes, [cliquez ici afin de connaitre les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process)) N'oubliez pas de vérifier la cohérence dans votre pondération afin d'avoir des résultats logiques.
+Pour la première étape, il est nécessaire d'utiliser la méthode AHP pour y arriver. Si vous n'êtes pas familier avec cette méthode, [ce lien permet de connaitre les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process)) N'oubliez pas de vérifier la cohérence dans votre pondération afin d'avoir des résultats logiques.
 
 
 ## 3.2 Création de la matrice de potentialité

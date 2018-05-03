@@ -42,7 +42,7 @@ Le ministère de Ressources naturelles Canada offre des données MNT de haute pr
 
 **Milieux humides**
 Les milieux humides sont des éléments qu'il faut considérer comme zone de à éviter. En premier lieu, il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici]
-(http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195)
+(http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html)
 
 ## 2.4 Site d'étude
 bla bla bla

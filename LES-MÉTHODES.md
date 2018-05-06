@@ -69,4 +69,7 @@ En ce qui concerne ce critère, il faut utiliser le MNT afin de créer les pente
 Ce critère se trouve dans la donnée écoforestière. Les codes de drainages doivent être divisés afin de les classifier selon les différentes classes qui sont présente dans la matrice AHP. Ensuite, il faut leur attribuer la pondération déterminé par la méthode AHP. [Cliquez ici afin de développer les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Drainage) <br><br>
 
 
-# 4. Analyse des Graphs
+# 4. Analyse du chemin de moindre coût
+Cette partie peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin.
+
+## 4.1 Méthode manuelle

@@ -70,6 +70,6 @@ Ce critère se trouve dans la donnée écoforestière. Les codes de drainages do
 
 
 # 4. Analyse du chemin de moindre coût
-Cette partie peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin.
+Cette partie consiste à faire des itérations de chemins de moindre coût entre des points d'intérêts à partir de la matrice de potentialité générée précédemment. Cette étape peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin.Pour les besoins de l'exercice, la méthode manuelle et automatisée seront présentées.
 
 ## 4.1 Méthode manuelle

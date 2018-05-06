@@ -73,5 +73,6 @@ Ce critère se trouve dans la donnée écoforestière. Les codes de drainages do
 Cette partie consiste à faire des itérations de chemins de moindre coût entre des points d'intérêts à partir de la matrice de potentialité générée précédemment. Cette étape peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin. Pour les besoins de l'exercice, la méthode manuelle et automatisée seront présentées.
 
 ## 4.1 Méthode manuelle
+allez sur le lien suivant pour voir le processus complet, étape par étape ici.
 ### 4.1.1 Intégrer les points d'intérêts
 Les corridors vont être tracés en calculant le chemin de moindre coût entre des points d'intérêts. Pour cela, il faut tout d'abord avoir en sa possession quelques endroits où l'on souhaite faire passer les sentiers finaux. 

@@ -30,16 +30,16 @@ La matrice normalisée a pour objectif de déterminer le poids réel des critèr
 
 * Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée de la pente favorable face à la pente favorable est obtenue en divisant sa valeur (1) par le total de la colonne (3,07) donc (1 / 3,07 = 0,33).
 * Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère de la pente favorable, le résultat est obtenu en additionnant les neuf valeurs de la rangée de la pente favorable (0,33 + 0,31 + 0,22 + 0,39 + 0,36 + 0,19 + 0,31 + 0,25 + 0,31 = 2,67). 
-* Par la suite, le **nombre de critères** doit être inscrit au tableau. Pour ce faire, il faut diviser 1 par le nombre de critère. Dans ce cas-ci, neuf critères sont présents, donc 1st_place_medal:  (1 / 9 = 0,11)
-* Afin d'obtenir la valeur du poids de chacun des critères, il faut multiplier la **somme des rangs** par le **nombre de critères**. Par exemple, le poids du critère du **sol bien drainé** est calculé ainsi (1,56 x 0,11)<br>
+* Par la suite, le **nombre de critères** doit être inscrit au tableau. Pour ce faire, il faut diviser 1 par le nombre de critère. Dans ce cas-ci, neuf critères sont présents, donc un neuvième (1 / 9 = 0,11) doit être inscrit à l'entièreté de la colonne.
+* Afin d'obtenir la valeur du poids de chacun des critères, il faut multiplier la **somme des rangs** par le **nombre de critères**. Par exemple, le poids du critère de la **pente favorable** est calculé ainsi (2,67 x 0,11)<br>
 
 Le paramètre LamdaMax est un paramètre afin de vérifier la cohérence de la pondération, ce qui nous emmène à la prochaine étape.
 
 # **3.0 Vérification de la cohérence du poids des critères** <br>
 
 Cette étape est cruciale pour s'assurer que les pondérations mises à l'étape 1 sont cohérentes. Il faut donc procéder à une suite de calcul afin de la vérifier. La première étape consiste à calculer la valeur **Lambda max** qui représente si la pondération est équitable. S'il s'avère négatif, cela aurait comme effet de mettre en valeur seulement un certain nombre de critères et non l’ensemble. <br>
-* Pour ce faire, il faut multiplier le poids du critère (étape 2) par sa valeur totale dans la **matrice originale** (étape 1). Par exemple, pour le **sol bien drainé**, le résultat est calculé en réalisant cette équation (0,17 × 6,41).<br>
-* La prochaine étape consiste à faire la sommation de l'ensemble de colonne Lambda max (1,11 + 1,17 + 0,93 + 0,89 + 1,00 + 1,06 + 0,89 + 1,30 + 1,24 = 9,59)
+* Pour ce faire, il faut multiplier le poids du critère (étape 2) par sa valeur totale dans la **matrice originale** (étape 1). Par exemple, pour la **pente favorable**, le résultat est calculé en réalisant cette équation (0,30 × 3,07).<br>
+* La prochaine étape consiste à faire la sommation de l'ensemble de colonne Lambda max (0,91 + 1,11 + 0,94 + 1,04 + 1,11 + 0,90 + 1,11 + 1,07 + 1,11 = 9,30)
 
 Une fois que la valeur du Lambda max totale est connu, la cohérence de la matrice doit être calculée avec l'équation suivante <br>
 `CR = CI / RCI` <br>
@@ -54,7 +54,7 @@ Pour calculer le **CI**, il faut utiliser la fonction suivante <br>
 où <br>
 * λmax représente Lambda max total qui est déjà calculé <br>
 * n représente le nombre de critère <br>
-* `Dans ce cas-ci, le **CI** est égal à 0,074` <br><br>
+* `Dans ce cas-ci, le **CI** est égal à 0,04` <br><br>
 
 **RCI** <br>
 Le **RCI** est une valeur constante dans la méthode AHP qui dépend du nombre de critères. Ces valeurs sont représentées dans le tableau suivant. <br>
@@ -64,5 +64,5 @@ Le **RCI** est une valeur constante dans la méthode AHP qui dépend du nombre d
 Dans ce cas-ci, la valeur de **RCI** est de 1,45. <br><br>
 
 **CR** <br>
-La valeur du **CR** dans ce cas-ci est 0,051. <br>
+La valeur du **CR** dans ce cas-ci est 0,03. <br>
 Le but de l'exercice ici est d'avoir une valeur de **CR en bas de 10%, soit en bas de 0,10** qui est la valeur seuil normale pour la méthode AHP. Si le résultat avait été plus grand que 0,10, cela aurait signifié qu’un critère pèse trop dans la pondération. Les étapes 1 à 3 doivent donc être recommencé jusqu'à temps que le CR est en bas de 10%. 

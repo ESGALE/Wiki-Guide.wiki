@@ -16,9 +16,9 @@ Avec l’aide de cette matrice, il est maintenant possible de faire la comparais
 >Matrice originale complétée [Zoom sur l'image](https://i.imgur.com/U6ddZCD.png)<br>
 
 Cette matrice sert à évaluer les critères entre eux, qui servira à leur donner un poids pondéré. Cette matrice se remplit en comparant les critères dans les rangées avec les critères dans les colonnes. Afin de bien cerner la façon de procéder, voici quelques exemples. 
-* Comparons le **sol bien drainé** (rangée) avec le **sol bien drainé** (colonne). Comme on peut le voir dans la matrice originale complété, leur importance est égale, car il s’agit du même critère. Il en est de même pour l’entièreté de la diagonale (les cases grises dans la matrice).
-* Si l’on compare le **sol bien drainé** (rangée) avec le **sol mal drainé** (colonne), une valeur de 3 a été appliquée, car il faut accorder plus d’importance à un sol bien drainé qu’à un sol mal drainé.
-*  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale (les cases vertes). Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, le **sol mal drainé** (rangée) face au **sol bien drainé** (colonne) est un tiers (1/3), car le contraire a été évalué à trois. Pour que cette matrice soit complète, il ne reste plus qu’à faire le **total** des colonnes (la dernière ligne de la matrice).<br><br>
+* Comparons la **pente favorable** (rangée) avec la **pente favorable** (colonne). Comme on peut le voir dans la matrice originale complété, leur importance est égale, car il s’agit du même critère. Il en est de même pour l’entièreté de la diagonale (les cases grises dans la matrice).
+* Si l’on compare la **pente favorable** (rangée) avec la **pente semi favorable** (colonne), une valeur de 4 a été appliquée, car il faut accorder plus d’importance à la pente favorable qu’à une pente semi favorable.
+*  Il faut faire de même pour chaque case du tableau au-dessus de la diagonale (les cases blanches). Les valeurs en dessous de la diagonale sont en fait la réflexion des valeurs au-dessus. Par exemple, la **pente semi favorable**  (rangée) face à la **pente favorable** (colonne) est un tiers (1/4), car le contraire a été évalué à quatre. Pour que cette matrice soit complète, il ne reste plus qu’à faire le **total** des colonnes (la dernière rangée de la matrice).<br><br>
 
 La première étape est maintenant complétée, il faut donc normaliser les poids.
 
@@ -28,9 +28,9 @@ La matrice normalisée a pour objectif de déterminer le poids réel des critèr
 ![](https://i.imgur.com/CPrBUfK.png)
 >Matrice normalisée [Zoom sur l'image](https://i.imgur.com/CPrBUfK.png)
 
-* Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) donc (1 / 6,41=0,16).
-* Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 + 0,22 + 0,17 + 0,12 + 0,19 + 0,15 + 0,17 + 0,23 + 0,17 = 1,56). 
-* Par la suite, le **nombre de critères** doit être inscrit au tableau. Dans ce cas-ci, neuf critères sont présents, donc un neuvième (0,11) doit être inscrit à l’entièreté de la colonne.
+* Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée de la pente favorable face à la pente favorable est obtenue en divisant sa valeur (1) par le total de la colonne (3,07) donc (1 / 3,07 = 0,33).
+* Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère de la pente favorable, le résultat est obtenu en additionnant les neuf valeurs de la rangée de la pente favorable (0,33 + 0,31 + 0,22 + 0,39 + 0,36 + 0,19 + 0,31 + 0,25 + 0,31 = 2,67). 
+* Par la suite, le **nombre de critères** doit être inscrit au tableau. Pour ce faire, il faut diviser 1 par le nombre de critère. Dans ce cas-ci, neuf critères sont présents, donc 1st_place_medal:  (1 / 9 = 0,11)
 * Afin d'obtenir la valeur du poids de chacun des critères, il faut multiplier la **somme des rangs** par le **nombre de critères**. Par exemple, le poids du critère du **sol bien drainé** est calculé ainsi (1,56 x 0,11)<br>
 
 Le paramètre LamdaMax est un paramètre afin de vérifier la cohérence de la pondération, ce qui nous emmène à la prochaine étape.

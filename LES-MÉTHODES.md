@@ -28,12 +28,16 @@ Il est possible de déterminer les types de drainage qui se trouvent sur le site
 * Si les codes de l'IRDA n'offre pas une classification précise pour votre site d'étude, il faut alors se pencher sur les données présente dans la carte écoforestière. Les données peuvent être téléchargées à cette adresse. [Téléchargement](Ajouter l'adresse de la carte écoforestière).   
 
 ## 2.2 Peuplements forestiers
+PARLER DU 4E INVENTAIRE
 La carte écoforestière permet d'avoir accès à plein de donnée intéressante pour l'élaboration d'un sentier.
+### Téléchargement des données
 Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: [Téléchargement](Ajouter l'adresse de la carte écoforestière).      
 Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
 ## 2.3 Pentes
-Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits. Voici les sources principales avec une description de la donnée.   
+EXPLIQUER LA DONNÉE LiDAR
+Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits.
+### Téléchargement des données  
 
 **Canada Ouvert**   
 Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. [Téléchargement](https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995)

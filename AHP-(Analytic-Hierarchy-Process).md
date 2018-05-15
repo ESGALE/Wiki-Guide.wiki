@@ -50,7 +50,7 @@ où <br>
 
 **CI** <br>
 Pour calculer le **CI**, il faut utiliser la fonction suivante <br>
-`CI= λmax-n (n-1)` <br>
+`CI= (λmax-n)/(n-1)` <br>
 où <br>
 * λmax représente Lambda max total qui est déjà calculé <br>
 * n représente le nombre de critère <br>

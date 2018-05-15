@@ -75,4 +75,8 @@ Cette partie consiste à faire des itérations de chemins de moindre coût entre
 ## 4.1 Méthode manuelle
 Allez sur le lien suivant pour voir le processus complet, étape par étape [ici](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Analyse-de-moindre-co%C3%BBt).
 ### 4.1.1 Intégrer les points d'intérêts
-Les corridors vont être tracés en calculant le chemin de moindre coût entre des points d'intérêts. Pour cela, il faut tout d'abord avoir en sa possession quelques endroits où l'on souhaite faire passer les sentiers finaux. 
+Les corridors vont être tracés en calculant le chemin de moindre coût entre des points d'intérêts. Pour cela, il faut tout d'abord avoir en sa possession quelques endroits où l'on souhaite faire passer les sentiers finaux.
+### 4.1.2 Générer une matrice de coût cumulatif
+Il faut à présent générer une matrice de coût cumulatif pour être en mesure d'évaluer le coût de déplacement pour chaque pixel. Pour cela, il faut utiliser l'algorithme "r.cost.points" de GrassGIS, qui est intégré dans QGIS. Cette matrice servira dans l'analyse du chemin de moindre coût à la prochaine étape.
+### 4.1.3 Créer le chemin de moindre coût
+Le chemin de moindre coût se génère en reliant les deux points d'intérêts définis précédemment et à partir de la matrice de coût cumulatif nouvellement créée. L'algorithme "Least Cost Path" de SagaGIS sert à générer le chemin de moindre coût. 

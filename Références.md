@@ -11,8 +11,4 @@
 
 > Est-ce que les projet APP des dernières années sont disponibles sur internet
 
-# PROMETHEE
-
-# ELECTRE
-
 # Analyse des graphs

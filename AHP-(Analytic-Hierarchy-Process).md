@@ -25,7 +25,7 @@ La première étape est maintenant complétée, il faut donc normaliser les poid
 # 2.0 **Normalisation du poids des critères** <br>
 
 La matrice normalisée a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.<br>
-![](https://image.ibb.co/e6Og5S/Matrice_Normalis_e.png)
+![](https://i.imgur.com/CPrBUfK.png)
 >Matrice normalisée
 
 * Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) donc (1 / 6,41=0,16).

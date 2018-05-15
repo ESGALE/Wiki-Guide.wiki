@@ -12,7 +12,7 @@ Une fois la matrice complétée, il faut définir les priorités pour chacun des
 
 Avec l’aide de cette matrice, il est maintenant possible de faire la comparaison entre les paires. Pour ce faire, la matrice originale doit être complétée. 
 
-![](https://image.ibb.co/dL0m5S/Matrice_Originale_Complete.png)
+![](https://i.imgur.com/U6ddZCD.png)
 >Matrice originale complétée<br>
 
 Cette matrice sert à évaluer les critères entre eux, qui servira à leur donner un poids pondéré. Cette matrice se remplit en comparant les critères dans les rangées avec les critères dans les colonnes. Afin de bien cerner la façon de procéder, voici quelques exemples. 

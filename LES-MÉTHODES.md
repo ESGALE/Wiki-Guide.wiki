@@ -7,7 +7,7 @@
 La méthodologie choisie comporte cinq étapes principales qui suivent un ordre logique. La première étape **(1)** consiste donc à déterminer les critères pour élaborer des sentiers pédestres. Pour vous aidez, une section références est disponible directement sur ce wiki. La deuxième étape **(2)** sert à la préparation des couches spatiales, car c’est avec ces dernières que nous allons effectuer nos analyses. Il est important d’avoir les données les plus à jour pour votre site d'étude. La troisième étape **(3)** détermine le poids pour chaque critère car ils n'ont pas tous une importance égale. À partir de cette pondération, il sera possible de créer une matrice de potentiel d'aménagement. Ce qui nous amène à l’étape quatre **(4)** qui consiste de relier les points d'intérêt afin de créer des corridors de sentiers potentiels avec un outil de moindre coûts grâce à la matrice de potentialité. Finalement l'étape cinq **(5)** conduit à la création des corridors finaux ainsi que de leur validation. 
 ## SCHÉMA MÉTHODOLOGIQUE
 
-![](https://image.ibb.co/ig2KUn/Sch_ma2018v3.jpg)
+![](https://i.imgur.com/2mLWFdV.jpg)
 
 # Choix des critères
 > Qu'est-ce qu'on intègre dans cette section?

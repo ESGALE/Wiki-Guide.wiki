@@ -13,7 +13,7 @@ Une fois la matrice complétée, il faut définir les priorités pour chacun des
 Avec l’aide de cette matrice, il est maintenant possible de faire la comparaison entre les paires. Pour ce faire, la matrice originale doit être complétée. 
 
 ![](https://i.imgur.com/U6ddZCD.png)
->Matrice originale complétée<br>
+>Matrice originale complétée [Zoom sur l'image](https://i.imgur.com/U6ddZCD.png)<br>
 
 Cette matrice sert à évaluer les critères entre eux, qui servira à leur donner un poids pondéré. Cette matrice se remplit en comparant les critères dans les rangées avec les critères dans les colonnes. Afin de bien cerner la façon de procéder, voici quelques exemples. 
 * Comparons le **sol bien drainé** (rangée) avec le **sol bien drainé** (colonne). Comme on peut le voir dans la matrice originale complété, leur importance est égale, car il s’agit du même critère. Il en est de même pour l’entièreté de la diagonale (les cases grises dans la matrice).
@@ -26,7 +26,7 @@ La première étape est maintenant complétée, il faut donc normaliser les poid
 
 La matrice normalisée a pour objectif de déterminer le poids réel des critères définis plus tôt ainsi que l’indice lambda qui va servir à déterminer si la pondération de la matrice originale est cohérente. Pour ce faire, une multitude d’étapes structurées doivent être réalisées afin de bien la compléter.<br>
 ![](https://i.imgur.com/CPrBUfK.png)
->Matrice normalisée
+>Matrice normalisée [Zoom sur l'image](https://i.imgur.com/CPrBUfK.png)
 
 * Pour pondérer les critères, il suffit de prendre la valeur indiquée dans la matrice originale et de la diviser par son total. Dans ce cas-ci, la valeur pondérée du sol bien drainé face au sol bien drainé est obtenue en divisant sa valeur (1) par le total de la colonne (6,41) donc (1 / 6,41=0,16).
 * Une fois que l’ensemble des critères a été pondéré, la prochaine étape consiste à faire la **sommation des rangées (Somme des rangs)**. Donc, pour le critère du sol bien drainé, le résultat est obtenu en additionnant les neuf valeurs de la rangée du sol bien drainé (0,16 + 0,22 + 0,17 + 0,12 + 0,19 + 0,15 + 0,17 + 0,23 + 0,17 = 1,56). 

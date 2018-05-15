@@ -8,7 +8,7 @@ Plusieurs défis doivent être relevés pour mener à bien l'objectif. Tout d'ab
 
 Le but d'utiliser des outils géomatiques pour l'élaboration de corridor pour sentiers pédestres est d'éliminer du temps sur le terrain afin d'optimiser les déplacements. En utilisant un MNT très précis (1m-2m), il est possible de calculer la pente du versant en plus de générer un réseau hydrographique détaillé. De plus, en intégrant les données des cartes écoforestières du 4e inventaire, les différents peuplements de la zone ainsi que leur drainage peuvent être connus. Cependant, une validation sur le terrain est indispensable afin de vérifier les résultats.
 
-Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée la version [QGIS](https://www.qgis.org/fr/site/forusers/download.html) 2.18.
+Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée la version [QGIS](https://www.qgis.org/fr/site/forusers/download.html) 2.18.12. 
 
 
 ## Des corridors de sentier à la porté de votre main <br>

@@ -2,7 +2,7 @@ Sur cette page, l’ensemble des étapes à suivre seront détaillé, à l'aide 
 # 1.0 **Évaluation de chacun des critères** <br>
 Le principe ici est d'insérer dans un tableau, **la matrice originale**, l'ensemble des critères sur l'axe des x et l'axe des y, comme présenté ici.<br>
 ![](https://i.imgur.com/01AO1Ah.png) <br>
->Matrice originale <br>
+>Matrice originale [Zoom sur l'image](https://i.imgur.com/01AO1Ah.png)<br>
  
 Dans cette exemple, neuf critères ont été choisit pour déterminer les meilleurs zones de sentiers pédestres.
 Une fois la matrice complétée, il faut définir les priorités pour chacun des critères. Afin de rendre cette tâche plus facile, il existe une **matrice des priorités** indiquant le degré d'importance qu'un critère peut avoir face d'un autre

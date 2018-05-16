@@ -29,7 +29,7 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 > En additionnant l'ensemble des critères pondéré avec AHP, nous obtenons une matrice de potentialité 
 
 4. Analyse de moindre de coût <br>
-![](https://image.ibb.co/fjgjmc/Corridors.png)
+![](https://i.imgur.com/3ZjgjtP.png)
 > Avec l'analyse des graphs permet d'obtenir des corridors de sentiers potentiels.
 
 

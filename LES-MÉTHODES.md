@@ -10,13 +10,13 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 ![](https://i.imgur.com/2mLWFdV.jpg)
 
 # Choix des critères
-> Qu'est-ce qu'on intègre dans cette section?
+> AJOUTER TEXTE DU RAPPORT
 
 # 2. PRÉTRAITEMENT DES DONNÉES
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## 2.1 Drainage
-AJOUTER LE TEXTE DU RAPPORT
+> AJOUTER LE TEXTE DU RAPPORT
 
 Il est possible de déterminer les types de drainage qui se trouvent sur le site d'étude avec des données à références spatiales. Toutefois, dépendamment de l'emplacement du site d'étude, ce ne seront pas les mêmes données qui seront utilisées. En effet, l'IRDA propose des données très détaillées pour le drainage dans des sites agricoles. Cependant, en milieu forestier, les codes inclus dans les attributs des cartes écoforestière du 4e inventaire seront plus précis.    
 ### Téléchargement des données
@@ -46,7 +46,7 @@ Le ministère de Ressources naturelles Canada offre des données MNT de haute pr
 Les milieux humides sont des éléments qu'il faut considérer comme zone de à éviter. En premier lieu, il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici](http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195).
 
 ## 2.4 Site d'étude
-bla bla bla
+> AJOUTER TEXTE DU RAPPORT
 
 ## 2.5 Uniformiser les données avec la zone d'étude
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.

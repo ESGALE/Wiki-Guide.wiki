@@ -16,7 +16,7 @@ Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée 
 En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous aurez des corridors de sentier pédestre ressemblant à les images ci-dessous. <br>
 
 1. Site au départ <br>
-![](https://image.ibb.co/dktx6c/Zone_d_tude.png)
+![](https://i.imgur.com/Kp1aKVG.png)
 > Notre zone à l'étude se situait à la réserve naturelle des montagnes vertes
 
 2. Intégration des données géomatique <br>

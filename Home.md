@@ -30,6 +30,6 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 
 4. Analyse de moindre de coût <br>
 ![](https://i.imgur.com/3ZjgjtP.png)
-> Avec l'analyse des graphs permet d'obtenir des corridors de sentiers potentiels.
+> Utilisation d'un processus itératif pour l'obtention de différents corridors potentiels pour l'aménagement de sentier de randonnée pédestre dans la réserve naturelle des montagnes vertes
 
 

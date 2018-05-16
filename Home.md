@@ -11,7 +11,7 @@ Le but d'utiliser des outils géomatiques pour l'élaboration de corridor pour s
 Afin d'utiliser l'outil offert par ESGALE, il est recommandé de téléchargée la version [QGIS](https://www.qgis.org/fr/site/forusers/download.html) 2.18.12. 
 
 
-## Des corridors de sentier à la porté de votre main <br>
+## Procédure de création de corridors de randonnée pédestre  <br>
 
 En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous aurez des corridors de sentier pédestre ressemblant à les images ci-dessous. <br>
 
@@ -21,14 +21,14 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 
 2. Intégration des données géomatique <br>
 ![](https://i.imgur.com/AtnUUXZ.png)
-> Avec le MNT, il est possible d'extraire les pentes et les cours d'eau
+> Avec le MNT, il est possible d'extraire les pentes et les cours d'eau <br>
 > L'ajout des données écoforestière permet d'extraire le type de drainage
 
 3. Exemple de matrice de potentialité <br>
 ![](https://image.ibb.co/jkiEmc/Matrice_Potentialit.png)
 > En additionnant l'ensemble des critères pondéré avec AHP, nous obtenons une matrice de potentialité 
 
-4. Analyse des graphs <br>
+4. Analyse de moindre de coût <br>
 ![](https://image.ibb.co/fjgjmc/Corridors.png)
 > Avec l'analyse des graphs permet d'obtenir des corridors de sentiers potentiels.
 

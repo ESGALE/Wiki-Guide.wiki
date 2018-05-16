@@ -25,7 +25,7 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 > L'ajout des données écoforestière permet d'extraire le type de drainage
 
 3. Exemple de matrice de potentialité <br>
-![](https://image.ibb.co/jkiEmc/Matrice_Potentialit.png)
+![](https://i.imgur.com/NDvqJvw.png)
 > En additionnant l'ensemble des critères pondéré avec AHP, nous obtenons une matrice de potentialité 
 
 4. Analyse de moindre de coût <br>

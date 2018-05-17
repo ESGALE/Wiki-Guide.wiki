@@ -1,7 +1,7 @@
-## 4.1. Intégrer les points d'intérêts
+# 4.1. Intégrer les points d'intérêts
 Dans un premier temps, il faut importer deux points d'intérêts dans le logiciel dans le but de tracer des corridors potentiels entre ceux-ci. Les points doivent être sur des fichiers de forme séparé (shp).
 
-## 4.2. Créer la matrice de coûts cumulatifs
+# 4.2. Créer la matrice de coûts cumulatifs
 Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cette matrice sert à calculer pour chaque pixel, le coût de déplacement minimal pour s'y rendre à partir d'un point de départ, dans notre cas, un point d'intérêt. Cette matrice va servir dans l'élaboration du chemin de moindre coûts. Pour cela, il faut utiliser l'algorithme **r.cost.points** issus de Grass GIS*.
 
 > *Cet algorithme peut être trouvé en allant dans la boîte à outils. Celle-ci se retrouve sous l'onglet **Traitement**. Il est possible que la boîte à outils ne s'y retrouve pas. Dans ce cas, il faut aller sous l'onglet **Extension** -> **Installer/gérer les extensions** et installer l'extension **Processing**. Suite à cela, la boîte à outils devraient se retrouver sous l'onglet **Traitement**.
@@ -16,5 +16,9 @@ Les autres options n'ont pas besoin d'être modifiées pour que le processus fon
 
 [insérer l'image du résultat du coût cumulatif]
 
-## 4.3 Créer le chemin de moindre coûts
+# 4.3 Créer le chemin de moindre coûts
+Dans un troisième temps, il faut calculer le chemin de moindre coûts à partir de l'algorithme **Least cost paths** issu de **Saga GIS**. L'algorithme peut se trouver en allant dans la barre de recherche de la boîte à outils. Sa fonction est de calculer le chemin le moins coûteux avec la matrice de coûts cumulatifs entre les points de départ et d'arrivée.
 
+[Insérer l'image de la fenêtre de least cost path]
+
+La première boîte, **Source Point(s)**, doit contenir **uniquement le deuxième point**, soit le point d'arrivée. La raison est que la matrice du coût cumulatif commence à partir du point de départ, donc laisser le point de départ présent à l'étape du chemin de moindre coût ferait en sorte que l'algorithme choisirait le point de départ comme point d'arrivée puisque c'est le moins coûteux.

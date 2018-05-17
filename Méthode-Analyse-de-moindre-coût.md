@@ -11,9 +11,10 @@ Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cett
 La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape générale 3.   
 La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.   
 La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.   
-Finalement, la boîte **Cumulative cost** doit contenir le chemin ainsi que le nom du fichier désiré en sortie.
+Finalement, la boîte **Cumulative cost** doit contenir le chemin ainsi que le nom du fichier désiré en sortie.   
+Les autres options n'ont pas besoin d'être modifiées pour que le processus fonctionne convenablement. 
 
-
+[insérer l'image du résultat du coût cumulatif]
 
 # 4.3 Créer le chemin de moindre coûts
 

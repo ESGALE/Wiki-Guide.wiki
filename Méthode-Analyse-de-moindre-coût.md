@@ -1,7 +1,7 @@
-# 1. Intégrer les points d'intérêts
+# 4.1. Intégrer les points d'intérêts
 Dans un premier temps, il faut importer deux points d'intérêts dans le logiciel dans le but de tracer des corridors potentiels entre ceux-ci. Les points doivent être sur des fichiers de forme séparé (shp).
 
-# 2. Créer la matrice de coûts cumulatifs
+# 4.2. Créer la matrice de coûts cumulatifs
 Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cette matrice sert à calculer pour chaque pixel, le coût de déplacement minimal pour s'y rendre à partir d'un point de départ, dans notre cas, un point d'intérêt. Cette matrice va servir dans l'élaboration du chemin de moindre coûts. Pour cela, il faut utiliser l'algorithme **r.cost.points** issus de Grass GIS*.
 
 > *Cet algorithme peut être trouvé en allant dans la boîte à outils. Celle-ci se retrouve sous l'onglet **Traitement**. Il est possible que la boîte à outils ne s'y retrouve pas. Dans ce cas, il faut aller sous l'onglet **Extension** -> **Installer/gérer les extensions** et installer l'extension **Processing**. Suite à cela, la boîte à outils devraient se retrouver sous l'onglet **Traitement**.
@@ -10,6 +10,10 @@ Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cett
 
 La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape générale 3.   
 La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.   
-La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.
+La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.   
+Finalement, la boîte **Cumulative cost**
 
+
+
+# 4.3 Créer le chemin de moindre coûts
 

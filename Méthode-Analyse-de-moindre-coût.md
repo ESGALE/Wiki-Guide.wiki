@@ -8,3 +8,5 @@ Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cett
 
 [Insérer l'image de la fenêtre de coût cumulatif]
 
+La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape 
+

@@ -9,7 +9,9 @@ Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cett
 [Insérer l'image de la fenêtre de coût cumulatif]
 
 La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape générale 3.
+
 La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.
+
 La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.
 
 

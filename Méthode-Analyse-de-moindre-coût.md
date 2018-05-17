@@ -1,2 +1,2 @@
 # 1. Intégrer les points d'intérêts
-La première étape consiste à utiliser les points d'intérêts pour tracer les corridors potentiels.
+Dans un premier temps, il faut importer deux points d'intérêts dans le logiciel pour tracer des corridors potentiels entre ceux-ci.

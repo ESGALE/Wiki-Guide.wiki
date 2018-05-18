@@ -85,3 +85,5 @@ Dans la partie de droite, il faut choisir le chemin, le nom du fichier ainsi que
 Ensuite, il faut écrire l'équation suivante dans l'espace désigné à cet effet dans le bas de la fenêtre:
 `"Tampon@1" + 1`
 
+## 4.4.6 Ajouter le poids sur la matrice de pontentialité
+Il ne reste qu'une étape pour avoir une nouvelle matrice de potentialité. Il s'agit de multiplier la matrice créée à l'étape 4.4.5 avec la matrice de potentialité 

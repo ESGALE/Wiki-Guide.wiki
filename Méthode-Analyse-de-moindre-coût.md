@@ -43,4 +43,4 @@ Premièrement, il faut créer une zone tampon sur le chemin de moindre coût obt
 
 [Insérer l'image du résultat du buffer]
 
-
+## 4.4.2 Ajouter 

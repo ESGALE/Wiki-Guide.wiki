@@ -12,6 +12,7 @@ Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cett
 * La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.   
 * La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.   
 * Finalement, la boîte **Cumulative cost** doit contenir le chemin ainsi que le nom du fichier désiré en sortie.   
+
 Les autres options n'ont pas besoin d'être modifiées pour que le processus fonctionne convenablement. 
 
 [insérer l'image du résultat du coût cumulatif]
@@ -25,3 +26,6 @@ Dans un troisième temps, il faut calculer le chemin de moindre coûts à partir
 * La deuxième boîte, **Accumulated cost**, doit contenir la matrice de coûts cumulatifs.
 * La dernière boîte, **Profile (lines)**, doit contenir le chemin et le nom du fichier de sortie désiré.
 
+[Insérer l'image du chemin de moindre coût]
+
+# 4.4 

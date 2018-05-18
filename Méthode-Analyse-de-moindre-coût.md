@@ -59,5 +59,5 @@ Dans le cadre de l'exercice, la valeur ajoutée suite à chaque itération est d
 [Insérer l'image de la valeur des champs]
 
 ## 4.4.4 Rasteriser la couche
-
+Dans le but d'ajouter un poids sur la matrice de potentialité, il faut convertir la couche en raster. Pour cela, il faut utiliser l'algorithme **Rasteriser (vecteur vers raster)** dans l'onglet **Raster**.
 

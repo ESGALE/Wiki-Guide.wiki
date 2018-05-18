@@ -28,4 +28,6 @@ Dans un troisième temps, il faut calculer le chemin de moindre coûts à partir
 
 [Insérer l'image du chemin de moindre coût]
 
-# 4.4 
+# 4.4 Itérer le processus
+# 4.4.1 Créer une zone tampon
+

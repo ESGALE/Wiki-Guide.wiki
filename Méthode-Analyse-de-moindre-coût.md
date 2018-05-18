@@ -1,4 +1,4 @@
-***Attention!!
+### Attention!
 La méthode manuelle n'est pas à recommander puisque la méthode automatique vis le plugin fonctionne bien. Pour des raisons hors de notre contrôle, l'algorithme **Least cost paths** ne fonctionne pas convenablement sur QGIS 2.18.12. Par contre, l'algorithme fonctionne bien sur 2.16.0. C'est crissement cave, c'est de l'osti de marde notre projet...
 
 # 4.1. Intégrer les points d'intérêts

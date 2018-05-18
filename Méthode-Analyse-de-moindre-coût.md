@@ -93,5 +93,13 @@ Il ne reste qu'une étape pour avoir une nouvelle matrice de potentialité. Il s
 Dans cette fenêtre il faut faire les mêmes étapes qu'à l'étape 4.4.5 mais l'équation est différente. Celle-ci devrait ressembler à cela:   
 `"MatriceDePotentialite@1" x "TamponSum1@1"`
 
-Et le résultat final 
+La nouvelle matrice de potentialité a maintenant un poids supplémentaire de 10% pour un corridor de 10 mètres de large sur le chemin de moindre coût.
+
+[Insérer l'image du résultat de matpotiter1]
+
+On peut voir les légères variations aux endroits où le corridor passait.
+
+## 4.4.7 Répéter le processus jusqu'à satisfaction
+Maintenant qu'une nouvelle matrice de potentialité est générée, il suffit de répéter les étapes 4.2 à 4.4 jusqu'à avoir un nombre de corridors désirés.
+
 

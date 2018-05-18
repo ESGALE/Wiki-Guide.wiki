@@ -29,5 +29,10 @@ Dans un troisième temps, il faut calculer le chemin de moindre coûts à partir
 [Insérer l'image du chemin de moindre coût]
 
 # 4.4 Itérer le processus
+La méthode actuelle manque un élément important pour qu'elle soit efficace. Elle ne crée qu'un chemin, soit celui le moins coûteux. Pour régler le problème, il faut créer un processus itératif qui va ajouter un coût de déplacement supplémentaire sur la matrice de potentialité après qu'un chemin de moindre coût soit généré. Par la suite, il suffit de répéter les étapes précédentes pour obtenir un nouveau chemin de moindre coût qui considère la nouvelle matrice de potentialité.
 # 4.4.1 Créer une zone tampon
+Premièrement, il faut créer une zone tampon sur le chemin de moindre coût obtenu précédemment. Pour cela, utilisez l'algorithme **Distance tampon fixe**, de QGIS.
+
+[Insérer l'image de la fenêtre de buffer]
+
 

@@ -31,9 +31,11 @@ Dans un troisième temps, il faut calculer le chemin de moindre coût à partir 
 # 4.4 Itérer le processus
 La méthode actuelle manque un élément important pour qu'elle soit efficace. Elle ne crée qu'un chemin, soit celui le moins coûteux. Pour régler le problème, il faut créer un processus itératif qui va ajouter un coût de déplacement supplémentaire sur la matrice de potentialité après qu'un chemin de moindre coût soit généré. Par la suite, il suffit de répéter les étapes précédentes pour obtenir un nouveau chemin de moindre coût qui considère la nouvelle matrice de potentialité.
 # 4.4.1 Créer une zone tampon
-Premièrement, il faut créer une zone tampon sur le chemin de moindre coût obtenu précédemment. Pour cela, utilisez l'algorithme **Distance tampon fixe**, de QGIS.
+Premièrement, il faut créer une zone tampon sur le chemin de moindre coût obtenu précédemment. Celle-ci sert à donner une largeur définie au chemin qui a été créé. De cette manière, Pour exécuter cette commande, utilisez l'algorithme **Distance tampon fixe**, de QGIS, retrouvé sous l'onglet **Vecteur** -> **Outils de géotraitement**.
 
 [Insérer l'image de la fenêtre de buffer]
 
 * La première boîte, **Couche en entrée**, doit contenir la couche vectorielle du chemin de moindre coût obtenu suite à l'étape 4.3.
-* La deuxième boîte, **Distance**, doit contenir le rayon de la zone tampon désirée (en m).
+* La deuxième boîte, **Distance**, doit contenir le rayon de la zone tampon désirée (en m). En d'autres mots, si l'utilisateur mets une valeur de "5" m, l'algorithme va créer une zone tampon sur le chemin d'une largeur totale de 10 m, soit 5 m de chaque côté.
+* La troisième boîte, **Segments**, sert à définir la précision des contours de la zone tampon. Plus le nombre est élevé, plus le polygone généré sera précis. La valeur par défaut de "5" est amplement convenable pour le but de l'exercice.
+* 

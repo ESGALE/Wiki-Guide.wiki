@@ -73,5 +73,5 @@ Le résultat devrait ressembler à cela:
 [Insérer l'image rasterize output]
 
 ## 4.4.5 Ajuster la valeur du raster
-L'étape suivante consiste à prendre le raster créé et de faire une addition de "1" sur l'ensemble des pixels. Pour l'instant, les pixels du raster ont des valeurs de 0 ou de 0,1 
+L'étape suivante consiste à prendre le raster créé et de faire une addition de "1" sur l'ensemble des pixels. Pour l'instant, les pixels du raster ont des valeurs de 0 ou de 0,1. L'objectif est d'avoir des valeurs de "1" pour les pixels inchangés et des valeurs de "0.1" pour les pixels où le corridor est passé.
 

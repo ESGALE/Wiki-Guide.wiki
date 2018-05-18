@@ -54,4 +54,10 @@ Il faut à présent ajouter un nouveau champ dans la couche de la zone tampon. P
 [Insérer l'image de l'ajout d'un champ]
 
 Le nouveau champ doit être de type **Nombre décimal (double)** pour être sûr qu'il n'y aura pas de problème avec le format.    
-Dans le cadre de l'exercice, la valeur ajoutée suite à chaque itération est de 10%. Pour cela, il faut mettre une valeur de "0.1" dans le nouveau champ pour l'entité contenant la zone tampon du chemin de moindre coût. Il faut mettre une valeur 
+Dans le cadre de l'exercice, la valeur ajoutée suite à chaque itération est de 10%. Pour cela, la valeur "0.1" doit être mise dans le nouveau champ pour l'entité contenant la zone tampon du chemin de moindre coût. Il faut mettre une valeur de "0" pour l'entité qui sert à conserver la couverture de la matrice de potentialité.
+
+[Insérer l'image de la valeur des champs]
+
+## 4.4.4 Rasteriser la couche
+
+

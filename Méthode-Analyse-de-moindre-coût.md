@@ -76,9 +76,12 @@ Le résultat devrait ressembler à cela:
 [Insérer l'image rasterize output]
 
 ## 4.4.5 Ajuster la valeur du raster
-L'étape suivante consiste à prendre le raster créé et de faire une addition de "1" sur l'ensemble des pixels. Pour l'instant, les pixels du raster ont des valeurs de 0 ou de 0,1. L'objectif est d'avoir des valeurs de "1" pour les pixels inchangés et des valeurs de "0.1" pour les pixels où le corridor est passé. La raison est que [Ajouter pourquoi il faut faire ça de même]. Pour faire cette manipulation, il faut utiliser la **Calculatrice raster**, qui se trouve sous l'onglet **Raster**.
+L'étape suivante consiste à prendre le raster créé et de faire une addition de "1" sur l'ensemble des pixels. Pour l'instant, les pixels du raster ont des valeurs de 0 ou de 0,1. L'objectif est d'avoir des valeurs de "1" pour les pixels inchangés et des valeurs de "0.1" pour les pixels où le corridor est passé. Il faut procéder de cette manière car sinon les valeurs à l'extérieur des polygones vont être de "0", faisant un raster avec des valeurs de 0, 1 et 1,1. Il faut utiliser la **Calculatrice raster**, qui se trouve sous l'onglet **Raster** pour faire cette manipulation.
 
 [Insérer l'image de tampon sum]
 
-Dans la partie de droite, il faut choisir le chemin, le nom du fichier ainsi que le format de sortie. Le format désiré est le **GeoTIFF**. Il est important de s'assurer d'avoir la bonne emprise, en appuyant sur le bouton **Emprise actuelle de la couche**.
+Dans la partie de droite, il faut choisir le chemin, le nom du fichier ainsi que le format de sortie. Le format désiré est le **GeoTIFF**. Il est important de s'assurer d'avoir la bonne emprise, en appuyant sur le bouton **Emprise actuelle de la couche**. Il est également important de s'assurer que toutes les couches soient dans la même projection, c'est-à-dire le SCR dans la fenêtre de commande.
+
+Ensuite, il faut écrire l'équation suivante dans l'espace désigné à cet effet dans le bas de la fenêtre:
+`"Tampon@1" + 1`
 

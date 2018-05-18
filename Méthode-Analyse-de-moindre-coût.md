@@ -8,10 +8,10 @@ Dans un deuxième temps, il faut concevoir la matrice de coûts cumulatifs. Cett
 
 [Insérer l'image de la fenêtre de coût cumulatif]
 
-La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape générale 3.   
-La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.   
-La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.   
-Finalement, la boîte **Cumulative cost** doit contenir le chemin ainsi que le nom du fichier désiré en sortie.   
+* La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape générale 3.   
+* La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.   
+* La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.   
+* Finalement, la boîte **Cumulative cost** doit contenir le chemin ainsi que le nom du fichier désiré en sortie.   
 Les autres options n'ont pas besoin d'être modifiées pour que le processus fonctionne convenablement. 
 
 [insérer l'image du résultat du coût cumulatif]
@@ -21,5 +21,7 @@ Dans un troisième temps, il faut calculer le chemin de moindre coûts à partir
 
 [Insérer l'image de la fenêtre de least cost path]
 
-La première boîte, **Source Point(s)**, doit contenir **uniquement le deuxième point**, soit le point d'arrivée. La raison est que la matrice du coût cumulatif commence à partir du point de départ, donc laisser le point de départ présent à l'étape du chemin de moindre coût ferait en sorte que l'algorithme choisirait le point de départ comme point d'arrivée puisque c'est le moins coûteux.   
-La deuxième boîte, **Accumulated cost**, doit contenir la matrice de coûts cumulatifs.
+* La première boîte, **Source Point(s)**, doit contenir **uniquement le deuxième point**, soit le point d'arrivée. La raison est que la matrice du coût cumulatif commence à partir du point de départ, donc laisser le point de départ présent à l'étape du chemin de moindre coût ferait en sorte que l'algorithme choisirait le point de départ comme point d'arrivée puisque c'est le moins coûteux.
+* La deuxième boîte, **Accumulated cost**, doit contenir la matrice de coûts cumulatifs.
+* La dernière boîte, **Profile (lines)**, doit contenir le chemin et le nom du fichier de sortie désiré.
+

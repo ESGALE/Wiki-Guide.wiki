@@ -93,3 +93,5 @@ Il ne reste qu'une étape pour avoir une nouvelle matrice de potentialité. Il s
 Dans cette fenêtre il faut faire les mêmes étapes qu'à l'étape 4.4.5 mais l'équation est différente. Celle-ci devrait ressembler à cela:   
 `"MatriceDePotentialite@1" x "TamponSum1@1"`
 
+Et le résultat final 
+

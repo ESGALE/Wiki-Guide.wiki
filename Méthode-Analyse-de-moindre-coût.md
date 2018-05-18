@@ -9,7 +9,7 @@ Dans un deuxième temps, il faut concevoir la matrice de coût cumulatif. Cette 
 
 > *Cet algorithme peut être trouvé en allant dans la boîte à outils. Celle-ci se retrouve sous l'onglet **Traitement**. Il est possible que la boîte à outils ne s'y retrouve pas. Dans ce cas, il faut aller sous l'onglet **Extension** -> **Installer/gérer les extensions** et installer l'extension **Processing**. Suite à cela, la boîte à outils devraient se retrouver sous l'onglet **Traitement**.
 
-[Insérer l'image de la fenêtre de coût cumulatif]
+![](https://i.imgur.com/b9YilWn.png)
 
 * La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape générale 3.   
 * La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.   
@@ -18,7 +18,7 @@ Dans un deuxième temps, il faut concevoir la matrice de coût cumulatif. Cette 
 
 Les autres options n'ont pas besoin d'être modifiées pour que le processus fonctionne convenablement. 
 
-[insérer l'image du résultat du coût cumulatif]
+![](https://i.imgur.com/RxQL23W.png)
 
 # 4.3 Créer le chemin de moindre coûts
 Dans un troisième temps, il faut calculer le chemin de moindre coût à partir de l'algorithme **Least cost paths** issu de **Saga GIS**. L'algorithme peut se trouver en allant dans la barre de recherche de la boîte à outils. Sa fonction est de calculer le chemin le moins coûteux avec la matrice de coût cumulatif entre les points de départ et d'arrivée.

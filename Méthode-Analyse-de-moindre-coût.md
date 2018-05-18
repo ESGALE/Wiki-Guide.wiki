@@ -1,5 +1,5 @@
 # 4.1. Intégrer les points d'intérêts
-Dans un premier temps, il faut importer deux points d'intérêts dans le logiciel dans le but de tracer des corridors potentiels entre ceux-ci. Les points doivent être sur des fichiers de forme séparé (shp).
+Dans un premier temps, il faut importer deux points d'intérêts dans le logiciel dans le but de tracer des corridors potentiels entre ceux-ci. Les points doivent être sur des fichiers shapefiles séparés, donc un point par shapefile.
 
 # 4.2. Créer la matrice de coût cumulatif
 Dans un deuxième temps, il faut concevoir la matrice de coût cumulatif. Cette matrice sert à calculer pour chaque pixel, le coût de déplacement minimal pour s'y rendre à partir d'un point de départ, dans notre cas, un point d'intérêt. Cette matrice va servir dans l'élaboration du chemin de moindre coût. Pour cela, il faut utiliser l'algorithme **r.cost.points** issu de Grass GIS*.
@@ -39,3 +39,8 @@ Premièrement, il faut créer une zone tampon sur le chemin de moindre coût obt
 * La deuxième boîte, **Distance**, doit contenir le rayon de la zone tampon désirée (en m). En d'autres mots, si l'utilisateur mets une valeur de "5" m, l'algorithme va créer une zone tampon sur le chemin d'une largeur totale de 10 m, soit 5 m de chaque côté.
 * La troisième boîte, **Segments**, sert à définir la précision des contours de la zone tampon. Plus le nombre est élevé, plus le polygone généré sera précis. La valeur par défaut de "5" est amplement convenable pour le but de l'exercice.
 * La quatrième boîte, **Dissoudre le résultat**, sert à fusionner les différentes entités dans une même couche en une seule entité. Cette option n'est pas nécessaire pour l'utilisation que l'on fait de l'algorithme car il n'y a qu'une seule entité dans la couche de toute manière. Vous pouvez donc laisser la boîte décochée.
+* La cinquième boîte, **Tampon**, doit contenir le chemin et le nom du fichier de sortie désiré.
+
+[Insérer l'image du résultat du buffer]
+
+

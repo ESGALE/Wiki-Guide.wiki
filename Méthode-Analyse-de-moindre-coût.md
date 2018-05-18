@@ -59,11 +59,19 @@ Dans le cadre de l'exercice, la valeur ajoutée suite à chaque itération est d
 [Insérer l'image de la valeur des champs]
 
 ## 4.4.4 Rasteriser la couche
-Dans le but d'ajouter un poids sur la matrice de potentialité, il faut convertir la couche en raster. Pour cela, il faut utiliser l'algorithme **Rastériser (vecteur vers raster)** dans l'onglet **Raster**.
+Dans le but d'ajouter un poids sur la matrice de potentialité, il faut convertir la couche en raster. Pour cela, il faut utiliser l'algorithme **Rastériser (vecteur vers raster)** dans l'onglet **Raster** -> **Conversion**.
 
 [Insérer l'image de rastériser]
 
 * La première boîte, **Fichier source (shapefile)**, doit contenir la couche que l'on souhaite rastériser, soit la couche tampon dans le cas échéant.
 * La deuxième boîte, **Champ d'attribut**, doit contenir le nom du champ dans lequel les poids (0 et 0.1) se retrouvent.
-* La troisième boîte, ** Fichier de sortie pour les vecteurs rastérisés**, doit contenir le chemin et le nom du fichier de sortie désiré. Si une 
+* La troisième boîte, ** Fichier de sortie pour les vecteurs rastérisés**, doit contenir le chemin et le nom du fichier de sortie désiré. Si le nom du fichier de sortie n'existe pas encore, une fenêtre d'avertissement va apparaître indiquant que le fichier a été créé.
+* Les autres paramètres peuvent rester par défaut.
+
+Le résultat devrait ressembler à cela:
+
+[Insérer l'image rasterize output]
+
+## 4.4.5 Ajuster la valeur du raster
+L'étape suivante consiste à prendre le raster créé et de faire une addition de "1" sur l'ensemble des pixels. Pour l'instant, les pixels du raster ont des valeurs de 0 ou de 0,1 
 

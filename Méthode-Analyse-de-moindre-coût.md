@@ -43,4 +43,15 @@ Premièrement, il faut créer une zone tampon sur le chemin de moindre coût obt
 
 [Insérer l'image du résultat du buffer]
 
-## 4.4.2 Ajouter 
+## 4.4.2 Ajout d'une nouvelle entité
+À ce point, il faut créer une nouvelle entité qui va avoir une couverture similaire à la matrice de potentialité. Par contre, la nouvelle entité ne doit pas couvrir la zone tampon. Cette étape est importante car elle permet de conserver la bonne couverture lors des étapes postérieures. Le résultat devrait ressembler à cela:
+
+[Insérer l'image de la couverture buffer]
+
+## 4.4.3 Ajout d'un nouveau champ "Poids"
+Il faut à présent ajouter un nouveau champ dans la couche de la zone tampon. Pour cela, il faut aller dans la table d'attributs pour accéder au bouton d'ajout de champ.
+
+[Insérer l'image de l'ajout d'un champ]
+
+Le nouveau champ doit être de type **Nombre décimal (double)** pour être sûr qu'il n'y aura pas de problème avec le format.    
+Dans le cadre de l'exercice, la valeur ajoutée suite à chaque itération est de 10%. Pour cela, il faut mettre une valeur de "0.1" dans le nouveau champ pour l'entité contenant la zone tampon du chemin de moindre coût. Il faut mettre une valeur 

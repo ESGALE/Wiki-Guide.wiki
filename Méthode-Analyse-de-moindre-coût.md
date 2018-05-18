@@ -86,4 +86,10 @@ Ensuite, il faut écrire l'équation suivante dans l'espace désigné à cet eff
 `"Tampon@1" + 1`
 
 ## 4.4.6 Ajouter le poids sur la matrice de pontentialité
-Il ne reste qu'une étape pour avoir une nouvelle matrice de potentialité. Il s'agit de multiplier la matrice créée à l'étape 4.4.5 avec la matrice de potentialité 
+Il ne reste qu'une étape pour avoir une nouvelle matrice de potentialité. Il s'agit de multiplier la matrice créée à l'étape 4.4.5 avec la matrice de potentialité dans la **Calculatrice raster**.
+
+[Insérer l'image de la fenêtre pour matpot iter 1]
+
+Dans cette fenêtre il faut faire les mêmes étapes qu'à l'étape 4.4.5 mais l'équation est différente. Celle-ci devrait ressembler à cela:   
+'"MatriceDePotentialite@1" x "TamponSum1@1"'
+

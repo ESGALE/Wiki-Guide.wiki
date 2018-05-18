@@ -76,13 +76,13 @@ Intégrer texte du rapport
 # 4. Analyse du chemin de moindre coût
 Cette partie consiste à faire des itérations de chemins de moindre coût entre des points d'intérêts à partir de la matrice de potentialité générée précédemment. Cette étape peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin. Pour les besoins de l'exercice, la méthode manuelle et automatisée seront présentées.
 
-## 4.1 Méthode manuelle
 Allez sur le lien suivant pour voir le processus complet, étape par étape [ici](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Analyse-de-moindre-co%C3%BBt).
-### 4.1.1 Intégrer les points d'intérêts
+
+## 4.1 Intégrer les points d'intérêts
 Les corridors vont être tracés en calculant le chemin de moindre coût entre des points d'intérêts. Pour cela, il faut tout d'abord avoir en sa possession quelques endroits où l'on souhaite faire passer les sentiers finaux.
-### 4.1.2 Générer une matrice de coût cumulatif
+## 4.2 Générer une matrice de coût cumulatif
 Il faut à présent générer une matrice de coût cumulatif pour être en mesure d'évaluer le coût de déplacement pour chaque pixel. Pour cela, il faut utiliser l'algorithme "r.cost.points" de GrassGIS, qui est intégré dans QGIS. Cette matrice servira dans l'analyse du chemin de moindre coût à la prochaine étape.
-### 4.1.3 Créer le chemin de moindre coût
+## 4.3 Créer le chemin de moindre coût
 Le chemin de moindre coût se génère en reliant les deux points d'intérêts définis précédemment et à partir de la matrice de coût cumulatif nouvellement créée. L'algorithme "Least Cost Path" de SagaGIS sert à générer le chemin de moindre coût.
-### 4.1.4 Itérer le processus
-Les étapes précédentes ont l'inconvénient de ne générer qu'un seul chemin de moindre coût. Pour corriger cette limitation, il faut exécuter plusieurs itérations. La méthode est simple. Il suffit de créer une zone tampon sur le chemin de moindre coût et d'y ajouter un poids supplémentaire. Ce poids est ensuite ajouté à la matrice de potentialité originale. Il suffit ensuite de refaire les étapes de **4.1.2 à 4.1.4** jusqu'à obtenir le nombre de chemins désirés.
+## 4.4 Itérer le processus
+Les étapes précédentes ont l'inconvénient de ne générer qu'un seul chemin de moindre coût. Pour corriger cette limitation, il faut exécuter plusieurs itérations. La méthode est simple. Il suffit de créer une zone tampon sur le chemin de moindre coût et d'y ajouter un poids supplémentaire. Ce poids est ensuite ajouté à la matrice de potentialité originale. Il suffit ensuite de refaire les étapes de **4.2 à 4.4** jusqu'à obtenir le nombre de chemins désirés.

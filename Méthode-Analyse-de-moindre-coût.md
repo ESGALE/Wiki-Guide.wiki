@@ -91,5 +91,5 @@ Il ne reste qu'une étape pour avoir une nouvelle matrice de potentialité. Il s
 [Insérer l'image de la fenêtre pour matpot iter 1]
 
 Dans cette fenêtre il faut faire les mêmes étapes qu'à l'étape 4.4.5 mais l'équation est différente. Celle-ci devrait ressembler à cela:   
-'"MatriceDePotentialite@1" x "TamponSum1@1"'
+`"MatriceDePotentialite@1" x "TamponSum1@1"`
 

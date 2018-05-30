@@ -12,6 +12,7 @@
 * [Description Plugin Qgis](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin)<br>
    * [Paramètres généraux](https://github.com/ESGALE/Wiki-Guide/wiki/Param%C3%A8tres-g%C3%A9n%C3%A9raux)<br>
    * [Génération couche](https://github.com/ESGALE/Wiki-Guide/wiki/G%C3%A9n%C3%A9ration-couche)<br>
+   * [Pondération](https://github.com/ESGALE/Wiki-Guide/wiki/Pond%C3%A9ration)<br>
 
 * [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/releases)<br>
 

@@ -9,4 +9,9 @@ Sur cet onglet, l'utilisateur à la possibilité d'ajouter des rasters afin de l
 # Matrice de potentialité
 Les critères entrés dans l'onglet "Choix des critères" sont affichés avec leur valeurs correspondantes. Une couleur de fond est affichée. Si les cases sont vertes, cela signifie que le CR (Ratio de cohérence) est inférieur à 10% (0,10), soit la valeur seuil de la méthode AHP. Si les cases sont rouges, cela signifie que la pondération des critères ne suit pas une ordre logique. Il faut donc que l'utilisateur change la pondération des critères dans l'onglet "Pondération des critères".<br>
 Une fois que le CR est inférieur à 10%, l'utilisateur peut ajouter un raster de **zone d'exclusion**. Cela fait en sorte que la matrice de potentialité aura des valeurs null à l'endroit du raster de la zone d'exclusion. De plus, l'utilisateur peut ajouter un raster de **zone de contrainte**. Ce raster est créé dans l'onglet "Poids des contraintes". 
- 
+<br>
+<br>
+
+***
+
+## Fonctionnement des boutons du plugin

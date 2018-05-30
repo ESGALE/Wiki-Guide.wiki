@@ -2,7 +2,7 @@
 
 # Pente<br>
 L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètre généraux. <br>
-> Ajouter une image du plugin 
+![](https://i.imgur.com/hD33uei.png)
 ### Choisir le nombre de classe de pente <br> 
 Pour débuter, l'utilisateur doit choisir le nombre de classe de pente qu'il désire. Pour ce faire, un espace (en rouge sur l'image) est disponible pour changer le nombre de classe. Une fois que le nombre de classe est déterminé, il faut remplir le tableau d'une façon précise. <br>
 ### Remplir le tableau <br>

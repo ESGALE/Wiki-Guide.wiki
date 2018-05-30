@@ -14,4 +14,11 @@ Une fois que le CR est inférieur à 10%, l'utilisateur peut ajouter un raster d
 
 ***
 
-## Fonctionnement des boutons du plugin
+## Fonctionnement des boutons du plugin pour l'onglet "Pondération"
+### Bouton "Valider les noms des critères"
+**def Valider dans le script Python** <br>
+La fonction fait deux choses. <br>
+1. Il valide si les noms des critères ont des accents.<br>
+   1.1 Si oui, un message apparaît à l'utilisateur pour l'avertir de ne pas en mettre. Cela est nécessaire à cause des manipulations dans Python, tout simplement. <br>
+   1.2 Si non, on ajoute les noms dans une liste qui garde les noms en mémoire.
+2. Il initialise la matrice qui est dans l'onglet "Pondération des critères". Donc on récupère le nom des critères pour les mettre dans les en-têtes de la matrice. De plus, il ajoute des "1" dans sa diagonale et il mets de la couleurs aux endroits où l'utilisateur n'est pas obligé d'entrer des valeurs.

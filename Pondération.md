@@ -3,7 +3,7 @@ La première étape est de déterminer le nombre de critère qui va être pondé
 # Pondération des critères
 Cet onglet permet d'appliquer la logique de comparaison par pair que la méthode d'analyse multicritère AHP permet de faire. Pour plus d'information sur le fonctionnement de AHP [cliquez ici](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process)). <br>
 ### Le fonctionnement du plugin
-Pour compléter la matrice AHP, l'utilisateur doit uniquement écrire des valeurs dans les cases blanches de la matrice. Les valeurs acceptées sont des chiffres entiers entre 1 et 9. Si des valeurs négatifs doivent être inscrit, par exemple le cas de la pente favorable face à la pente non favorable dans l'exemple, l'utilisateur doit utiliser une fraction, dans ce cas-ci **1/2**. Les symboles et les lettres ne sont pas acceptés par le plugin. 
+Pour compléter la matrice AHP, l'utilisateur doit uniquement écrire des valeurs dans les cases blanches de la matrice. Les valeurs acceptées sont des chiffres entiers entre 1 et 9 ou des fraction entre 1/2 et 1/9. Si des valeurs négatives doivent être inscrites, par exemple le cas de la pente semi favorable face à la pente favorable dans l'exemple, l'utilisateur doit utiliser une fraction, dans ce cas-ci **1/4**. Les symboles et les lettres ne sont pas acceptés par le plugin. <br>
 # Poids des contraintes
 
 # Matrice de potentialité

@@ -38,7 +38,14 @@ La fonction fait X choses. <br>
    3.2 Il crée une nouvelle matrice deux par deux. Cette matrice est normalisé. Il calcul donc la valeur de la case par le total de sa colonne. <br>
    3.3 Sur la matrice normalisé, il calcul la somme des rangs (avec Numpy). <br>
    3.4 Il se crée une variable qui divise 1 par le nombre de critère (permet d'avoir la variable "nombre de critère"). <br>
-   3.5 Maintenant, il est prêt pour calculer la pondération de chaque critère. Il se crée une matrice et y calcul [la somme des rangs (3.3) * le nombre de critère (3.4)]<br>
+   3.5 Maintenant, il est prêt pour calculer la pondération de chaque critère. Il se crée une matrice et y calcul [la somme des rangs (3.3) * le nombre de critère (3.4)] <br>
    3.6 Ces poids sont alors affiché dans la matrice de l'onglet "Matrice de potentialité". <br>
-
+4. Il calcul le ratio de cohérence lambda <br>
+   4.1 Pour ce faire, il se crée une liste et multiplier le poids du critère (3.5) par sa somme de colonne (3.1). <br>
+   4.2 Il additionne par la suite tous les éléments de cette liste. Cela donne le lambda max. <br>
+   4.3 Il calcul le CI (coherence index) en réalisant cette division[(lamda max - nombre de critère) / (nombre de critère - 1)]  <br>
+   4.4 Pour le RCI, il possède une liste avec toutes les valeurs possible entre 0 et 10 [0,0,0.58,0.9,1.12,1.24,1.32,1.41,1.45,1.49]. Il vérifie donc quelle valeur prendre selon le nombre de critère que l'utilisateur utilise. <br>
+   4.5 Il fait le calcul suivant: [CR = CI / RCI] <br>
+   4.6 La valeur du CR est ensuite affiché dans l'onglet "Matrice de potentialité". <br>
+5. Il vérifie si la matrice est cohérente selon la valeur du CR calculé à l'étape 4. 
 

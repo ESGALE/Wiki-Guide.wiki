@@ -9,6 +9,8 @@
    * [Analyse de moindre coût](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4-analyse-du-chemin-de-moindre-co%C3%BBt)<br>
 * [Les résultats](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats)
 
+* [Description Plugin Qgis](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin)
+
 * [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/releases)<br>
 
 * [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)<br>

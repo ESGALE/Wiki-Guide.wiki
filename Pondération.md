@@ -26,7 +26,7 @@ La fonction fait deux choses. <br>
 
 ### Bouton "Calculer les poids" 
 **def "valider3" dans le script Python** <br>
-La fonction fait X choses. <br>
+La fonction fait 5 choses. <br>
 1. Il valide les valeurs que l'utilisateur a entrées dans la matrice. <br>
    1.1 Les valeurs possibles sont les suivantes: ["1/2", "1/3", "1/4", "1/5", "1/6", "1/7", "1/8", "1/9", "1", "2", "3", "4", "5", "6", "7", "8", "9"]. <br>
    1.2 Si une valeur autre que les valeurs possibles est écrite, alors il va affiché la cellule correspondante avec un fond rouge. Cela permet de faciliter à l'utilisateur de trouver l'erreur. <br>
@@ -48,5 +48,16 @@ La fonction fait X choses. <br>
    4.5 Il fait le calcul suivant: [CR = CI / RCI] <br>
    4.6 La valeur du CR est ensuite affiché dans l'onglet "Matrice de potentialité". <br>
 5. Il vérifie si la matrice est cohérente selon la valeur du CR calculé à l'étape 4. <br>
-   5.1 Si la matrice est cohérence, il va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, ils vont être en rouge. 
+   5.1 Si la matrice est cohérence, il va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, ils vont être en rouge. <br>
+
+### Bouton "Générer les contraintes"
+**def "pbCont" dans le script Python** <br>
+La fonction fait 2 choses. <br>
+1. Il pondère les rasters avec la pondération de l'utilisateur. <br>
+   1.1 Il attribue le poids en réalisant un Raster Calculator. Il utilise celui de QGis. <br>
+   1.2 Il le fait pour tout les rasters insérés dans la liste. <br>
+2. Il fait un seul raster avec tout les rasters pondérés. <br>
+   2.1 Il se fait une boucle et tant que les rasters n'ont pas été tous additionné ensemble, il les additionnent avec un Raster Calculator (QGis). <br>
+   2.2 Le raster final comporte le mot "Fin" dans son nom pour différencier le dernier des autres. <br>
+
 

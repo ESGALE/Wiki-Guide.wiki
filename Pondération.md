@@ -47,5 +47,6 @@ La fonction fait X choses. <br>
    4.4 Pour le RCI, il possède une liste avec toutes les valeurs possible entre 0 et 10 [0,0,0.58,0.9,1.12,1.24,1.32,1.41,1.45,1.49]. Il vérifie donc quelle valeur prendre selon le nombre de critère que l'utilisateur utilise. <br>
    4.5 Il fait le calcul suivant: [CR = CI / RCI] <br>
    4.6 La valeur du CR est ensuite affiché dans l'onglet "Matrice de potentialité". <br>
-5. Il vérifie si la matrice est cohérente selon la valeur du CR calculé à l'étape 4. 
+5. Il vérifie si la matrice est cohérente selon la valeur du CR calculé à l'étape 4. <br>
+   5.1 Si la matrice est cohérence, il va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, ils vont être en rouge. 
 

@@ -38,9 +38,9 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 * La deuxième case blanche sert à préciser cette matrice. Par exemple, l'utilisateur détermine que des pentes entre 0% et 5% sont contraignantes. Il peut donc écrire dans la deuxième case: 0-5 . Il doit suivre les même règles d'écritures expliqué au point "Remplir le tableau".  
 
 
-# Autres couches<br>
+## Autres couches<br>
 
-# Zone d'exclusion
+## Zone d'exclusion
 
 ***
 

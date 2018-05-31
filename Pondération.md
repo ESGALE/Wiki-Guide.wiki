@@ -33,21 +33,21 @@ Une fois que le CR est inférieur à 10%, l'utilisateur peut ajouter un raster d
 ### Bouton "Valider les noms des critères"
 **def "valider" dans le script Python** <br>
 La fonction fait deux choses. <br>
-1. Il valide si les noms des critères ont des accents.<br>
+1. Elle valide si les noms des critères ont des accents.<br>
    * 1.1 Si oui, un message apparaît à l'utilisateur pour l'avertir de ne pas en mettre. Cela est nécessaire à cause des manipulations dans Python, tout simplement. <br>
-   * 1.2 Si non, on ajoute les noms dans une liste qui garde les noms en mémoire.
-2. Il initialise la matrice qui est dans l'onglet "Pondération des critères". Donc on récupère le nom des critères pour les mettre dans les en-têtes de la matrice. De plus, il ajoute des "1" dans sa diagonale et il mets de la couleurs aux endroits où l'utilisateur n'est pas obligé d'entrer des valeurs.<br>
+   * 1.2 Si non, on ajoute les noms dans une liste qui les gardent en mémoire.
+2. Elle initialise la matrice qui est dans l'onglet "Pondération des critères". Donc on récupère le nom des critères pour les mettre dans les en-têtes de la matrice. De plus, elle ajoute des "1" dans sa diagonale et elle mets de la couleurs aux endroits où l'utilisateur n'est pas obligé d'entrer des valeurs.<br>
 
 ### Bouton "Calculer les poids" 
 **def "valider3" dans le script Python** <br>
 La fonction fait 5 choses. <br>
-1. Il valide les valeurs que l'utilisateur a entrées dans la matrice. <br>
+1. Elle valide les valeurs que l'utilisateur a entré dans la matrice. <br>
    * 1.1 Les valeurs possibles sont les suivantes: ["1/2", "1/3", "1/4", "1/5", "1/6", "1/7", "1/8", "1/9", "1", "2", "3", "4", "5", "6", "7", "8", "9"]. <br>
-   * 1.2 Si une valeur autre que les valeurs possibles est écrite, alors il va affiché la cellule correspondante avec un fond rouge. Cela permet de faciliter à l'utilisateur de trouver l'erreur. <br>
-2. Il complète l'inverse de la diagonale (case vertes) dans la matrice. <br>
-   * 2.1 Il le fait seulement si la valeur est possible. <br>
-   * 2.2 Pour y arriver, il se crée une matrice deux par deux en interne. Il copie donc les valeurs saisis par l'utilisateur et les copie dans cette matrice interne. Il prend aussi la valeur saisie par l'utilisateur et calcul sa fraction pour compléter l'inverse de la diagonale. La librairie Numpy est utlisé pour cette étape. <br>
-3. Il calcul le poids de chaque critère en fonction des entrées de l'utilisateur. <br>
+   * 1.2 Si une valeur autre que les valeurs possibles est écrite, alors elle va afficher la cellule correspondante avec un fond rouge. Cela facilite l'utilisateur pour trouver l'erreur. <br>
+2. Elle complète l'inverse de la diagonale (case vertes) dans la matrice. <br>
+   * 2.1 Elle le fait seulement si la valeur est possible. <br>
+   * 2.2 Pour y arriver, elle se crée une matrice deux par deux en interne. Elle copie donc les valeurs saisies par l'utilisateur et les copie dans cette matrice interne. Elle prend aussi la valeur saisie par l'utilisateur et calcule sa fraction pour compléter l'inverse de la diagonale. La librairie Numpy est utilisée pour cette étape. <br>
+3. Elle calcule le poids de chaque critère en fonction des entrées de l'utilisateur. <br>
    * 3.1 Une fois sa matrice interne complètée, il fait la somme des colonnes (avec Numpy). <br>
    * 3.2 Il crée une nouvelle matrice deux par deux. Cette matrice est normalisé. Il calcul donc la valeur de la case par le total de sa colonne. <br>
    * 3.3 Sur la matrice normalisé, il calcul la somme des rangs (avec Numpy). <br>

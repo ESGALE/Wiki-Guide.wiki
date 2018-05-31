@@ -9,7 +9,7 @@
    * [Analyse de moindre coût](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4-analyse-du-chemin-de-moindre-co%C3%BBt)<br>
 * [Les résultats](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats)<br>
 
-* [Description Plugin M. Sentiers](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin)<br>
+* [Description Plugin M. Sentiers](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers)<br>
    * [Paramètres généraux](https://github.com/ESGALE/Wiki-Guide/wiki/Param%C3%A8tres-g%C3%A9n%C3%A9raux)<br>
    * [Génération couche](https://github.com/ESGALE/Wiki-Guide/wiki/G%C3%A9n%C3%A9ration-couche)<br>
    * [Pondération](https://github.com/ESGALE/Wiki-Guide/wiki/Pond%C3%A9ration)<br>

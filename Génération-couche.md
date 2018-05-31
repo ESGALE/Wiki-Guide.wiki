@@ -29,7 +29,7 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 
 ## Fonctionnement des boutons du plugin pour l'onglet "Génération des couches"
 
-### Bouton "Valider les noms des critères"
+### Bouton "Générer les contraintes de pente"
 **def "slopeBut" dans le script Python** <br>
 La fonction fait 3 choses. <br>
 

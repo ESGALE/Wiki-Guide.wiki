@@ -23,3 +23,15 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 # Autres couches<br>
 
 # Zone d'exclusion
+
+***
+
+## Fonctionnement des boutons du plugin pour l'onglet "Génération des couches"
+
+### Bouton "Valider les noms des critères"
+**def "slopeBut" dans le script Python** <br>
+La fonction fait X choses. <br>
+
+1. Le plugin crée des pentes en pourcentage. <br> 
+   1.1 Il utilise le MNT qui a été fourni par l'utilisateur dans l'onglet "Paramètres généraux" ainsi que le shp de la zone d'étude. <br>
+   1.2 

@@ -71,25 +71,25 @@ La fonction fait 2 choses. <br>
    * 1.1 Elle attribue le poids en réalisant un Raster Calculator. Elle utilise la fonction retrouvée dans QGIS. <br>
    * 1.2 Elle le fait pour tous les rasters insérés dans la liste. <br>
 2. Elle fait un seul raster avec tout les rasters pondérés. <br>
-   * 2.1 Il se fait une boucle et tant que les rasters n'ont pas été tous additionné ensemble, il les additionnent avec un Raster Calculator (QGis). <br>
-   * 2.2 Le raster final comporte le mot "Fin" dans son nom pour différencier le dernier des autres. <br>
+   * 2.1 Elle fait une boucle qui additionne tous les rasters à l'aide d'un Raster Calculator (QGis). <br>
+   * 2.2 Le raster final comporte le mot "Fin" dans son nom pour le différencier des autres. <br>
 
 ### Bouton "Attribuer les poids aux critères"
 **def "AttPoids" dans le script Python** <br>
 La fonction fait 6 choses. <br>
-1. Le plugin vérifie si le cr est inférieur à 0,1 avant de commencer. <br>
-2. Le plugin crée un raster pour chaque couche qui a été pondéré avec AHP. <br>
-   * 2.1 Il prend donc la valeur qui est inscrit à côté du nom de la couche (avec une liste). <br>
-   * 2.2 Il prend le raster qui a été inséré dans l'onglet "Choix critères" (avec une liste). <br>
-   * 2.3 Il fait un Raster Calculator et attribue la valeur AHP sur le raster correspondant. <br>
-3. Une fois que l'ensemble des raster ont été pondérés, il sont réuni en un seul raster (avec un Raster Calculator). <br>
-4. Il calcul l'inverse de la matrice. <br>
-   * 4.1 Il utilise fait un Raster Calculator avec cette équation [(1 - raster@1) * 100].<br>
-5. Il vérifie si l'utilisateur à inséré un raster pour les zones d'exclusion. <br>
-   * 5.1 S'il y a un raster d'inséré, il met des valeurs **Null** à l'endroit où il y a des données sur la raster. (Outil translate de gdalogr. Il transforme les "1" en "Null") <br>
-   * 5.2 Il additionne la matrice de potentialité (3.1) avec le raster des zones d'exclusions (4.1) avec un Raster Calculator. <br>
-6. Il vérifie si l'utilisateur à inséré un raster pour les zones de contrainte. <br>
-   * 6.1 S'il y a un raster d'inséré, il prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br>
+1. Elle vérifie si le cr est inférieur à 0,1 avant de commencer. <br>
+2. Elle crée un raster pour chaque couche qui a été pondéré avec AHP. <br>
+   * 2.1 Elle prend donc la valeur qui est inscrite à côté du nom de la couche (avec une liste). <br>
+   * 2.2 Elle prend le raster qui a été inséré dans l'onglet "Choix critères" (avec une liste). <br>
+   * 2.3 Elle fait un Raster Calculator et attribue la valeur AHP sur le raster correspondant. <br>
+3. Une fois que l'ensemble des raster ont été pondérés, ils sont réunis en un seul raster (avec un Raster Calculator). <br>
+4. La fonction calcule l'inverse de la matrice. <br>
+   * 4.1 Elle fait un Raster Calculator avec l'équation suivante [(1 - raster@1) * 100].<br>
+5. Elle vérifie si l'utilisateur a inséré un raster pour les zones d'exclusions. <br>
+   * 5.1 S'il y a un raster d'inséré, elle met des valeurs **Null** à l'endroit où il y a des valeurs. (Outil translate de gdalogr. Il transforme les "1" en "Null") <br>
+   * 5.2 Elle additionne la matrice de potentialité (3.1) avec le raster des zones d'exclusions (4.1) à l'aide d'un Raster Calculator. <br>
+6. Elle vérifie si l'utilisateur a inséré un raster pour les zones de contraintes. <br>
+   * 6.1 S'il y a un raster d'inséré, elle prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br>
 
 
 

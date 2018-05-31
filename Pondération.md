@@ -34,62 +34,62 @@ Une fois que le CR est inférieur à 10%, l'utilisateur peut ajouter un raster d
 **def "valider" dans le script Python** <br>
 La fonction fait deux choses. <br>
 1. Il valide si les noms des critères ont des accents.<br>
-   1.1 Si oui, un message apparaît à l'utilisateur pour l'avertir de ne pas en mettre. Cela est nécessaire à cause des manipulations dans Python, tout simplement. <br>
-   1.2 Si non, on ajoute les noms dans une liste qui garde les noms en mémoire.
+   * 1.1 Si oui, un message apparaît à l'utilisateur pour l'avertir de ne pas en mettre. Cela est nécessaire à cause des manipulations dans Python, tout simplement. <br>
+   * 1.2 Si non, on ajoute les noms dans une liste qui garde les noms en mémoire.
 2. Il initialise la matrice qui est dans l'onglet "Pondération des critères". Donc on récupère le nom des critères pour les mettre dans les en-têtes de la matrice. De plus, il ajoute des "1" dans sa diagonale et il mets de la couleurs aux endroits où l'utilisateur n'est pas obligé d'entrer des valeurs.<br>
 
 ### Bouton "Calculer les poids" 
 **def "valider3" dans le script Python** <br>
 La fonction fait 5 choses. <br>
 1. Il valide les valeurs que l'utilisateur a entrées dans la matrice. <br>
-   1.1 Les valeurs possibles sont les suivantes: ["1/2", "1/3", "1/4", "1/5", "1/6", "1/7", "1/8", "1/9", "1", "2", "3", "4", "5", "6", "7", "8", "9"]. <br>
-   1.2 Si une valeur autre que les valeurs possibles est écrite, alors il va affiché la cellule correspondante avec un fond rouge. Cela permet de faciliter à l'utilisateur de trouver l'erreur. <br>
+   * 1.1 Les valeurs possibles sont les suivantes: ["1/2", "1/3", "1/4", "1/5", "1/6", "1/7", "1/8", "1/9", "1", "2", "3", "4", "5", "6", "7", "8", "9"]. <br>
+   * 1.2 Si une valeur autre que les valeurs possibles est écrite, alors il va affiché la cellule correspondante avec un fond rouge. Cela permet de faciliter à l'utilisateur de trouver l'erreur. <br>
 2. Il complète l'inverse de la diagonale (case vertes) dans la matrice. <br>
-   2.1 Il le fait seulement si la valeur est possible. <br>
-   2.2 Pour y arriver, il se crée une matrice deux par deux en interne. Il copie donc les valeurs saisis par l'utilisateur et les copie dans cette matrice interne. Il prend aussi la valeur saisie par l'utilisateur et calcul sa fraction pour compléter l'inverse de la diagonale. La librairie Numpy est utlisé pour cette étape. <br>
+   * 2.1 Il le fait seulement si la valeur est possible. <br>
+   * 2.2 Pour y arriver, il se crée une matrice deux par deux en interne. Il copie donc les valeurs saisis par l'utilisateur et les copie dans cette matrice interne. Il prend aussi la valeur saisie par l'utilisateur et calcul sa fraction pour compléter l'inverse de la diagonale. La librairie Numpy est utlisé pour cette étape. <br>
 3. Il calcul le poids de chaque critère en fonction des entrées de l'utilisateur. <br>
-   3.1 Une fois sa matrice interne complètée, il fait la somme des colonnes (avec Numpy). <br>
-   3.2 Il crée une nouvelle matrice deux par deux. Cette matrice est normalisé. Il calcul donc la valeur de la case par le total de sa colonne. <br>
-   3.3 Sur la matrice normalisé, il calcul la somme des rangs (avec Numpy). <br>
-   3.4 Il se crée une variable qui divise 1 par le nombre de critère (permet d'avoir la variable "nombre de critère"). <br>
-   3.5 Maintenant, il est prêt pour calculer la pondération de chaque critère. Il se crée une matrice et y calcul [la somme des rangs (3.3) * le nombre de critère (3.4)] <br>
-   3.6 Ces poids sont alors affiché dans la matrice de l'onglet "Matrice de potentialité". <br>
+   * 3.1 Une fois sa matrice interne complètée, il fait la somme des colonnes (avec Numpy). <br>
+   * 3.2 Il crée une nouvelle matrice deux par deux. Cette matrice est normalisé. Il calcul donc la valeur de la case par le total de sa colonne. <br>
+   * 3.3 Sur la matrice normalisé, il calcul la somme des rangs (avec Numpy). <br>
+   * 3.4 Il se crée une variable qui divise 1 par le nombre de critère (permet d'avoir la variable "nombre de critère"). <br>
+   * 3.5 Maintenant, il est prêt pour calculer la pondération de chaque critère. Il se crée une matrice et y calcul [la somme des rangs (3.3) * le nombre de critère (3.4)] <br>
+   * 3.6 Ces poids sont alors affiché dans la matrice de l'onglet "Matrice de potentialité". <br>
 4. Il calcul le ratio de cohérence lambda <br>
-   4.1 Pour ce faire, il se crée une liste et multiplier le poids du critère (3.5) par sa somme de colonne (3.1). <br>
-   4.2 Il additionne par la suite tous les éléments de cette liste. Cela donne le lambda max. <br>
-   4.3 Il calcul le CI (coherence index) en réalisant cette division[(lamda max - nombre de critère) / (nombre de critère - 1)]  <br>
-   4.4 Pour le RCI, il possède une liste avec toutes les valeurs possible entre 0 et 10 [0,0,0.58,0.9,1.12,1.24,1.32,1.41,1.45,1.49]. Il vérifie donc quelle valeur prendre selon le nombre de critère que l'utilisateur utilise. <br>
-   4.5 Il fait le calcul suivant: [CR = CI / RCI] <br>
-   4.6 La valeur du CR est ensuite affiché dans l'onglet "Matrice de potentialité". <br>
+   * 4.1 Pour ce faire, il se crée une liste et multiplier le poids du critère (3.5) par sa somme de colonne (3.1). <br>
+   * 4.2 Il additionne par la suite tous les éléments de cette liste. Cela donne le lambda max. <br>
+   * 4.3 Il calcul le CI (coherence index) en réalisant cette division[(lamda max - nombre de critère) / (nombre de critère - 1)]  <br>
+   * 4.4 Pour le RCI, il possède une liste avec toutes les valeurs possible entre 0 et 10 [0,0,0.58,0.9,1.12,1.24,1.32,1.41,1.45,1.49]. Il vérifie donc quelle valeur prendre selon le nombre de critère que l'utilisateur utilise. <br>
+   * 4.5 Il fait le calcul suivant: [CR = CI / RCI] <br>
+   * 4.6 La valeur du CR est ensuite affiché dans l'onglet "Matrice de potentialité". <br>
 5. Il vérifie si la matrice est cohérente selon la valeur du CR calculé à l'étape 4. <br>
-   5.1 Si la matrice est cohérence, il va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, ils vont être en rouge. <br>
+   * 5.1 Si la matrice est cohérence, il va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, ils vont être en rouge. <br>
 
 ### Bouton "Générer les contraintes"
 **def "pbCont" dans le script Python** <br>
 La fonction fait 2 choses. <br>
 1. Il pondère les rasters avec la pondération de l'utilisateur. <br>
-   1.1 Il attribue le poids en réalisant un Raster Calculator. Il utilise celui de QGis. <br>
-   1.2 Il le fait pour tout les rasters insérés dans la liste. <br>
+   * 1.1 Il attribue le poids en réalisant un Raster Calculator. Il utilise celui de QGis. <br>
+   * 1.2 Il le fait pour tout les rasters insérés dans la liste. <br>
 2. Il fait un seul raster avec tout les rasters pondérés. <br>
-   2.1 Il se fait une boucle et tant que les rasters n'ont pas été tous additionné ensemble, il les additionnent avec un Raster Calculator (QGis). <br>
-   2.2 Le raster final comporte le mot "Fin" dans son nom pour différencier le dernier des autres. <br>
+   * 2.1 Il se fait une boucle et tant que les rasters n'ont pas été tous additionné ensemble, il les additionnent avec un Raster Calculator (QGis). <br>
+   * 2.2 Le raster final comporte le mot "Fin" dans son nom pour différencier le dernier des autres. <br>
 
 ### Bouton "Attribuer les poids aux critères"
 **def "AttPoids" dans le script Python** <br>
 La fonction fait 6 choses. <br>
 1. Le plugin vérifie si le cr est inférieur à 0,1 avant de commencer. <br>
 2. Le plugin crée un raster pour chaque couche qui a été pondéré avec AHP. <br>
-   2.1 Il prend donc la valeur qui est inscrit à côté du nom de la couche (avec une liste). <br>
-   2.2 Il prend le raster qui a été inséré dans l'onglet "Choix critères" (avec une liste). <br>
-   2.3 Il fait un Raster Calculator et attribue la valeur AHP sur le raster correspondant. <br>
+   * 2.1 Il prend donc la valeur qui est inscrit à côté du nom de la couche (avec une liste). <br>
+   * 2.2 Il prend le raster qui a été inséré dans l'onglet "Choix critères" (avec une liste). <br>
+   * 2.3 Il fait un Raster Calculator et attribue la valeur AHP sur le raster correspondant. <br>
 3. Une fois que l'ensemble des raster ont été pondérés, il sont réuni en un seul raster (avec un Raster Calculator). <br>
 4. Il calcul l'inverse de la matrice. <br>
-   4.1 Il utilise fait un Raster Calculator avec cette équation [(1 - raster@1) * 100].<br>
+   * 4.1 Il utilise fait un Raster Calculator avec cette équation [(1 - raster@1) * 100].<br>
 5. Il vérifie si l'utilisateur à inséré un raster pour les zones d'exclusion. <br>
-   5.1 S'il y a un raster d'inséré, il met des valeurs **Null** à l'endroit où il y a des données sur la raster. (Outil translate de gdalogr. Il transforme les "1" en "Null") <br>
-   5.2 Il additionne la matrice de potentialité (3.1) avec le raster des zones d'exclusions (4.1) avec un Raster Calculator. <br>
+   * 5.1 S'il y a un raster d'inséré, il met des valeurs **Null** à l'endroit où il y a des données sur la raster. (Outil translate de gdalogr. Il transforme les "1" en "Null") <br>
+   * 5.2 Il additionne la matrice de potentialité (3.1) avec le raster des zones d'exclusions (4.1) avec un Raster Calculator. <br>
 6. Il vérifie si l'utilisateur à inséré un raster pour les zones de contrainte. <br>
-   6.1 S'il y a un raster d'inséré, il prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br>
+   * 6.1 S'il y a un raster d'inséré, il prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br>
 
 
 

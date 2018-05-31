@@ -74,7 +74,7 @@ La fonction fait 2 choses. <br>
 
 ### Bouton "Attribuer les poids aux critères"
 **def "AttPoids" dans le script Python** <br>
-La fonction fait X choses. <br>
+La fonction fait 6 choses. <br>
 1. Le plugin vérifie si le cr est inférieur à 0,1 avant de commencer. <br>
 2. Le plugin crée un raster pour chaque couche qui a été pondéré avec AHP. <br>
    2.1 Il prend donc la valeur qui est inscrit à côté du nom de la couche (avec une liste). <br>

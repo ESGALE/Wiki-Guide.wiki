@@ -48,21 +48,21 @@ La fonction fait 5 choses. <br>
    * 2.1 Elle le fait seulement si la valeur est possible. <br>
    * 2.2 Pour y arriver, elle se crée une matrice deux par deux en interne. Elle copie donc les valeurs saisies par l'utilisateur et les copie dans cette matrice interne. Elle prend aussi la valeur saisie par l'utilisateur et calcule sa fraction pour compléter l'inverse de la diagonale. La librairie Numpy est utilisée pour cette étape. <br>
 3. Elle calcule le poids de chaque critère en fonction des entrées de l'utilisateur. <br>
-   * 3.1 Une fois sa matrice interne complètée, il fait la somme des colonnes (avec Numpy). <br>
-   * 3.2 Il crée une nouvelle matrice deux par deux. Cette matrice est normalisé. Il calcul donc la valeur de la case par le total de sa colonne. <br>
-   * 3.3 Sur la matrice normalisé, il calcul la somme des rangs (avec Numpy). <br>
-   * 3.4 Il se crée une variable qui divise 1 par le nombre de critère (permet d'avoir la variable "nombre de critère"). <br>
-   * 3.5 Maintenant, il est prêt pour calculer la pondération de chaque critère. Il se crée une matrice et y calcul [la somme des rangs (3.3) * le nombre de critère (3.4)] <br>
-   * 3.6 Ces poids sont alors affiché dans la matrice de l'onglet "Matrice de potentialité". <br>
-4. Il calcul le ratio de cohérence lambda <br>
-   * 4.1 Pour ce faire, il se crée une liste et multiplier le poids du critère (3.5) par sa somme de colonne (3.1). <br>
-   * 4.2 Il additionne par la suite tous les éléments de cette liste. Cela donne le lambda max. <br>
-   * 4.3 Il calcul le CI (coherence index) en réalisant cette division[(lamda max - nombre de critère) / (nombre de critère - 1)]  <br>
-   * 4.4 Pour le RCI, il possède une liste avec toutes les valeurs possible entre 0 et 10 [0,0,0.58,0.9,1.12,1.24,1.32,1.41,1.45,1.49]. Il vérifie donc quelle valeur prendre selon le nombre de critère que l'utilisateur utilise. <br>
-   * 4.5 Il fait le calcul suivant: [CR = CI / RCI] <br>
-   * 4.6 La valeur du CR est ensuite affiché dans l'onglet "Matrice de potentialité". <br>
-5. Il vérifie si la matrice est cohérente selon la valeur du CR calculé à l'étape 4. <br>
-   * 5.1 Si la matrice est cohérence, il va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, ils vont être en rouge. <br>
+   * 3.1 Une fois sa matrice interne complétée, elle fait la somme des colonnes (avec Numpy). <br>
+   * 3.2 Elle crée une nouvelle matrice deux par deux. Cette matrice est normalisée. Elle calcule donc la valeur de la case par le total de sa colonne. <br>
+   * 3.3 Sur la matrice normalisée, elle calcule la somme des rangs (avec Numpy). <br>
+   * 3.4 Elle se crée une variable qui divise "1" par le nombre de critères (permet d'avoir la variable "nombre de critère"). <br>
+   * 3.5 Maintenant, elle est prête pour calculer la pondération de chaque critère. Elle se crée une matrice et y calcule [la somme des rangs (3.3) * le nombre de critère (3.4)] <br>
+   * 3.6 Ces poids sont alors affichés dans la matrice de l'onglet "Matrice de potentialité". <br>
+4. Elle calcule le ratio de cohérence lambda <br>
+   * 4.1 Pour ce faire, elle se crée une liste et multiplie le poids du critère (3.5) par sa somme de colonne (3.1). <br>
+   * 4.2 Elle additionne par la suite tous les éléments de cette liste. Cela donne le lambda max. <br>
+   * 4.3 Elle calcule le CI (coherence index) en réalisant la division suivante[(lamda max - nombre de critère) / (nombre de critère - 1)]  <br>
+   * 4.4 Pour le RCI, elle possède une liste avec toutes les valeurs possibles entre 0 et 10 [0,0,0.58,0.9,1.12,1.24,1.32,1.41,1.45,1.49]. Elle vérifie donc quelle valeur prendre selon le nombre de critères que l'utilisateur utilise. <br>
+   * 4.5 Elle fait le calcul suivant: [CR = CI / RCI] <br>
+   * 4.6 La valeur du CR est ensuite affichée dans l'onglet "Matrice de potentialité". <br>
+5. Elle vérifie si la matrice est cohérente selon la valeur du CR calculée à l'étape 4. <br>
+   * 5.1 Si la matrice est cohérence, elle va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, elles vont être en rouge. <br>
 
 ### Bouton "Générer les contraintes"
 **def "pbCont" dans le script Python** <br>

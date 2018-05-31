@@ -67,10 +67,10 @@ La fonction fait 5 choses. <br>
 ### Bouton "Générer les contraintes"
 **def "pbCont" dans le script Python** <br>
 La fonction fait 2 choses. <br>
-1. Il pondère les rasters avec la pondération de l'utilisateur. <br>
-   * 1.1 Il attribue le poids en réalisant un Raster Calculator. Il utilise celui de QGis. <br>
-   * 1.2 Il le fait pour tout les rasters insérés dans la liste. <br>
-2. Il fait un seul raster avec tout les rasters pondérés. <br>
+1. Elle pondère les rasters avec la pondération de l'utilisateur. <br>
+   * 1.1 Elle attribue le poids en réalisant un Raster Calculator. Elle utilise la fonction retrouvée dans QGIS. <br>
+   * 1.2 Elle le fait pour tous les rasters insérés dans la liste. <br>
+2. Elle fait un seul raster avec tout les rasters pondérés. <br>
    * 2.1 Il se fait une boucle et tant que les rasters n'ont pas été tous additionné ensemble, il les additionnent avec un Raster Calculator (QGis). <br>
    * 2.2 Le raster final comporte le mot "Fin" dans son nom pour différencier le dernier des autres. <br>
 

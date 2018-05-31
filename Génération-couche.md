@@ -1,6 +1,8 @@
 # Cours d'eau<br>
 Une étape importante est la création de cours d'eau généré à partir du MNT. Cet onglet va permettre à l'utilisateur d'avoir ses cours d'eau permanents et intermittents avec une zone tampon prédéfini.<br>
-![](https://i.imgur.com/Oc14Z9n.png)
+![](https://i.imgur.com/Oc14Z9n.png)<br> 
+### Choisir le nombre de classe de pente <br> 
+Premièrement, le plugin va générer une matrice de Strahler avec l'outils "strahlerorder" de Saga GIS
 # Pente<br>
 L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètre généraux. <br>
 ![](https://i.imgur.com/hD33uei.png)

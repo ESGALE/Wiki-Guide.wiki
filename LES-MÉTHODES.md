@@ -5,14 +5,14 @@
 
 ***
 La méthodologie choisie comporte cinq étapes principales qui suivent un ordre logique. La première étape **(1)** consiste donc à déterminer les critères pour élaborer des sentiers pédestres. Pour vous aidez, une section références est disponible directement sur ce wiki. La deuxième étape **(2)** sert à la préparation des couches spatiales, car c’est avec ces dernières que nous allons effectuer nos analyses. Il est important d’avoir les données les plus à jour pour votre site d'étude. La troisième étape **(3)** détermine le poids pour chaque critère car ils n'ont pas tous une importance égale. À partir de cette pondération, il sera possible de créer une matrice de potentiel d'aménagement. Ce qui nous amène à l’étape quatre **(4)** qui consiste de relier les points d'intérêt afin de créer des corridors de sentiers potentiels avec un outil de moindre coûts grâce à la matrice de potentialité. Finalement l'étape cinq **(5)** conduit à la création des corridors finaux ainsi que de leur validation. 
-# ![](https://i.imgur.com/kEwZA9r.png)  SCHÉMA MÉTHODOLOGIQUE
+# SCHÉMA MÉTHODOLOGIQUE
 
 ![](https://i.imgur.com/2mLWFdV.jpg)
 
-# ![](https://i.imgur.com/kEwZA9r.png) 1. Choix des critères
+# 1. Choix des critères ![](https://i.imgur.com/kEwZA9r.png) 
 > AJOUTER TEXTE DU RAPPORT
 
-# ![](https://i.imgur.com/kEwZA9r.png) 2. PRÉTRAITEMENT DES DONNÉES
+# 2. PRÉTRAITEMENT DES DONNÉES ![](https://i.imgur.com/kEwZA9r.png) 
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## 2.1 Drainage
@@ -52,7 +52,7 @@ Les milieux humides sont des éléments qu'il faut considérer comme zone de à 
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 
-# ![](https://i.imgur.com/kEwZA9r.png) 3. MODÈLE DE POTENTIALITÉ
+# 3. MODÈLE DE POTENTIALITÉ ![](https://i.imgur.com/kEwZA9r.png) 
 Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br><br>
 
 ## 3.1 AHP
@@ -73,7 +73,7 @@ Intégrer texte du rapport
 ### 3.2.4 Les contraintes
 Intégrer texte du rapport
 
-# ![](https://i.imgur.com/kEwZA9r.png) 4. Analyse du chemin de moindre coût
+# 4. Analyse du chemin de moindre coût ![](https://i.imgur.com/kEwZA9r.png) 
 Cette partie consiste à faire des itérations de chemins de moindre coût entre des points d'intérêts à partir de la matrice de potentialité générée précédemment. Cette étape peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin. Pour les besoins de l'exercice, la méthode manuelle et automatisée seront présentées.
 
 Allez sur le lien suivant pour voir le processus complet, étape par étape [ici](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Analyse-de-moindre-co%C3%BBt).

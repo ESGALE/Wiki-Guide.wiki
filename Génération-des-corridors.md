@@ -4,8 +4,7 @@ Nous entrons maintenant dans la dernière grosse partie du plugin. Il s'agît de
 * Un point de départ en format vectoriel
 * Un point d'arrivée en format vectoriel
    
-[insérer l'image du genCorr]
-<br>
+![](https://i.imgur.com/cIblgcs.png)
 
 Il faut choisir le point de départ au **Point A** et le point d'arrivée au **Point B**. Ensuite, il faut choisir le nombre de corridors que l'on souhaite créer. Finalement, il reste à choisir la largeur désirée pour les corridors en mètres. **Attention**, il s'agît ici d'une largeur de corridor, et non d'un rayon.
 

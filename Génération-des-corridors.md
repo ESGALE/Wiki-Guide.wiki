@@ -12,5 +12,5 @@ Il faut choisir le point de départ au **Point A** et le point d'arrivée au **P
 Il ne reste plus qu'à appuyer sur le bouton "Générer les corridors".
 
 # Hiérarchisation des corridors
-bla bla bla <br>
+La dernière étape consiste à hiérarchiser
 Du texte ici <br>

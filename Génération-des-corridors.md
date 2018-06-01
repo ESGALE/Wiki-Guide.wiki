@@ -6,7 +6,10 @@ Nous entrons maintenant dans la dernière grosse partie du plugin. Il s'agît de
    
 [insérer l'image du plugin]
 <br>
+
 Il faut choisir le point de départ au **Point A** et le point d'arrivée au **Point B**. Ensuite, il faut choisir le nombre de corridors que l'on souhaite créer. Finalement, il reste à choisir la largeur désirée pour les corridors en mètres. **Attention**, il s'agît ici d'une largeur de corridor, et non d'un rayon.
+
+Il ne reste plus qu'à appuyer sur le bouton "Générer les corridors".
 
 # Hiérarchisation des corridors
 bla bla bla <br>

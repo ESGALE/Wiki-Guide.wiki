@@ -1,7 +1,12 @@
 # Création des corridors
 Nous entrons maintenant dans la dernière grosse partie du plugin. Il s'agît de générer les corridors et de les hiérarchiser. Pour les générer, il faut les données suivantes: 
-* la matrice de potentialité créée à l'étape précédente
-* deux points d'intérêts, qui vont servir de point de départ et de point d'arrivée
+* La matrice de potentialité générée à l'étape précédente
+* Un point de départ en format vectoriel
+* Un point d'arrivée en format vectoriel
+   
+[insérer l'image du plugin]
+<br>
+Il faut choisir le point de départ au **Point A** et le point d'arrivée au **Point B**. Ensuite, il faut choisir le nombre de corridors que l'on souhaite créer. Finalement, il reste à choisir la largeur désirée pour les corridors en mètres. **Attention**, il s'agît ici d'une largeur de corridor, et non d'un rayon.
 
 # Hiérarchisation des corridors
 bla bla bla <br>

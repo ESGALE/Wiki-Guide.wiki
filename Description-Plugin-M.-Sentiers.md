@@ -160,7 +160,7 @@ La fonction fait 6 choses. <br>
    * 6.1 S'il y a un raster d'inséré, elle prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Création des corridors
-# Création des corridors
+
 Nous entrons maintenant dans la dernière grosse partie du plugin. Il s'agît de générer les corridors et de les hiérarchiser. Pour les générer, il faut les données suivantes: 
 * La matrice de potentialité générée à l'étape précédente
 * Un point de départ en format vectoriel
@@ -186,7 +186,7 @@ Il ne reste plus qu'à appuyer sur le bouton "Hiérarchiser les corridors". Dans
 
 
 ***
-# Fonctionnement des boutons du plugin pour l'onglet "Génération corridors"
+## Fonctionnement des boutons du plugin pour l'onglet "Génération corridors"
 ### Bouton "Générer les corridors"
 **def "chemin" dans le script Python**<br>
 La fonction fait 5 choses.

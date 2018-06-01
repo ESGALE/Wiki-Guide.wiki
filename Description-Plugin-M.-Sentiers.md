@@ -10,7 +10,7 @@ Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le f
 ## Zone d'étude<br>
 ## Dossier de travail<br><br>
 
-# Génération des couches
+# ![](https://i.imgur.com/kEwZA9r.png) Génération des couches
 
 ## Cours d'eau<br>
 Une étape importante est la création de cours d'eau généré à partir du MNT. Cet onglet va permettre à l'utilisateur d'avoir ses cours d'eau permanents et intermittents avec une zone tampon prédéfini.<br>
@@ -64,7 +64,7 @@ La fonction fait 3 choses. <br>
    3.2 * Il vérifie si une valeur a été entrée dans la deuxième case. Si oui, il fait un Raster Calculator avec l'intervalle. Exemple de formule qu'il utilise [raster@1 > valeur1 AND raster@1 < valeur2]. Si non, il ne fait rien pour cette case. (Outil Raster Calculator de QGis) <br>
    3.3 * Il vérifie si les deux cases ont été rempli par l'utilisateur. Si oui, il additionne les deux rasters qu'il a créé (3.1 et 3.2) avec un Raster Calculator. (Outil Raster Calculator de QGis).
 
-# Pondération
+# ![](https://i.imgur.com/kEwZA9r.png) Pondération
 
 ## Choix des critères
 ![](https://i.imgur.com/agqt2Of.png) <br>

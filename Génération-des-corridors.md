@@ -11,7 +11,6 @@ Il faut choisir le point de départ au **Point A** et le point d'arrivée au **P
 Il ne reste plus qu'à appuyer sur le bouton "Générer les corridors".
 
 # Hiérarchisation des corridors
-![](https://i.imgur.com/8w7DIhW.png) <br>
 La dernière étape consiste à hiérarchiser les corridors créés. La méthode de hiérarchisation retenue est d'utiliser les critères faisant partie de l'intérêt du marcheur. La première étape est de choisir la couche vectorielle contenant les corridors. Ensuite, il faut choisir le nombre de critères utilisés pour caractériser l'intérêt du marcheur et indiquer quelles couches contiennent les informations sur ces couches.
 
 ![](https://i.imgur.com/uwBzzt3.png)
@@ -28,7 +27,7 @@ Il ne reste plus qu'à appuyer sur le bouton "Hiérarchiser les corridors". Dans
 # Fonctionnement des boutons du plugin pour l'onglet "Génération corridors"
 ### Bouton "Générer les corridors"
 **def "chemin" dans le script Python**<br>
-La fonction fait x choses.
+La fonction fait 5 choses.
 1. Elle récupère la couche choisie comme étant la matrice de potentialité.
 2. Elle crée un raster vide avec les mêmes dimensions que la matrice de potentialité à l'aide d'un Raster Calculator.
 3. Elle commence le processus itératif qui va être répété jusqu'à avoir le nombre de corridors désirés. 
@@ -43,4 +42,10 @@ La fonction fait x choses.
 5. Elle importe la couche contenant tous les corridors générés.
 
 
-
+### Bouton "Hiérarchiser les corridors"
+**def "make_stat" dans le script Python**<br>
+La fonction fait 4 choses.
+1. Elle récupère la couche contenant les corridors.
+2. Pour chaque couche choisie comme un critère d'intérêt du marcheur, la fonction calcule la somme des pixels sous chacun des corridors avec un "Zonal statistics" de QGIS. Les valeurs possibles sur les couches sont soit 0 ou 1.
+3. Elle importe la couche avec les nouveaux champs.
+4. Elle additionne l'ensemble des champs et mets le total dans un nouveau champ intitulé "Score". 

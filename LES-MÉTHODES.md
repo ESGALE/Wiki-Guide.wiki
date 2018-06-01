@@ -9,10 +9,10 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 
 ![](https://i.imgur.com/2mLWFdV.jpg)
 
-# Choix des critères
+# ![](https://i.imgur.com/kEwZA9r.png) 1. Choix des critères
 > AJOUTER TEXTE DU RAPPORT
 
-# 2. PRÉTRAITEMENT DES DONNÉES
+# ![](https://i.imgur.com/kEwZA9r.png) 2. PRÉTRAITEMENT DES DONNÉES
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## 2.1 Drainage
@@ -52,7 +52,7 @@ Les milieux humides sont des éléments qu'il faut considérer comme zone de à 
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 
-# 3. MODÈLE DE POTENTIALITÉ
+# ![](https://i.imgur.com/kEwZA9r.png) 3. MODÈLE DE POTENTIALITÉ
 Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br><br>
 
 ## 3.1 AHP
@@ -73,7 +73,7 @@ Intégrer texte du rapport
 ### 3.2.4 Les contraintes
 Intégrer texte du rapport
 
-# 4. Analyse du chemin de moindre coût
+# ![](https://i.imgur.com/kEwZA9r.png) 4. Analyse du chemin de moindre coût
 Cette partie consiste à faire des itérations de chemins de moindre coût entre des points d'intérêts à partir de la matrice de potentialité générée précédemment. Cette étape peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin. Pour les besoins de l'exercice, la méthode manuelle et automatisée seront présentées.
 
 Allez sur le lien suivant pour voir le processus complet, étape par étape [ici](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Analyse-de-moindre-co%C3%BBt).

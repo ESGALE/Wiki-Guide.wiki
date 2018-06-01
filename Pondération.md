@@ -6,7 +6,7 @@ La première étape sert à déterminer le nombre de critère qui va être pond�
 
 # Pondération des critères
 ![](https://i.imgur.com/8w7DIhW.png) <br>
-> Apprence de l'interface <br>
+> Apparence de l'interface <br>
 
 Cet onglet permet d'appliquer la logique de comparaison par paire que la méthode d'analyse multicritère AHP permet de faire. Pour plus d'informations sur le fonctionnement de AHP [cliquez ici](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process)). <br>
 ### Le fonctionnement du plugin

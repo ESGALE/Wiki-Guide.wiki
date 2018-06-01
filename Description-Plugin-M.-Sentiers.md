@@ -159,7 +159,8 @@ La fonction fait 6 choses. <br>
 6. Elle vérifie si l'utilisateur a inséré un raster pour les zones de contraintes. <br>
    * 6.1 S'il y a un raster d'inséré, elle prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br>
 
-# ![](https://i.imgur.com/kEwZA9r.png) Création des corridors
+# ![](https://i.imgur.com/kEwZA9r.png) Génération des corridors <br>
+##Création des corridors
 
 Nous entrons maintenant dans la dernière grosse partie du plugin. Il s'agît de générer les corridors et de les hiérarchiser. Pour les générer, il faut les données suivantes: 
 * La matrice de potentialité générée à l'étape précédente
@@ -172,7 +173,7 @@ Il faut choisir le point de départ au **Point A** et le point d'arrivée au **P
 
 Il ne reste plus qu'à appuyer sur le bouton "Générer les corridors".
 
-# Hiérarchisation des corridors
+## Hiérarchisation des corridors
 La dernière étape consiste à hiérarchiser les corridors créés. La méthode de hiérarchisation retenue est d'utiliser les critères faisant partie de l'intérêt du marcheur. La première étape est de choisir la couche vectorielle contenant les corridors. Ensuite, il faut choisir le nombre de critères utilisés pour caractériser l'intérêt du marcheur et indiquer quelles couches contiennent les informations sur ces couches.
 
 ![](https://i.imgur.com/uwBzzt3.png)

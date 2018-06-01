@@ -12,7 +12,7 @@ La méthodologie choisie comporte cinq étapes principales qui suivent un ordre 
 # 1. Choix des critères ![](https://i.imgur.com/kEwZA9r.png) 
 > AJOUTER TEXTE DU RAPPORT
 
-# 2. PRÉTRAITEMENT DES DONNÉES ![](https://i.imgur.com/kEwZA9r.png) 
+# 2. Prétraitement des données ![](https://i.imgur.com/kEwZA9r.png) 
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## 2.1 Drainage
@@ -52,7 +52,7 @@ Les milieux humides sont des éléments qu'il faut considérer comme zone de à 
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 
-# 3. MODÈLE DE POTENTIALITÉ ![](https://i.imgur.com/kEwZA9r.png) 
+# 3. Modèle de potentialité ![](https://i.imgur.com/kEwZA9r.png) 
 Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br><br>
 
 ## 3.1 AHP

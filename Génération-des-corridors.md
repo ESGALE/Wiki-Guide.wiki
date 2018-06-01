@@ -11,6 +11,7 @@ Il faut choisir le point de départ au **Point A** et le point d'arrivée au **P
 Il ne reste plus qu'à appuyer sur le bouton "Générer les corridors".
 
 # Hiérarchisation des corridors
+![](https://i.imgur.com/8w7DIhW.png) <br>
 La dernière étape consiste à hiérarchiser les corridors créés. La méthode de hiérarchisation retenue est d'utiliser les critères faisant partie de l'intérêt du marcheur. La première étape est de choisir la couche vectorielle contenant les corridors. Ensuite, il faut choisir le nombre de critères utilisés pour caractériser l'intérêt du marcheur et indiquer quelles couches contiennent les informations sur ces couches.
 
 ![](https://i.imgur.com/uwBzzt3.png)
@@ -22,6 +23,7 @@ Dans l'exemple, il y avait trois critères reliés à l'intérêt du marcheur:
 
 Il ne reste plus qu'à appuyer sur le bouton "Hiérarchiser les corridors". Dans la couche générée, il va y avoir un nouveau champ intitulé "Score". Plus la valeur de ce champ est élevée, plus le corridor sera considéré comme étant "meilleur".
 
+![](https://i.imgur.com/8w7DIhW.png) <br>
 # Fonctionnement des boutons du plugin pour l'onglet "Génération corridors"
 ## Bouton "Générer les corridors"
 ### def "chemin" dans le script Python

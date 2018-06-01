@@ -23,10 +23,11 @@ Dans l'exemple, il y avait trois critères reliés à l'intérêt du marcheur:
 
 Il ne reste plus qu'à appuyer sur le bouton "Hiérarchiser les corridors". Dans la couche générée, il va y avoir un nouveau champ intitulé "Score". Plus la valeur de ce champ est élevée, plus le corridor sera considéré comme étant "meilleur".
 
-![](https://i.imgur.com/8w7DIhW.png) <br>
+
+***
 # Fonctionnement des boutons du plugin pour l'onglet "Génération corridors"
-## Bouton "Générer les corridors"
-### def "chemin" dans le script Python
+### Bouton "Générer les corridors"
+**def "chemin" dans le script Python**<br>
 La fonction fait x choses.
 1. Elle récupère la couche choisie comme étant la matrice de potentialité.
 2. Elle crée un raster vide avec les mêmes dimensions que la matrice de potentialité à l'aide d'un Raster Calculator.

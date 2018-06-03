@@ -22,6 +22,8 @@ Dans un troisième temps, il faut calculer le chemin de moindre coût à partir 
 
 ![](https://i.imgur.com/tkHTqmH.png)
 
+<a href="url"><img src="https://i.imgur.com/tkHTqmH.png" align="center" height="70"></a>
+
 * La première boîte, **Source Point(s)**, doit contenir **uniquement le deuxième point**, soit le point d'arrivée. La raison est que la matrice du coût cumulatif commence à partir du point de départ, donc laisser le point de départ présent à l'étape du chemin de moindre coût ferait en sorte que l'algorithme choisirait le point de départ comme point d'arrivée puisque c'est le moins coûteux.
 * La deuxième boîte, **Accumulated cost**, doit contenir la matrice de coût cumulatif.
 * La dernière boîte, **Profile (lines)**, doit contenir le chemin et le nom du fichier de sortie désiré.

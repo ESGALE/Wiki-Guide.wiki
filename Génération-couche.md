@@ -27,11 +27,11 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 
 **Bouton [Générer les pentes](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-pentes)**<br>
 Une fois le bouton Générer les pentes est appuyés, le résultat donne des rasters. Le nombre de raster varie selon le nombre de classe que l'utilisateur à choisit. Voici des exemples de nom de raster pour l'image présentée: <br>
-* P_PenteFavorable <br>
-* P_PenteSemiFavorable <br>
-* P_PenteNonFavorable <br>
+* [P_PenteFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentefavorable-) <br>
+* [P_PenteSemiFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentesemifavorable-) <br>
+* [P_PenteNonFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentenonfavorable-) <br>
 De plus, si l'utilisateur à coché "générer les contraintes de pente", un raster supplémentaire est créé. Voici le nom du raster : <br>
-* C_slopeContrainte <br>
+* [C_slopeContrainte](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#c_slopecontrainte-) <br>
 
 
 # Autres couches<br>

@@ -3,6 +3,17 @@
 ## Cours d'eau
 
 ## Pente
+<br>
+Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembler les quatre matrices de pente générées. <br>
+* P_PenteFavorable <br>
+![]() <br>
+* P_PenteSemiFavorable <br>
+![]() <br>
+* P_PenteNonFavorable <br>
+![]() <br>
+* C_slopeContrainte <br>
+![](https://i.imgur.com/4sq4JWl.png) <br>
+
 
 ## Autres couches
 

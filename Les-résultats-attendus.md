@@ -59,9 +59,13 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 
 ## Matrice potentialité
+### MatricePotentialiteFin <br>
+![]() <br><br>
+
 
 # Génération corridors
-
 ## Création des corridors
+### corridor_merge <br>
+![]() <br><br>
 
 ## Hiérarchisation des corridors

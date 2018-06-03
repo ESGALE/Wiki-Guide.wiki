@@ -71,7 +71,7 @@ Le bouton "Générer la couche d'écotones" crée un raster : <br>
 ## Points d'intérêts
 Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donnée du comboBox "Fichier vectoriel contenant les points d'intérêts" ainsi que le MNT de l'onglet "Paramètre généraux". En bref, il utilise le SHP fourni par l'utilisateur et crée une zone tampon pour chaque points d'intérêts. Cette zone tampon est variable pour chaque points d'intérêt et se basse sur l'attribut **"Dist"**. Il est donc primordiale que la champ **"Dist"** soit défini dans la table attributaire du SHP. Cette valeur est en mètre. Donc, si un point d'intérêt est considéré comme important, il devrai avoir une valeur plus élevé que les autres. Le type du champ doit être en **"Double"**.   
 
-# Zone d'exclusion
+## Zone d'exclusion
 
 
 # ![](https://i.imgur.com/kEwZA9r.png) Pondération

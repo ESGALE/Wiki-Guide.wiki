@@ -43,7 +43,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 ## Points d'intérêts
 ### P_pts_interet <br>
-![]() <br><br>
+![](https://i.imgur.com/J6fmeMT.png) <br><br>
 
 
 ## Zone d'exclusion

@@ -6,13 +6,13 @@
 <br>
 Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembler les quatre matrices de pente générées. <br>
 * P_PenteFavorable <br>
-![]() <br>
+![](https://i.imgur.com/8xOE5nP.png) <br>
 * P_PenteSemiFavorable <br>
-![]() <br>
+![](https://i.imgur.com/Yr6QjO3.png) <br>
 * P_PenteNonFavorable <br>
-![](https://i.imgur.com/9mAnDqq.png)
+# ![](https://i.imgur.com/2TLUlMW.png) <br>
 * C_slopeContrainte <br>
-![](https://i.imgur.com/4sq4JWl.png)
+![](https://i.imgur.com/6JbkrrH.png) <br>
 
 
 

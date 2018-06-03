@@ -24,7 +24,11 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 
 **Bouton Générer les pentes**
 Une fois le bouton Générer les pentes est appuyés, le résultat donne des rasters. Le nombre de raster varie selon le nombre de classe que l'utilisateur à choisit. Voici des exemples de nom de raster pour l'image présentée: <br>
- De plus, si l'utilisateur à coché "générer les contraintes de pente", un raster supplémentaire est créé.
+* P_PenteFavorable <br>
+* P_PenteSemiFavorable <br>
+* P_PenteNonFavorable <br>
+De plus, si l'utilisateur à coché "générer les contraintes de pente", un raster supplémentaire est créé. Voici le nom du raster : <br>
+* C_slopeContrainte <br>
 
 
 # Autres couches<br>

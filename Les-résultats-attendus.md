@@ -70,4 +70,4 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 ## Hiérarchisation des corridors
 ### corridorMerge <br>
-![]() <br><br>
+![](https://i.imgur.com/zous2c8.png)

@@ -17,7 +17,7 @@ Les autres options n'ont pas besoin d'être modifiées pour que le processus fon
 
 ![](https://i.imgur.com/RxQL23W.png)
 
-# 4.3 Créer le chemin de moindre coûts
+# 4.3 Créer le chemin de moindre coût
 Dans un troisième temps, il faut calculer le chemin de moindre coût à partir de l'algorithme **Least cost paths** issu de **Saga GIS**. L'algorithme peut se trouver en allant dans la barre de recherche de la boîte à outils. Sa fonction est de calculer le chemin le moins coûteux avec la matrice de coût cumulatif entre les points de départ et d'arrivée.
 
 ![](https://i.imgur.com/tkHTqmH.png)

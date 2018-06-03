@@ -1,7 +1,7 @@
 ### Cette page contient la description de tous les fonctions du script python de M. Sentiers. Les fonctions sont classées selon les onglets de M. Sentiers. <br>
 
 # ![](https://i.imgur.com/OHBnmuG.png) Génération couche
-## Onglet "Cours d'eau"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Cours d'eau"
 ### Bouton "Générer Strahler"
 **def "process" dans le script Python** <br>
 La fonction fait X choses. <br>
@@ -10,7 +10,7 @@ La fonction fait X choses. <br>
 **def "process_CE" dans le script Python** <br>
 La fonction fait X choses. <br>
 
-## Onglet "Pente"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Pente"
 ### Bouton "Générer les pentes"
 **def "slopeBut" dans le script Python** <br>
 La fonction fait 3 choses. <br>
@@ -29,7 +29,7 @@ La fonction fait 3 choses. <br>
    3.2 * Il vérifie si une valeur a été entrée dans la deuxième case. Si oui, il fait un Raster Calculator avec l'intervalle. Exemple de formule qu'il utilise [raster@1 > valeur1 AND raster@1 < valeur2]. Si non, il ne fait rien pour cette case. (Outil Raster Calculator de QGis) <br>
    3.3 * Il vérifie si les deux cases ont été rempli par l'utilisateur. Si oui, il additionne les deux rasters qu'il a créé (3.1 et 3.2) avec un Raster Calculator. (Outil Raster Calculator de QGis). <br>
 
-## Onglet "Autres couches"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Autres couches"
 ### Bouton "Générer les classes de drainage"
 **def "drainage" dans le script Python** <br>
 La fonction fait X choses. <br>
@@ -52,7 +52,7 @@ La fonction fait 1 chose. <br>
    * 1.3 Elle crée un raster avec l'extent du MNT d'origine et met toutes les valeurs à 0. (fonction Raster Calculator de SAGA). <br>
    * 1.4 Elle ajoute les valeurs des zones tampons par dessus le nouveau raster créé. (fonction rasterize_over de GdalOgr) <br>
 
-## Onglet "Zone d'exclusion"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Zone d'exclusion"
 ### Bouton "Générer les zones d'exclusion"
 **def "pbExclu" dans le script Python** <br>
 La fonction fait X choses. <br>
@@ -69,7 +69,7 @@ La fonction fait X choses. <br>
    * 2.6 Si les deux cases ont été cochées, elle additionne les deux raster afin d'en avoir qu'un. (fonction Raster Calculator de QGIS) <br>
 
 # ![](https://i.imgur.com/OHBnmuG.png) Pondération
-## Onglet "Choix critères"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Choix critères"
 ### Bouton "Valider les noms des critères"
 **def "valider" dans le script Python** <br>
 La fonction fait deux choses. <br>
@@ -78,7 +78,7 @@ La fonction fait deux choses. <br>
    * 1.2 Si non, on ajoute les noms dans une liste qui les gardent en mémoire.
 2. Elle initialise la matrice qui est dans l'onglet "Pondération des critères". Donc on récupère le nom des critères pour les mettre dans les en-têtes de la matrice. De plus, elle ajoute des "1" dans sa diagonale et elle mets de la couleurs aux endroits où l'utilisateur n'est pas obligé d'entrer des valeurs.<br>
 
-## Onglet "Pondération critères"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Pondération critères"
 ### Bouton "Calculer les poids"
 **def "valider3" dans le script Python** <br>
 La fonction fait 5 choses. <br>
@@ -105,7 +105,7 @@ La fonction fait 5 choses. <br>
 5. Elle vérifie si la matrice est cohérente selon la valeur du CR calculée à l'étape 4. <br>
    * 5.1 Si la matrice est cohérence, elle va afficher les valeurs dans l'onglet "Matrice de potentialité" en vert. Sinon, elles vont être en rouge. <br>
 
-## Onglet "Poids contraintes"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Poids contraintes"
 ### Bouton "Générer les contraintes"
 **def "pbCont" dans le script Python** <br>
 La fonction fait 2 choses. <br>
@@ -116,7 +116,7 @@ La fonction fait 2 choses. <br>
    * 2.1 Elle fait une boucle qui additionne tous les rasters à l'aide d'un Raster Calculator (QGis). <br>
    * 2.2 Le raster final comporte le mot "Fin" dans son nom pour le différencier des autres. <br>
 
-## Onglet "Matrice de potentialité"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Matrice de potentialité"
 ### Bouton "Attribuer les poids aux critères"
 **def "AttPoids" dans le script Python** <br>
 La fonction fait 6 choses. <br>
@@ -135,7 +135,7 @@ La fonction fait 6 choses. <br>
    * 6.1 S'il y a un raster d'inséré, elle prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br><br>
 
 # ![](https://i.imgur.com/OHBnmuG.png) Génération corridors
-## Onglet "Création des corridors"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Création des corridors"
 ### Bouton "Générer les corridors"
 **def "chemin" dans le script Python** <br>
 La fonction fait 5 choses. <br>
@@ -152,7 +152,7 @@ La fonction fait 5 choses. <br>
 4. Elle regroupe les corridors créés durant le processus itératif en une seule couche à l'aide de l'algorithme "Merge vector layers" de QGIS.
 5. Elle importe la couche contenant tous les corridors générés.
 
-## Onglet "Hiérarchisation des corridors"
+## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Hiérarchisation des corridors"
 ### Bouton "Hiérarchiser les corridors"
 **def "make_stat" dans le script Python** <br>
 La fonction fait X choses.

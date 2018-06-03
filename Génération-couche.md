@@ -24,6 +24,14 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 
 
 # Autres couches<br>
+![](https://i.imgur.com/c0aCwPf.png) <br><br>
+
+## Drainage
+Afin de générer une couche de drainage, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donné écoforestière le champs "CL_DRAI" et les classes en trois catégories. <br>
+* La catégorie "Bon" équivaut aux champs "0,1,2". <br>
+* La catégorie "Mésique" équivaut aux champs "3,4". <br>
+* La catégorie "Mauvais" équivaut aux champs "5,6". <br>
+En se basant sur le guide de la carte écoforestière "INRÉRER LE LIEN ICI", vous remarquerez que la classe "CL_DRAI" contient deux chiffres. M. Sentiers tient compte du premier seulement, car le deuxième n'est qu'une spécification supplémentaire. <br>
 
 
 # Zone d'exclusion

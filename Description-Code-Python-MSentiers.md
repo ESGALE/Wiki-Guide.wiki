@@ -47,7 +47,7 @@ La fonction fait X choses. <br>
 
 ### Bouton "Générer les points d'intérêts"
 **def "pbInteret" dans le script Python** <br>
-La fonction fait X choses. <br>
+La fonction fait 1 chose. <br>
 
 1. Elle crée un raster selon la dimension du champ "val_def" du SHP qui a été inséré dans le comboBox.
    * 1.1 Elle vérifie si le champ "val_def" est dans le SHP. Si non, elle le crée et insère la valeur "1" à tous les entités. Si oui, elle passe à la prochaine étape. <br>
@@ -60,6 +60,16 @@ La fonction fait X choses. <br>
 **def "pbExclu" dans le script Python** <br>
 La fonction fait X choses. <br>
 
+1. Elle crée un raster avec les zones d'exclusion pour l'hydrographie. (Si coché) <br>
+   * 1.1
+
+2. Elle crée un raster avec les zones d'exclusion pour les pentes. (Si coché)
+   * 2.1 Elle fait un clip entre le MNT et la zone d'étude. (fonction clipgridwithpolygon de Saga) <br>
+   * 2.2 Elle fait un filtre de moyenne sur la couche MNT clippé. (fonction simplefilter de Saga) <br>
+   * 2.3 Elle calcul les pentes en pourcentage avec l'outil. (fonction r.slope.aspect de Grass) <br>
+   * 2.4 Elle vérifie si l'utilisateur a entré une valeur dans la première case. Si oui, elle fait un Raster Calculator avec la valeur. [raster@1 > valeur]. Si non, elle passe à l'autre étape. (fonction Raster Calculator de QGIS) <br>
+   * 2.5 Elle vérifie si l’utilisateur a entré des valeurs dans la deuxième case. Si oui, elle fait un Raster Calculator avec les valeurs . [raster@1 > valeur AND raster@1 < valeur]. Si non, elle passe à l'autre étape. (fonction Raster Calculator de QGIS) <br>
+   * 2.6 Si les deux cases ont été cochées, elle additionne les deux raster afin d'en avoir qu'un. (fonction Raster Calculator de QGIS) <br>
 
 # ![](https://i.imgur.com/OHBnmuG.png) Pondération
 ## Onglet "Choix critères"

@@ -31,7 +31,12 @@ Afin de générer une couche de drainage, M. Sentiers utilise la donnée écofor
 * La catégorie "Bon" équivaut aux champs "0,1,2". <br>
 * La catégorie "Mésique" équivaut aux champs "3,4". <br>
 * La catégorie "Mauvais" équivaut aux champs "5,6". <br>
+
 En se basant sur le guide de la carte écoforestière "INRÉRER LE LIEN ICI", vous remarquerez que la classe "CL_DRAI" contient deux chiffres. M. Sentiers tient compte du premier seulement, car le deuxième n'est qu'une spécification supplémentaire. <br>
+Le bouton "Générer les classes de drainages" créé trois rasters, soit une pour chaque classe de drainage. <br>
+* P_ClasseDrainageBon <br>
+* P_ClasseDrainageMesique <br>
+* P_ClasseDrainageMauvais <br>
 
 
 # Zone d'exclusion

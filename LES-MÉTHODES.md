@@ -42,13 +42,14 @@ Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséd
 **Canada Ouvert**   
 Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. [Téléchargement](https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995)
 
+## 2.4 Autres données
 **Milieux humides**   
 Les milieux humides sont des éléments qu'il faut considérer comme zone de à éviter. En premier lieu, il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici](http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195).
 
-## 2.4 Site d'étude
+## 2.5 Site d'étude
 > AJOUTER TEXTE DU RAPPORT
 
-## 2.5 Uniformiser les données avec la zone d'étude
+## 2.6 Uniformiser les données avec la zone d'étude
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 

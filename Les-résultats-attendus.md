@@ -33,7 +33,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 ![](https://i.imgur.com/v1sUG9H.png) <br><br>
 
 ### P_ClasseDrainageMauvais <br>
-![](https://i.imgur.com/t9QqdkY.png) <br><br>
+![](https://i.imgur.com/z7IRojR.png) <br><br>
 
 
 ## Écotone

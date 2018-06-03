@@ -6,7 +6,7 @@
    * [Critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#1-choix-des-crit%C3%A8res-)<br>
    * [Prétraitement](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#2-pr%C3%A9traitement-des-donn%C3%A9es-)<br>
    * [Modèle de potentialité](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-mod%C3%A8le-de-potentialit%C3%A9-)<br>
-   * [Analyse de moindre coût](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-mod%C3%A8le-de-potentialit%C3%A9-)<br>
+   * [Analyse de moindre coût](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4-analyse-du-chemin-de-moindre-co%C3%BBt-)<br>
 * [Les résultats attendus](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus)<br>
 
 * [Description Plugin M. Sentiers](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers)<br>

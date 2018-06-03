@@ -38,7 +38,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 ## Écotone
 ### P_Ecotone <br>
-![]() <br><br>
+![](https://i.imgur.com/H5q593b.png) <br><br>
 
 
 ## Points d'intérêts

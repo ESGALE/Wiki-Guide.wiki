@@ -27,7 +27,7 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 ![](https://i.imgur.com/c0aCwPf.png) <br><br>
 
 ## Drainage
-Afin de générer une couche de drainage, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donné écoforestière le champs "CL_DRAI" et les classes en trois catégories. <br>
+Afin de générer une couche de drainage, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donné écoforestière le champ "CL_DRAI" et les classes en trois catégories. <br>
 * La catégorie "Bon" équivaut aux champs "0,1,2". <br>
 * La catégorie "Mésique" équivaut aux champs "3,4". <br>
 * La catégorie "Mauvais" équivaut aux champs "5,6". <br>
@@ -38,6 +38,13 @@ Le bouton "Générer les classes de drainages" créé trois rasters, soit une po
 * P_ClasseDrainageMesique <br>
 * P_ClasseDrainageMauvais <br>
 
+## Écotone
+Afin de générer une couche d'écotone, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donnée écoforestière le champ "GR_ESS". Ce champ peut être composé de plusieurs codes différents. Un code est composé de 2 lettres. Afin de générer des écotones, soit des changements de types de peuplements, M. Sentiers ne garde que le premier code du champ. La largeur de ces écotones peuvent être spécifiée par l'utilisateur. <br>
+Le bouton "Générer la couche d'écotones" crée un raster : <br>
+* P_Ecotone <br> 
+
+## Points d'intérêts
+Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donnée du comboBox "Fichier vectoriel contenant les points d'intérêts" ainsi que le MNT de l'onglet "Paramètre généraux". En bref, il utilise le SHP fourni par l'utilisateur et crée une zone tampon pour chaque points d'intérêts. Cette zone tampon est variable pour chaque points d'intérêt et se basse sur l'attribut **"Dist"**. Il est donc primordiale que la champ **"Dist"** soit défini dans la table attributaire du SHP. Cette valeur est en mètre. Donc, si un point d'intérêt est considéré comme important, il devrai avoir une valeur plus élevé que les autres. Le type du champ doit être en **"Double"**.   
 
 # Zone d'exclusion
 

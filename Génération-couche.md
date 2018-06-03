@@ -25,7 +25,7 @@ Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir
 * La première case blanche sert à déterminer la valeur maximale toléré. Donc, si l'utilisateur écrit 60, les pentes en haut de 60% vont être des contraintes.<br>
 * La deuxième case blanche sert à préciser cette matrice. Par exemple, l'utilisateur détermine que des pentes entre 0% et 5% sont contraignantes. Il peut donc écrire dans la deuxième case: 0-5 . Il doit suivre les même règles d'écritures expliqué au point "Remplir le tableau".  <br>
 
-**Bouton Générer les pentes**<br>
+**Bouton [Générer les pentes](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-pentes)**<br>
 Une fois le bouton Générer les pentes est appuyés, le résultat donne des rasters. Le nombre de raster varie selon le nombre de classe que l'utilisateur à choisit. Voici des exemples de nom de raster pour l'image présentée: <br>
 * P_PenteFavorable <br>
 * P_PenteSemiFavorable <br>

@@ -97,31 +97,3 @@ Dans l'exemple, il y avait trois critères reliés à l'intérêt du marcheur:
 * La proximité de cours d'eau permantent
 
 Il ne reste plus qu'à appuyer sur le bouton "Hiérarchiser les corridors". Dans la couche générée, il va y avoir un nouveau champ intitulé "Score". Plus la valeur de ce champ est élevée, plus le corridor sera considéré comme étant "meilleur".
-
-
-***
-## Fonctionnement des boutons du plugin pour l'onglet "Génération corridors"
-### Bouton "Générer les corridors"
-**def "chemin" dans le script Python**<br>
-La fonction fait 5 choses.
-1. Elle récupère la couche choisie comme étant la matrice de potentialité.
-2. Elle crée un raster vide avec les mêmes dimensions que la matrice de potentialité à l'aide d'un Raster Calculator.
-3. Elle commence le processus itératif qui va être répété jusqu'à avoir le nombre de corridors désirés. 
-   * 3.1 Elle calcule la matrice de coûts cumulatifs à l'aide de l'algorithme "r.cost.points" de GrassGIS.
-   * 3.2 Elle calcule le chemin de moindre coût à partir de la matrice de coûts cumulatifs avec l'algorithme "Least cost path" de Saga GIS.
-   * 3.3 Elle crée une zone tampon sur le chemin généré avec la largeur qui a été défini sur le plugin.
-   * 3.4 Elle importe la couche du corridor dans l'interface QGIS.
-   * 3.5 Elle rasterise la couche du corridor avec l'algorithme "Rasterize" de GDAL/OGR.
-   * 3.6 Elle attribue une valeur de 0,1 aux pixels du raster du corridor avec un Raster Calculator de SAGA GIS.
-   * 3.7 Elle additionne le dernier raster créé par 1 (raster + 1) et multiplie ce résultat avec la matrice de potentialité à l'aide du Raster Calculator de QGIS.
-4. Elle regroupe les corridors créés durant le processus itératif en une seule couche à l'aide de l'algorithme "Merge vector layers" de QGIS.
-5. Elle importe la couche contenant tous les corridors générés.
-
-
-### Bouton "Hiérarchiser les corridors"
-**def "make_stat" dans le script Python**<br>
-La fonction fait 4 choses.
-1. Elle récupère la couche contenant les corridors.
-2. Pour chaque couche choisie comme un critère d'intérêt du marcheur, la fonction calcule la somme des pixels sous chacun des corridors avec un "Zonal statistics" de QGIS. Les valeurs possibles sur les couches sont soit 0 ou 1.
-3. Elle importe la couche avec les nouveaux champs.
-4. Elle additionne l'ensemble des champs et mets le total dans un nouveau champ intitulé "Score". 

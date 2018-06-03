@@ -12,13 +12,13 @@ Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le f
 
 # ![](https://i.imgur.com/kEwZA9r.png) Génération des couches
 
-# Cours d'eau<br>
+## Cours d'eau<br>
 Une étape importante est la création de cours d'eau généré à partir du MNT. Cet onglet va permettre à l'utilisateur d'avoir ses cours d'eau permanents et intermittents avec une zone tampon prédéfini.<br>
 ![](https://i.imgur.com/Oc14Z9n.png)<br> 
 Premièrement, le plugin va générer une matrice de Strahler avec l'outils "strahlerorder" de Saga GIS
 
 
-# Pente<br>
+## Pente<br>
 L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètre généraux. <br>
 ![](https://i.imgur.com/hD33uei.png) <br>
 **Choisir le nombre de classe de pente** <br> 
@@ -48,7 +48,7 @@ De plus, si l'utilisateur à coché "générer les contraintes de pente", un ras
 * [C_slopeContrainte](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#c_slopecontrainte-) <br>
 
 
-# Autres couches<br>
+## Autres couches<br>
 ![](https://i.imgur.com/c0aCwPf.png) <br><br>
 
 ## Drainage

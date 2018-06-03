@@ -47,6 +47,6 @@ La fonction fait 5 choses.
 **def "make_stat" dans le script Python**<br>
 La fonction fait 4 choses.
 1. Elle récupère la couche contenant les corridors.
-2. Pour chaque couche choisie comme un critère d'intérêt du marcheur, la fonction calcule la somme des pixels sous chacun des corridors avec un "Zonal statistics" de QGIS. Les valeurs possibles sur les couches sont soit 0 ou 1.
-3. Elle importe la couche avec les nouveaux champs.
-4. Elle additionne l'ensemble des champs et mets le total dans un nouveau champ intitulé "Score". 
+2. Elle additionne toutes les couches sélectionnées comme un critère d'intérêt du marcheur en une seule matrice à l'aide du Raster Calculator de QGIS.
+3. Elle fait la somme des pixels de la matrice dernièrement générée se retrouvant sous chacun des corridors avec l'algorithme "Zonal statistics" de QGIS. La somme des valeurs vont être dans le nouveau champ intitulé "Score_sum".
+4. Elle met à jour les entités dans la couche des corridors pour éviter d'avoir à réimporter la couche des corridors. 

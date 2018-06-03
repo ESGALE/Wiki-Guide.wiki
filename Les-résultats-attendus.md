@@ -2,30 +2,54 @@
 
 ## Cours d'eau
 
+
 ## Pente
 Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembler les quatre matrices de pente générées. <br>
 ### P_PenteFavorable <br>
 ![](https://i.imgur.com/8xOE5nP.png) <br><br>
+
 ### P_PenteSemiFavorable <br>
 ![](https://i.imgur.com/Yr6QjO3.png) <br><br>
+
 ### P_PenteNonFavorable <br>
 ![](https://i.imgur.com/2TLUlMW.png) <br><br>
+
 ### C_slopeContrainte <br>
 ![](https://i.imgur.com/6JbkrrH.png) <br><br>
 
 
-## Autres couches
-### Drainage
+## Drainage
+### P_ClasseDrainageBon <br>
+![]() <br><br>
 
-### Écotone
+### P_ClasseDrainageMesique <br>
+![]() <br><br>
 
-### Points d'intérêts
+### P_ClasseDrainageMauvais <br>
+![]() <br><br>
+
+
+## Écotone
+### P_Ecotone <br>
+![]() <br><br>
+
+
+## Points d'intérêts
+### P_pts_interet <br>
+![]() <br><br>
+
 
 ## Zone d'exclusion
+### E_zone_exlusion <br>
+![]() <br><br>
+
+
 
 # Pondération
-
 ## Poids contraintes
+### C_contrainteFin <br>
+![]() <br><br>
+
 
 ## Matrice potentialité
 

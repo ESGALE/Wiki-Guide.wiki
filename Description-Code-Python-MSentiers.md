@@ -6,8 +6,12 @@
 # ![](https://i.imgur.com/OHBnmuG.png) Génération couche
 ## Onglet "Cours d'eau"
 ### Bouton "Générer Strahler"
+**def process** dans le script Python <br>
+La fonction fait X choses. <br>
 
 ### Bouton "Générer cours d'eau"
+**def process_CE** dans le script Python <br>
+La fonction fait X choses. <br>
 
 ## Onglet "Pente"
 ### Bouton "Générer les pentes"
@@ -30,13 +34,21 @@ La fonction fait 3 choses. <br>
 
 ## Onglet "Autres couches"
 ### Bouton "Générer les classes de drainage"
+**def drainage** dans le script Python <br>
+La fonction fait X choses. <br>
 
 ### Bouton "Générer la couche d'écotone"
+**def ecotone** dans le script Python <br>
+La fonction fait X choses. <br>
 
 ### Bouton "Générer les points d'intérêts"
+**def pbInteret** dans le script Python <br>
+La fonction fait X choses. <br>
 
 ## Onglet "Zone d'exclusion"
 ### Bouton "Générer les zones d'exclusion"
+**def pbExclu** dans le script Python <br>
+La fonction fait X choses. <br>
 
 
 # ![](https://i.imgur.com/OHBnmuG.png) Pondération
@@ -107,7 +119,11 @@ La fonction fait 6 choses. <br>
 # ![](https://i.imgur.com/OHBnmuG.png) Génération corridors
 ## Onglet "Création des corridors"
 ### Bouton "Générer les corridors"
+**def chemin** dans le script Python <br>
+La fonction fait X choses. <br>
 
 ## Onglet "Hiérarchisation des corridors"
 ### Bouton "Hiérarchiser les corridors"
+**def make_stat** dans le script Python <br>
+La fonction fait X choses. <br>
  

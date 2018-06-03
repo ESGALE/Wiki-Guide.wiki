@@ -14,6 +14,7 @@
    * [Génération couche](https://github.com/ESGALE/Wiki-Guide/wiki/G%C3%A9n%C3%A9ration-couche)<br>
    * [Pondération](https://github.com/ESGALE/Wiki-Guide/wiki/Pond%C3%A9ration)<br>
    * [Génération corridors](https://github.com/ESGALE/Wiki-Guide/wiki/G%C3%A9n%C3%A9ration-des-corridors)<br>
+   * [Code python](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers)
 
 * [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/releases)<br>
 

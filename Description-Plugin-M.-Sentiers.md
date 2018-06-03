@@ -69,7 +69,9 @@ Le bouton **"[Générer la couche d'écotones](https://github.com/ESGALE/Wiki-Gu
 * [P_Ecotone](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_ecotone-) <br> 
 
 ## Points d'intérêts
-Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donnée du comboBox "Fichier vectoriel contenant les points d'intérêts" ainsi que le MNT de l'onglet "Paramètre généraux". En bref, il utilise le SHP fourni par l'utilisateur et crée une zone tampon pour chaque points d'intérêts. Cette zone tampon est variable pour chaque points d'intérêt et se basse sur l'attribut **"Dist"**. Il est donc primordiale que la champ **"Dist"** soit défini dans la table attributaire du SHP. Cette valeur est en mètre. Donc, si un point d'intérêt est considéré comme important, il devrai avoir une valeur plus élevé que les autres. Le type du champ doit être en **"Double"**.   
+Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donnée du comboBox "Fichier vectoriel contenant les points d'intérêts" ainsi que le MNT de l'onglet "Paramètre généraux". En bref, il utilise le SHP fourni par l'utilisateur et crée une zone tampon pour chaque points d'intérêts. Cette zone tampon est variable pour chaque points d'intérêt et se basse sur l'attribut **"Dist"**. Il est donc primordiale que la champ **"Dist"** soit défini dans la table attributaire du SHP. Cette valeur est en mètre. Donc, si un point d'intérêt est considéré comme important, il devrait avoir une valeur plus élevé que les autres. Le type du champ doit être en **"Double"**.   <br>
+Le bouton **"[Générer les points d'intérêts]()" crée un raster : <br>
+* [P_pts_interet](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#points-dint%C3%A9r%C3%AAts) <br>
 
 ## Zone d'exclusion
 

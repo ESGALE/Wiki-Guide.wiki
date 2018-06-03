@@ -65,7 +65,7 @@ Le bouton **"[Générer les classes de drainages](https://github.com/ESGALE/Wiki
 
 ## Écotone
 Afin de générer une couche d'écotone, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donnée écoforestière le champ "GR_ESS". Ce champ peut être composé de plusieurs codes différents. Un code est composé de 2 lettres. Afin de générer des écotones, soit des changements de types de peuplements, M. Sentiers ne garde que le premier code du champ. La largeur de ces écotones peuvent être spécifiée par l'utilisateur. <br>
-Le bouton "[Générer la couche d'écotones](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-classes-de-drainage)" crée un raster : <br>
+Le bouton **"[Générer la couche d'écotones](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-classes-de-drainage)"** crée un raster : <br>
 * [P_Ecotone](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_ecotone-) <br> 
 
 ## Points d'intérêts

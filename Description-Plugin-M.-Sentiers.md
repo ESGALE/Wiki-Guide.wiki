@@ -59,14 +59,14 @@ Afin de générer une couche de drainage, M. Sentiers utilise la donnée écofor
 
 En se basant sur le guide de la [carte écoforestière](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf), vous remarquerez que la classe "CL_DRAI" contient deux chiffres. M. Sentiers tient compte du premier seulement, car le deuxième n'est qu'une spécification supplémentaire. <br><br>
 Le bouton "[Générer les classes de drainages](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-classes-de-drainage)" créé trois rasters, soit une pour chaque classe de drainage. <br>
-* P_ClasseDrainageBon <br>
-* P_ClasseDrainageMesique <br>
-* P_ClasseDrainageMauvais <br>
+* [P_ClasseDrainageBon](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_classedrainagebon-) <br>
+* [P_ClasseDrainageMesique](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_classedrainagemesique-) <br>
+* [P_ClasseDrainageMauvais](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_classedrainagemauvais-) <br>
 
 ## Écotone
 Afin de générer une couche d'écotone, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donnée écoforestière le champ "GR_ESS". Ce champ peut être composé de plusieurs codes différents. Un code est composé de 2 lettres. Afin de générer des écotones, soit des changements de types de peuplements, M. Sentiers ne garde que le premier code du champ. La largeur de ces écotones peuvent être spécifiée par l'utilisateur. <br>
 Le bouton "Générer la couche d'écotones" crée un raster : <br>
-* P_Ecotone <br> 
+* [P_Ecotone](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_ecotone-) <br> 
 
 ## Points d'intérêts
 Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donnée du comboBox "Fichier vectoriel contenant les points d'intérêts" ainsi que le MNT de l'onglet "Paramètre généraux". En bref, il utilise le SHP fourni par l'utilisateur et crée une zone tampon pour chaque points d'intérêts. Cette zone tampon est variable pour chaque points d'intérêt et se basse sur l'attribut **"Dist"**. Il est donc primordiale que la champ **"Dist"** soit défini dans la table attributaire du SHP. Cette valeur est en mètre. Donc, si un point d'intérêt est considéré comme important, il devrai avoir une valeur plus élevé que les autres. Le type du champ doit être en **"Double"**.   

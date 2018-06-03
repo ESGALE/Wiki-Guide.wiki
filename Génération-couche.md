@@ -40,7 +40,7 @@ En se basant sur le guide de la carte écoforestière "INRÉRER LE LIEN ICI", vo
 
 ## Fonctionnement des boutons du plugin pour l'onglet "Génération des couches"
 
-### Bouton "Générer les contraintes de pente"
+### Bouton "Générer les pentes"
 **def "slopeBut" dans le script Python** <br>
 La fonction fait 3 choses. <br>
 

@@ -1,6 +1,3 @@
-### Attention!
-La méthode manuelle n'est pas à recommander puisque la méthode automatique via le plugin fonctionne bien. Pour des raisons hors de notre contrôle, l'algorithme **Least cost paths** ne fonctionne pas convenablement sur QGIS 2.18.12. Par contre, l'algorithme fonctionne bien sur 2.16.0...
-
 # 4.1. Intégrer les points d'intérêts
 Dans un premier temps, il faut importer deux points d'intérêts dans le logiciel dans le but de tracer des corridors potentiels entre ceux-ci. Les points doivent être sur des fichiers shapefiles séparés, donc un point par shapefile.
 

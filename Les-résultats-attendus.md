@@ -1,4 +1,4 @@
-# Génération couche
+# ![](https://i.imgur.com/kEwZA9r.png)  Génération couche
 
 ## Cours d'eau
 ### C_Cour_deau_intermittent<br>
@@ -52,7 +52,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 
 
-# Pondération
+# ![](https://i.imgur.com/kEwZA9r.png) Pondération
 ## Poids contraintes
 ### C_contrainteFin <br>
 ![]() <br><br>
@@ -63,7 +63,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 ![]() <br><br>
 
 
-# Génération corridors
+# ![](https://i.imgur.com/kEwZA9r.png) Génération corridors
 ## Création des corridors
 ### corridorMerge <br>
 ![]() <br><br>

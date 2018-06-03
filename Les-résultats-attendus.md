@@ -10,9 +10,11 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 * P_PenteSemiFavorable <br>
 ![]() <br>
 * P_PenteNonFavorable <br>
-![]() <br>
+![](https://cdn.pixabay.com/photo/2018/05/13/21/55/tree-3398108_960_720.jpg)
 * C_slopeContrainte <br>
-![](https://i.imgur.com/4sq4JWl.png) <br>
+![](https://i.imgur.com/4sq4JWl.png)
+
+
 
 
 ## Autres couches

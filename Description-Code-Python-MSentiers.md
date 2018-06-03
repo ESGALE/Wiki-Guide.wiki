@@ -11,6 +11,22 @@
 
 ## Onglet "Pente"
 ### Bouton "Générer les pentes"
+**def "slopeBut" dans le script Python** <br>
+La fonction fait 3 choses. <br>
+
+1. Le plugin crée des pentes en pourcentage. <br> 
+   1.1 Il utilise le MNT qui a été fourni par l'utilisateur dans l'onglet "Paramètres généraux" ainsi que le shp de la zone d'étude. <br>
+   1.2 Il fait un clip de du MNT avec la zone d'étude afin d'augmenter la vitesse de traitement. (Outil ClipGridWithPolygon de Saga) <br>
+   1.3 Il fait un filtre de moyenne sur le MNT clippé pour homogénéisé les valeurs voisines. (Outil SimpleFilter de Saga) <br>
+   1.4 Il calcul les pentes en pourcentages. (Outil R.Slope.Aspect de Grass) <br>
+2. Le plugin crée les rasters selon les valeurs saisies par l'utilisateur. <br>
+   2.1 Il se crée deux listes. Une servant à récolter le nom des couches et l'autre servant à récolter les valeurs qui serviront pour le Raster Calculator. <br>
+   2.2 La liste contenant les valeurs est séparé dans une autre liste afin de segmenter les valeurs qui sont séparés par un trait d'union (-). <br>
+   2.3 Il fait un Raster Calculator afin de créer le raster selon les indications de l'utilisateur. Pour ce faire, il vérifie si le mot "Valeur" est présent dans la deuxième case. Si oui, il va faire trois Raster Calculator. Le premier servant pour la première case. Le deuxième servant pour la deuxième case. Le troisième servant à additionner les deux premiers afin de n'avoir qu'un Raster pour chaque nom de couche. Si non, il va seulement faire un Raster Calculator. Exemple de formule qu'il utilise [raster@1 > valeur1 AND raster@1 < valeur2] (Outil Raster Calculator de QGis) <br>
+3. Le plugin crée un raster de contrainte de pente si l'utilisateur a entré des valeurs dans une des deux cases conçu à cet effet. <br>
+   * 3.1 Il vérifie si une valeur a été entrée dans la première case. Si oui, il fait un Raster Calculator avec cette valeur. Il sait que la première case contient seulement une valeur. Donc sa formule est [raster@1 > valeur]. Si non, il passe à la deuxième case. (Outil Raster Calculator de QGis). <br>
+   3.2 * Il vérifie si une valeur a été entrée dans la deuxième case. Si oui, il fait un Raster Calculator avec l'intervalle. Exemple de formule qu'il utilise [raster@1 > valeur1 AND raster@1 < valeur2]. Si non, il ne fait rien pour cette case. (Outil Raster Calculator de QGis) <br>
+   3.3 * Il vérifie si les deux cases ont été rempli par l'utilisateur. Si oui, il additionne les deux rasters qu'il a créé (3.1 et 3.2) avec un Raster Calculator. (Outil Raster Calculator de QGis). <br>
 
 ## Onglet "Autres couches"
 ### Bouton "Générer les classes de drainage"

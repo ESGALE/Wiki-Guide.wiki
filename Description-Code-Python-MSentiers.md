@@ -116,16 +116,12 @@ La fonction fait 6 choses. <br>
    * 5.2 Elle additionne la matrice de potentialité (3.1) avec le raster des zones d'exclusions (4.1) à l'aide d'un Raster Calculator. <br>
 6. Elle vérifie si l'utilisateur a inséré un raster pour les zones de contraintes. <br>
    * 6.1 S'il y a un raster d'inséré, elle prend soit la matrice de potentialité de l'étape 4.2 (si une zone d'exclusion a été inséré) ou la matrice de potentialité de l'étape 3.1 (si aucune zone d'exclusion a été inséré) et additionne les valeurs de contrainte à cette matrice avec un Raster Calculator. <br><br>
+
 # ![](https://i.imgur.com/OHBnmuG.png) Génération corridors
 ## Onglet "Création des corridors"
 ### Bouton "Générer les corridors"
 **def "chemin" dans le script Python** <br>
-La fonction fait X choses. <br>
-
-## Onglet "Hiérarchisation des corridors"
-### Bouton "Hiérarchiser les corridors"
-**def "make_stat" dans le script Python** <br>
-La fonction fait 5 choses.
+La fonction fait 5 choses. <br>
 1. Elle récupère la couche choisie comme étant la matrice de potentialité.
 2. Elle crée un raster vide avec les mêmes dimensions que la matrice de potentialité à l'aide d'un Raster Calculator.
 3. Elle commence le processus itératif qui va être répété jusqu'à avoir le nombre de corridors désirés. 
@@ -138,4 +134,10 @@ La fonction fait 5 choses.
    * 3.7 Elle additionne le dernier raster créé par 1 (raster + 1) et multiplie ce résultat avec la matrice de potentialité à l'aide du Raster Calculator de QGIS.
 4. Elle regroupe les corridors créés durant le processus itératif en une seule couche à l'aide de l'algorithme "Merge vector layers" de QGIS.
 5. Elle importe la couche contenant tous les corridors générés.
+
+## Onglet "Hiérarchisation des corridors"
+### Bouton "Hiérarchiser les corridors"
+**def "make_stat" dans le script Python** <br>
+La fonction fait X choses.
+
  

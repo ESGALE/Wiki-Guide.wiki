@@ -66,7 +66,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 # ![](https://i.imgur.com/kEwZA9r.png) Génération corridors
 ## Création des corridors
 ### corridorMerge <br>
-![]() <br><br>
+![](https://i.imgur.com/y164m3S.png)
 
 ## Hiérarchisation des corridors
 ### corridorMerge <br>

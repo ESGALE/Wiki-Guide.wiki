@@ -27,13 +27,13 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 ## Drainage
 ### P_ClasseDrainageBon <br>
-![]() <br><br>
+![](https://i.imgur.com/J8Or9O6.png) <br><br>
 
 ### P_ClasseDrainageMesique <br>
-![]() <br><br>
+![](https://i.imgur.com/v1sUG9H.png) <br><br>
 
 ### P_ClasseDrainageMauvais <br>
-![]() <br><br>
+![](https://i.imgur.com/t9QqdkY.png) <br><br>
 
 
 ## Écotone

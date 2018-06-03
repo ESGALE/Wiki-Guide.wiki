@@ -44,7 +44,7 @@ Afin de générer une couche de drainage, M. Sentiers utilise la donnée écofor
 * La catégorie "Mauvais" équivaut aux champs "5,6". <br>
 
 En se basant sur le guide de la [carte écoforestière](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf), vous remarquerez que la classe "CL_DRAI" contient deux chiffres. M. Sentiers tient compte du premier seulement, car le deuxième n'est qu'une spécification supplémentaire. <br>
-Le bouton "Générer les classes de drainages" créé trois rasters, soit une pour chaque classe de drainage. <br>
+Le bouton "[Générer les classes de drainages](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-classes-de-drainage)" créé trois rasters, soit une pour chaque classe de drainage. <br>
 * P_ClasseDrainageBon <br>
 * P_ClasseDrainageMesique <br>
 * P_ClasseDrainageMauvais <br>

@@ -7,7 +7,7 @@ Dans un premier temps, il faut importer deux points d'intérêts dans le logicie
 # 4.2. Créer la matrice de coût cumulatif
 Dans un deuxième temps, il faut concevoir la matrice de coût cumulatif. Cette matrice sert à calculer pour chaque pixel, le coût de déplacement minimal pour s'y rendre à partir d'un point de départ, dans notre cas, un point d'intérêt. Cette matrice va servir dans l'élaboration du chemin de moindre coût. Pour cela, il faut utiliser l'algorithme **r.cost.points** issu de Grass GIS*.
 
-> *Cet algorithme peut être trouvé en allant dans la boîte à outils. Celle-ci se retrouve sous l'onglet **Traitement**. Il est possible que la boîte à outils ne s'y retrouve pas. Dans ce cas, il faut aller sous l'onglet **Extension** -> **Installer/gérer les extensions** et installer l'extension **Processing**. Suite à cela, la boîte à outils devraient se retrouver sous l'onglet **Traitement**.
+> *Cet algorithme se trouve dans la boîte à outils. Celle-ci se retrouve sous l'onglet **Traitement**. Il est possible que la boîte à outils ne s'y retrouve pas. Dans ce cas, il faut aller sous l'onglet **Extension** -> **Installer/gérer les extensions** et installer l'extension **Processing**. Suite à cela, la boîte à outils devraient se retrouver sous l'onglet **Traitement**.
 
 ![](https://i.imgur.com/b9YilWn.png)
 

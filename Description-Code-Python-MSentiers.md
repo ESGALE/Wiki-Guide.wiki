@@ -4,10 +4,42 @@
 
 
 # ![](https://i.imgur.com/OHBnmuG.png) Génération couche
+## Onglet "Cours d'eau"
+### Bouton "Générer Strahler"
+
+### Bouton "Générer cours d'eau"
+
+## Onglet "Pente"
+### Bouton "Générer les pentes"
+
+## Onglet "Autres couches"
+### Bouton "Générer les classes de drainage"
+
+### Bouton "Générer la couche d'écotone"
+
+### Bouton "Générer les points d'intérêts"
+
+## Onglet "Zone d'exclusion"
+### Bouton "Générer les zones d'exclusion"
 
 
 # ![](https://i.imgur.com/OHBnmuG.png) Pondération
+## Onglet "Choix critères"
+### Bouton "Valider les noms des critères"
 
+## Onglet "Pondération critères"
+### Bouton "Calculer les poids"
+
+## Onglet "Poids contraintes"
+### Bouton "Générer les contraintes"
+
+## Onglet "Matrice de potentialité"
+### Bouton "Attribuer les poids aux critères"
 
 # ![](https://i.imgur.com/OHBnmuG.png) Génération corridors
+## Onglet "Création des corridors"
+### Bouton "Générer les corridors"
+
+## Onglet "Hiérarchisation des corridors"
+### Bouton "Hiérarchiser les corridors"
  

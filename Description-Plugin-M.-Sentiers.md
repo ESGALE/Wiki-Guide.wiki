@@ -78,7 +78,6 @@ Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donn
 
 ## Choix des critères
 ![](https://i.imgur.com/agqt2Of.png) <br>
-> Apparence de l'interface <br>
 
 La première étape sert à déterminer le nombre de critère qui va être pondéré avec la méthode d'analyse multicritère AHP. Pour chacun de ces critères, il faut sélectionner tous les rasters des différents critères (P_) et écrire son nom **sans accent**. Une fois que tous les critères ont un nom et un raster, il faut appuyer sur la case "Valider les noms des critères". <br>
 
@@ -92,13 +91,12 @@ Pour compléter la matrice AHP, l'utilisateur doit uniquement écrire des valeur
 
 ## Poids des contraintes
 ![](https://i.imgur.com/ZOY6Zoh.png) <br>
-> Apparence de l'interface <br>
 
 Sur cet onglet, l'utilisateur a la possibilité d'ajouter des rasters afin de les unir en un seul raster. Pour cela, l'utilisateur doit déterminer le nombre de contraintes qu'il possède. Dans la première colonne, il doit écrire un poids qui va être attribué au raster correspondant. Habituellement, les valeurs se retrouvent dans un intervalle entre 500 et 1250. <br>
 
 ## Matrice de potentialité
 ![](https://i.imgur.com/SXlwg0w.png) <br>
-> Apparence de l'interface <br>
+
 
 Les critères entrés dans l'onglet "Choix des critères" sont affichés avec leurs valeurs correspondantes. Une couleur de fond est affichée en fonction du résultat. Si les cases sont vertes, cela signifie que le CR (Ratio de cohérence) est inférieur à 10% (0,10), soit la valeur seuil de la méthode AHP. Si les cases sont rouges, cela signifie que la pondération des critères ne suit pas un ordre logique. L'utilisateur doit donc changer la pondération des critères dans l'onglet "Pondération des critères".<br>
 Une fois que le CR est inférieur à 10%, l'utilisateur peut ajouter un raster de **zone d'exclusion**. Cette couche sert de masque sur la matrice de potentialité où les pixels vont avoir des valeurs null. De plus, l'utilisateur peut ajouter un raster de **zone de contrainte**. Ce raster est créé dans l'onglet "Poids des contraintes". 

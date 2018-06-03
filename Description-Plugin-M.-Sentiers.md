@@ -1,6 +1,6 @@
 # ![](https://i.imgur.com/cI4QNhg.png)
 L'entièreté du plugin (M. Sentiers) offert sur notre page [GitHub](https://github.com/ESGALE/Wiki-Guide/releases) est décrit dans cette section. Pour que M. Sentiers fonctionne, la version 2.18.12 de QGIS doit être installé. Cette version est téléchargeable à cette [adresse](https://www.qgis.org/fr/site/forusers/download.html#). <br><br>
-Le but de M. Sentiers est d'automatiser certaine manipulation afin de faciliter la tâche de l'utilisateur pour arriver au résultat final, soit l'obtention de corridors potentiels pour élaborer des sentiers pédestres. ESGALE sait que les gens qui utiliseront M. Sentiers ne seront pas toujours des experts en géomatique. C'est pour cette raison qu'une section complète a été créé sur le Wiki afin d'expliquer le fonctionnement de M. Sentiers. <br><br>
+Le but de M. Sentiers est d'automatiser certaines manipulations afin de faciliter le travail de l'utilisateur pour arriver au résultat final, soit l'obtention de corridors potentiels pour élaborer des sentiers pédestres. ESGALE sait que les personnes qui utiliseront M. Sentiers ne seront pas toujours des experts en géomatique. C'est pour cette raison qu'une section complète a été créé sur le Wiki afin d'expliquer le fonctionnement de M. Sentiers. <br><br>
 Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le fonctionnement de M. Sentiers. <br><br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Paramètres généraux
@@ -13,7 +13,7 @@ Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le f
 # ![](https://i.imgur.com/kEwZA9r.png) Génération des couches
 
 ## Cours d'eau<br>
-Une étape importante est la création de cours d'eau généré à partir du MNT. Cet onglet va permettre à l'utilisateur d'avoir ses cours d'eau permanents et intermittents avec une zone tampon prédéfini.<br>
+Une étape importante est la création de cours d'eau généré à partir du MNT. Cet onglet va permettre à l'utilisateur d'avoir ses cours d'eau permanents et intermittents avec une zone tampon prédéfinie.<br>
 ![](https://i.imgur.com/Oc14Z9n.png)<br> 
 Premièrement, le plugin va générer une matrice de Strahler avec l'outils "strahlerorder" de Saga GIS
 
@@ -22,7 +22,7 @@ Premièrement, le plugin va générer une matrice de Strahler avec l'outils "str
 L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètre généraux. <br>
 ![](https://i.imgur.com/hD33uei.png) <br>
 **Choisir le nombre de classe de pente** <br> 
-Pour débuter, l'utilisateur doit choisir le nombre de classe de pente qu'il désire. Pour ce faire, un espace (en rouge sur l'image) est disponible pour changer le nombre de classe. Une fois que le nombre de classe est déterminé, il faut remplir le tableau d'une façon précise. <br><br>
+Pour débuter, l'utilisateur doit choisir le nombre de classe de pente qu'il désire. Pour cela, un espace (en rouge sur l'image) est disponible pour changer le nombre de classes. Une fois que le nombre de classe est déterminé, il faut remplir le tableau d'une façon précise. <br><br>
 
 **Remplir le tableau** <br>
 Afin que le plugin fonctionne correctement, il faut saisir les entrées dans le tableau d'une façon précise. En premier lieu, il faut écrire les noms que vont porter les matrices de pentes (en bleu sur l'image) dans la colonne "Nom". <br> La colonne "1ère intervalle" sert à déterminer les pourcentages de pentes que va constituer cette matrice. Voici les règles à suivre pour écrire l'intervalle.<br>

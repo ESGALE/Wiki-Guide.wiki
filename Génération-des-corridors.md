@@ -14,7 +14,7 @@ Il ne reste plus qu'à appuyer sur le bouton [**Générer les corridors**](https
 # Hiérarchisation des corridors
 La dernière étape consiste à hiérarchiser les corridors créés. La méthode de hiérarchisation retenue est d'utiliser les critères faisant partie de l'intérêt du marcheur. La première étape est de choisir la couche vectorielle contenant les corridors. Ensuite, il faut choisir le nombre de critères utilisés pour caractériser l'intérêt du marcheur et indiquer quelles couches contiennent les informations sur ces couches.
 
-![](https://i.imgur.com/uwBzzt3.png)
+![](https://i.imgur.com/Odoby3v.png)
 
 Dans l'exemple, il y avait trois critères reliés à l'intérêt du marcheur:
 * Les écotones

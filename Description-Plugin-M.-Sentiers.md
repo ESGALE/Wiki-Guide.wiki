@@ -44,6 +44,7 @@ Une fois le bouton Générer les pentes est appuyés, le résultat donne des ras
 * [P_PenteFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentefavorable-) <br>
 * [P_PenteSemiFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentesemifavorable-) <br>
 * [P_PenteNonFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentenonfavorable-) <br>
+
 De plus, si l'utilisateur à coché "générer les contraintes de pente", un raster supplémentaire est créé. Voici le nom du raster : <br>
 * [C_slopeContrainte](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#c_slopecontrainte-) <br>
 

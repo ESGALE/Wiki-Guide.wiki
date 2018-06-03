@@ -69,5 +69,5 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 ![]() <br><br>
 
 ## Hiérarchisation des corridors
-### corridor_merge <br>
+### corridorMerge <br>
 ![]() <br><br>

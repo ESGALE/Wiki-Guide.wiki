@@ -21,7 +21,7 @@ Dans l'exemple, il y avait trois critères reliés à l'intérêt du marcheur:
 * Les points d'intérêts
 * La proximité de cours d'eau permantent
 
-Il ne reste plus qu'à appuyer sur le bouton **Hiérarchiser les corridors**. Il n'y a pas de nouvelle couche générée à cette étape. Il s'agit simplement d'une mise à jour de la couche "corridorMerge.shp". Par contre, il va y avoir un nouveau champ intitulé "Score_sum". Plus la valeur de ce champ est élevée, plus le corridor sera considéré comme étant "meilleur".
+Il ne reste plus qu'à appuyer sur le bouton [**Hiérarchiser les corridors**](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#-onglet-hi%C3%A9rarchisation-des-corridors). Il n'y a pas de nouvelle couche générée à cette étape. Il s'agit simplement d'une mise à jour de la couche "corridorMerge.shp". Par contre, il va y avoir un nouveau champ intitulé "Score_sum". Plus la valeur de ce champ est élevée, plus le corridor sera considéré comme étant "meilleur".
 
 
 ***

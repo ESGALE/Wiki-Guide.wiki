@@ -2,13 +2,13 @@
 
 ## Cours d'eau
 ### C_Cour_deau_intermittent<br>
-![]() <br><br> 
+![](https://i.imgur.com/5p88Rdi.png) <br><br> 
 
 ### C_Cour_deau_permanent<br>
-![]() <br><br> 
+![](https://i.imgur.com/40XbQtM.png) <br><br> 
 
 ### P_Bon_Cour_deau_permanent <br>
-![]() <br><br>
+![](https://i.imgur.com/d8VKNQc.png) <br><br>
 
 ## Pente
 Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembler les quatre matrices de pente générées. <br>

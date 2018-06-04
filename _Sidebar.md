@@ -11,6 +11,7 @@
 * [Les résultats attendus](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus)<br>
 
 * [Description Plugin M. Sentiers](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers)<br>
+   * [Installation](https://github.com/ESGALE/Wiki-Guide/wiki/Installation)<br>
    * [Paramètres généraux](https://github.com/ESGALE/Wiki-Guide/wiki/Param%C3%A8tres-g%C3%A9n%C3%A9raux)<br>
    * [Génération couche](https://github.com/ESGALE/Wiki-Guide/wiki/G%C3%A9n%C3%A9ration-couche)<br>
    * [Pondération](https://github.com/ESGALE/Wiki-Guide/wiki/Pond%C3%A9ration)<br>

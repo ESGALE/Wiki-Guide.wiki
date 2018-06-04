@@ -8,7 +8,7 @@ Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le f
 # ![](https://i.imgur.com/kEwZA9r.png) Paramètres généraux
 ![](https://i.imgur.com/x7mS6zT.png)<br>
 ## MNT<br>
-La donné qui doit être inséré ici doit être un modèle numérique de terrain. ESGALE vous suggère d'utiliser des données LiDAR.
+La donné qui doit être inséré ici doit être un modèle numérique de terrain (MNT). ESGALE vous suggère d'utiliser des données LiDAR.
 
 ## Couche écoforestière<br>
 La donnée qui doit être inséré ici doit être une donnée écoforestière du 4e inventaire en format vectoriel. 

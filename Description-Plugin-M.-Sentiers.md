@@ -17,7 +17,7 @@ La donnée qui doit être inséré ici doit être une donnée écoforestière du
 La donnée qui doit être inséré ici doit être un polygone en format vectoriel. 
 
 ### Dossier de travail<br>
-Veuillez spécifier le dossier de travail où seront créées les données tout au long du processus.
+Veuillez spécifier le dossier de travail où seront créées les données tout au long du processus. <br><br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Génération des couches
 

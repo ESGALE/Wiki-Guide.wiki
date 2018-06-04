@@ -2,7 +2,7 @@
 
 ## Cours d'eau
 ### C_Cour_deau_intermittent<br>
-![](https://i.imgur.com/zn76b33.png) <br><br> 
+![](https://i.imgur.com/BZjlvtG.png) <br><br> 
 
 ### C_Cour_deau_permanent<br>
 ![](https://i.imgur.com/40XbQtM.png) <br><br> 

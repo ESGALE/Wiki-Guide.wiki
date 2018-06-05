@@ -1,5 +1,5 @@
 1. Installation du système d'information géographique QGIS version 2.18.12. <br>
-   * 1.1 Veuillez vous rendre à cette adresse pour télécharger QGIS. <br>
+   * 1.1 Veuillez vous rendre à cette [adresse](https://www.qgis.org/fr/site/forusers/download.html#) pour télécharger QGIS. <br>
    * 1.2 Veuillez sélectionner l'onglet "**Toutes les versions**" et appuyer sur "**Les anciennes version de QGIS**". <br>
 ![](https://i.imgur.com/JrvWSkh.png)<br>
    * 1.3 Dans l'index de QGIS, veuillez sélectionner Win64. <br>

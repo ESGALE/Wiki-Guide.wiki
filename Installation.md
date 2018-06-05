@@ -7,5 +7,7 @@
    * 1.4 Parmi les différentes versions de disponibles, veuillez choisir la version 2.18.12-1-Setup-x86_64.exe. <br>
 ![](https://i.imgur.com/L0XSaVc.png)<br>
 
-2.
-3.
+2. Télécharger M. Sentiers sur GitHub <br>
+
+3. Installation de M. Sentiers sur QGIS <br>
+   * 3.1 

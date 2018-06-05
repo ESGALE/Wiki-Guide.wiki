@@ -35,7 +35,7 @@ La fonction fait 3 choses. <br>
 La fonction fait X choses. <br>
 
 1. Elle sélectionne les polygones qui sont dans la zone d'étude. <br>
-   * 1.1 Fait un "Intersect" entre la donnée écoforestière et la zone d'étude. <br>
+   * 1.1 Elle fait un "Intersect" entre la donnée écoforestière et la zone d'étude. <br>
 2. 
 
 ### Bouton "Générer la couche d'écotone"

@@ -12,5 +12,5 @@
 3. Installation de M. Sentiers sur QGIS <br>
    * 3.1.1 Veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\OSGeo4W64\apps\qgis\python\plugins**. <br>
 ![](https://i.imgur.com/aYzWpF6.png) <br>
-   * 3.1.2 Si le répertoire de l'étape 3.1.1 n'existe pas, veuillez inséré le fichier M.Sentiers dans le répoertoire suivant: **C:\Utilisateur\Utilisateur\.qgis2\python\plugins** <br>
+   * 3.1.2 Si le répertoire de l'étape 3.1.1 n'existe pas, veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\Utilisateur\Utilisateur\.qgis2\python\plugins** <br>
 ![](https://i.imgur.com/8NgfYct.png) <br>

@@ -1,4 +1,4 @@
-### Cette page contient la description de tous les fonctions du script python de M. Sentiers. Les fonctions sont classées selon les onglets de M. Sentiers. <br>
+### Cette page contient la description de toutes les fonctions du script python de M. Sentiers. Les fonctions sont classées chronologiquement selon les onglets de M. Sentiers. <br>
 
 # ![](https://i.imgur.com/OHBnmuG.png) Génération couche
 ## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Cours d'eau"

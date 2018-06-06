@@ -1,4 +1,4 @@
-1. Installation du système d'information géographique QGIS version 2.18.12. <br>
+## 1. Installation du système d'information géographique QGIS version 2.18.12. <br>
    * 1.1 Veuillez vous rendre à cette [adresse](https://www.qgis.org/fr/site/forusers/download.html#) pour télécharger QGIS. <br>
    * 1.2 Veuillez sélectionner l'onglet "**Toutes les versions**" et appuyer sur "**Les anciennes version de QGIS**". <br>
 ![](https://i.imgur.com/JrvWSkh.png)<br>
@@ -7,9 +7,9 @@
    * 1.4 Parmi les différentes versions de disponibles, veuillez choisir la version 2.18.12-1-Setup-x86_64.exe. <br>
 ![](https://i.imgur.com/L0XSaVc.png)<br>
 
-2. Télécharger M. Sentiers sur GitHub <br>
-
-3. Installation de M. Sentiers dans QGIS <br>
+## 2. Télécharger M. Sentiers sur GitHub <br>
+<br>
+## 3. Installation de M. Sentiers dans QGIS <br>
    * 3.1 Installer M. Sentiers dans l'Explorateur Windows <br>
       * 3.1.1 Veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\OSGeo4W64\apps\qgis\python\plugins**. <br>
 ![](https://i.imgur.com/aYzWpF6.png) <br>

@@ -11,16 +11,16 @@
 
 3. Installation de M. Sentiers dans QGIS <br>
    * 3.1 Installer M. Sentiers dans l'Explorateur Windows <br>
-   * 3.1.1 Veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\OSGeo4W64\apps\qgis\python\plugins**. <br>
+      * 3.1.1 Veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\OSGeo4W64\apps\qgis\python\plugins**. <br>
 ![](https://i.imgur.com/aYzWpF6.png) <br>
-   * 3.1.2 Si le répertoire de l'étape 3.1.1 n'existe pas, veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\Utilisateur\Utilisateur\.qgis2\python\plugins** <br>
+      * 3.1.2 Si le répertoire de l'étape 3.1.1 n'existe pas, veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\Utilisateur\Utilisateur\.qgis2\python\plugins** <br>
 ![](https://i.imgur.com/8NgfYct.png) <br><br>
 
    * 3.2 Faire l'installation dans QGIS <br>
-   * 3.2.1 Ouvrir Qgis. <br>
-   * 3.2.2 Appuyer sur l'onglet "**Extension/Plugin**" et sur le bouton "**Installer/Gérer les extensions**". <br>
+      * 3.2.1 Ouvrir Qgis. <br>
+      * 3.2.2 Appuyer sur l'onglet "**Extension/Plugin**" et sur le bouton "**Installer/Gérer les extensions**". <br>
 ![](https://i.imgur.com/nqFovPO.png) <br>
-   * 3.2.3 Une fois que la fenêtre s'est ouvert, il faut cliquer sur l'onglet "**Paramètre**" et cocher l'option "**Afficher les extensions expérimentales**".<br>
+      * 3.2.3 Une fois que la fenêtre s'est ouvert, il faut cliquer sur l'onglet "**Paramètre**" et cocher l'option "**Afficher les extensions expérimentales**".<br>
 ![](https://i.imgur.com/K6Ge7ge.png) <br>
-   * 3.2.4 Par la suite, il faut sélectionner l'onglet "**Toutes**" et écrire dans la barre de recherche "**M Sentiers**". Pour l'installer, il faut le cocher. <br>
+      * 3.2.4 Par la suite, il faut sélectionner l'onglet "**Toutes**" et écrire dans la barre de recherche "**M Sentiers**". Pour l'installer, il faut le cocher. <br>
 ![](https://i.imgur.com/uRFzjCE.png) <br>

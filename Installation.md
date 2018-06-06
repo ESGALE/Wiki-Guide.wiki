@@ -8,7 +8,7 @@
 ![](https://i.imgur.com/L0XSaVc.png)<br>
 
 ## 2. Télécharger M. Sentiers sur GitHub <br>
-<br>
+
 ## 3. Installation de M. Sentiers dans QGIS <br>
    * 3.1 Installer M. Sentiers dans l'Explorateur Windows <br>
       * 3.1.1 Veuillez inséré le fichier M.Sentiers dans le répertoire suivant: **C:\OSGeo4W64\apps\qgis\python\plugins**. <br>

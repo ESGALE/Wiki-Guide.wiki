@@ -18,7 +18,7 @@
    * [Génération corridors](https://github.com/ESGALE/Wiki-Guide/wiki/G%C3%A9n%C3%A9ration-des-corridors)<br>
    * [Code python](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers)
 
-* [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/releases)<br>
+* [Exercices pratiques](https://github.com/ESGALE/Wiki-Guide/wiki/Exercice-pratique)<br>
 
 * [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)<br>
 

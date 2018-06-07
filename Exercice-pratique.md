@@ -3,4 +3,5 @@ Les pentes doivent être classées en différentes catégories. Tout d'abord, el
    * Favorable : Entre x et x % <br>
    * Semi-favorable : Entre x et x % <br>
    * Non favorable : Entre x et x % <br>
+
 De plus, en haut de x% les pentes sont trop abrupte pour facilement aménagé des sentiers pédestres. Donc elles doivent avoir un poids en conséquence. <br>

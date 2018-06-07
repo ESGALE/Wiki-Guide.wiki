@@ -6,11 +6,12 @@
 ![](https://i.imgur.com/S7TQOxQ.png)<br>
    * 1.4 Parmi les différentes versions de disponibles, veuillez choisir la version 2.18.12-1-Setup-x86_64.exe. <br>
 ![](https://i.imgur.com/L0XSaVc.png)<br>
-   * 1.5 Veuillez passe à l'étape 2 pour faire le téléchargement de M. Sentiers. <br><br>
+   * 1.5 Installer QGIS selon les directives. <br>
+   * 1.6 Une fois l'installation de QGIS terminé, veuillez passer à l'étape 2 pour faire le téléchargement de M. Sentiers. <br><br>
 
 ## 2. Télécharger M. Sentiers sur GitHub <br>
    * 2.1 Veuillez vous rendre à cette [adresse](https://github.com/ESGALE/Wiki-Guide/releases) pour vous diriger sur la page de téléchargement de M. Sentiers. <br>
-   * 2.2 Cliquer sur le fichier "M_Sentiers" et le téléchargement va continuer. <br>
+   * 2.2 Cliquer sur le fichier "M_Sentiers" et le téléchargement va commencer. <br>
    * 2.3 Veuillez passer à l'étape 3 pour faire l'installation. <br><br>
 
 ## 3. Installation de M. Sentiers dans QGIS <br>

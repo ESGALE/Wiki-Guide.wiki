@@ -1,15 +1,25 @@
+Suite à l'utilisation de M. Sentiers ou de la méthode manuelle, voici des exemples de résultats que vous devriez obtenir. Pour chacun des résultats, les paramètres utilisés ont été décrit dans leur légende respective. <br><br>
+
 # ![](https://i.imgur.com/kEwZA9r.png)  Génération couche
 
 ## Cours d'eau
 ### C_Cour_deau_intermittent<br>
-![](https://i.imgur.com/BZjlvtG.png) <br><br> 
+![](https://i.imgur.com/BZjlvtG.png)
+> Les ordres de strahler utilisées sont "8;9" 
+
+<br>
 
 ### C_Cour_deau_permanent<br>
-![](https://i.imgur.com/d3Oe6tv.png) <br><br> 
+![](https://i.imgur.com/d3Oe6tv.png)
+> Les ordres de strahler utilisées sont "10;11" 
+
+<br>
 
 ### P_Bon_Cour_deau_permanent <br>
-![](https://i.imgur.com/QAnbJ9f.png) <br><br>
+![](https://i.imgur.com/QAnbJ9f.png)
+> Les ordres de strahler utilisées sont "10;11" avec une zone tampon de 5m 
 
+<br>
 ## Pente
 Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembler les quatre matrices de pente générées. <br>
 ### P_PenteFavorable <br>

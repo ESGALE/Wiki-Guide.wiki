@@ -20,6 +20,7 @@ Suite à l'utilisation de M. Sentiers ou de la méthode manuelle, voici des exem
 > Les ordres de strahler utilisées sont "10;11" avec une zone tampon de 5m 
 
 <br>
+
 ## Pente
 Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembler les quatre matrices de pente générées. <br>
 ### P_PenteFavorable <br>
@@ -37,23 +38,38 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 ## Drainage
 ### P_ClasseDrainageBon <br>
-![](https://i.imgur.com/J8Or9O6.png) <br><br>
+![](https://i.imgur.com/J8Or9O6.png)
+> Selon la carte écoforestière, les données peuvent varier 
+
+<br>
 
 ### P_ClasseDrainageMesique <br>
-![](https://i.imgur.com/v1sUG9H.png) <br><br>
+![](https://i.imgur.com/v1sUG9H.png)
+> Selon la carte écoforestière, les données peuvent varier 
+
+<br>
 
 ### P_ClasseDrainageMauvais <br>
-![](https://i.imgur.com/z7IRojR.png) <br><br>
+![](https://i.imgur.com/z7IRojR.png)
+> Selon la carte écoforestière, les données peuvent varier 
+
+<br>
 
 
 ## Écotone
 ### P_Ecotone <br>
-![](https://i.imgur.com/H5q593b.png) <br><br>
+![](https://i.imgur.com/H5q593b.png)
+> Selon la carte écoforestière, les données peuvent varier 
+
+<br>
 
 
 ## Points d'intérêts
 ### P_pts_interet <br>
-![](https://i.imgur.com/J6fmeMT.png) <br><br>
+![](https://i.imgur.com/J6fmeMT.png)
+> Selon le fichier d'entré, le résultat peut varier. Ce résultat a été généré à partir d'une donnée ponctuelle 
+
+<br>
 
 
 ## Zone d'exclusion

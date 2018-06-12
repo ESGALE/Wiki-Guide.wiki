@@ -19,6 +19,7 @@ Les cours d’eau doivent être traversé le moins souvent possible car il est p
    * Bon: Code 0-1-2 <br>
    * Mésique: Code 3-4  <br>
    * Mauvais: Code 5-6 <br>
+
 De plus, les étant d’eau doivent être exclu de la zone d’analyse. <br><br>
 
 ### **Attraits pour le marcheur**

@@ -52,13 +52,16 @@ Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséd
 **Canada Ouvert**   
 Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. [Téléchargement](https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995)
 
-## 2.4 Autres données
-Il existe d'autres données qui sont nécessaires pour l'aménagement de sentiers de randonnées pédestres. Il faut entre autre considérer les éléments contraignants comme les milieux humides.
+## 2.4 Proximité des cours d'eau
+La proximité des cours d’eau influence aussi l’établissement de corridors d’aménagement de sentier. Il est ainsi préférable d’aménager des chemins à proximité des cours d’eau permanents dans l’objectif d’offrir une expérience plus agréable au marcheur. Ces cours d’eau sont déterminés à l’aide du MNT.
+
+## 2.5 Autres données
+Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation (Brisson, 2018). En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche (Brisson, 2018). Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci.
 
 **Milieux humides**   
 Les milieux humides sont des éléments qu'il faut considérer comme zone de à éviter. En premier lieu, il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici](http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195).
 
-## 2.5 Site d'étude
+## 2.6 Site d'étude
 LSDE veut développer des sentiers dans la RNMV, qui compte plus de 6 900 ha, entre Sutton et Bolton. Avec plus de 20 km de sentiers ouverts au public depuis 2009 et qui rejoignent un réseau global de 135 km, le site est situé dans la région administrative de l’Estrie. Ce site, qui ne fait que 3,5 km², représente une petite portion de la RNMV. Cette réserve naturelle est le plus vaste territoire protégé en terres privées au Québec et s’étend sur presque 70 km² avec la protection récente du secteur Sutton par Conservation de la Nature Canada. Elle fait partie intégrante de la chaîne des Appalaches, qui part de la Gaspésie jusque dans l’Alabama aux États-Unis, s’étendant sur plus de 2 400 km de long. La RNMV forme un des segments des Appalaches, et forme un corridor important dans la région entre différents monts, dont certains des plus hauts sommets du sud du Québec tel que le mont Sutton à 950 m d’altitude.
 
 La réserve se donne le mandat d’informer les marcheurs sur la faune et la flore, c’est pour cela que des panneaux d’interprétation dans les sentiers ont été installés. On peut se renseigner sur la richesse de la nature environnante, dont les couleuvres et les salamandres, très présentes dans cette région, qui sont des espèces en situation précaire. Il y a huit espèces fauniques dans cette situation et douze espèces floristiques. De plus, la réserve comporte une grande diversité d’essences d’arbres qui est un élément important pour l’élaboration des chemins pédestres. En effet, on y retrouve quatre espèces d’érables (sucre, rouge, de Pennsylvanie et à épis), trois espèces de bouleaux (jaune, blanc et gris) et plus de 35 espèces de fougères (RNMV, 2017). Le domaine bioclimatique est celui de l'érablière à tilleul. La flore est diversifiée, mais plusieurs espèces atteignent la limite septentrionale de leur aire de distribution comme le tilleul d'Amérique, le frêne d'Amérique, l'ostryer de Virginie et le noyer cendré. La distribution des chênaies rouges et les précipitations permettent de distinguer deux sous-domaines : l'un dans l'ouest, qui est plus sec, l'autre dans l'est, où les précipitations sont plus abondantes qui est le cas pour notre zone à l’étude (MFFP, 2018). Le territoire de notre zone est majoritairement occupé par de la forêt comme on peut voir sur la carte.
@@ -68,7 +71,7 @@ Les variables climatiques en 2017 dans la région de Sutton sont disponibles à 
 ![](https://i.imgur.com/Ib9DxJj.jpg)
 
 
-## 2.6 Uniformiser les données avec la zone d'étude
+## 2.7 Uniformiser les données avec la zone d'étude
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 
 

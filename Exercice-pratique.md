@@ -34,4 +34,10 @@ La diversité des peuplements forestiers apporte un intérêt ajouté pour le ma
 **Proximité des points d’intérêts**<br>
 La présence de points d’intérêts est essentielle pour stimuler la curiosité du marcheur. Ces informations nécessite une prospection sur le terrain pour identifier les attraits. Une couche de données vectorielles en points représente la forme la plus simple pour représenter cette donnée. La précision des points dépendent donc de la précision du GPS utilisé. 
 
-
+## **Pondération des experts**
+Plus la pente est favorable, mieux s'est. Le même principe s'applique pour le drainage. Plus il est draine vite, mieux s'est. <br>
+La pente favorable est un peu plus important que le drainage "bon". <br>
+Avoir un bon drainage et un drainage mésique est plus apprécié dans l'élaboration d'un sentier pédestre qu'avoir une pente semi ou non favorable. <br>
+Avoir un mauvais drainage est moins important que d'avoir un pente non favorable. <br>
+Être proche d'un cours d'eau ou d'un point d'intérêt est aussi important et plus que d'être dans un écotone. <br>
+Être à proximité d'un cours d'eau est aussi important que d'avoir une pente semi-favorable. <br>

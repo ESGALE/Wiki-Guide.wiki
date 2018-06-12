@@ -45,7 +45,7 @@ Les données du 4e inventaire peuvent être téléchargée en format vectoriel i
 Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
 ## 2.3 Pentes
-EXPLIQUER LA DONNÉE LiDAR
+Le critère le plus important pour l’aménagement de sentiers de randonnée pédestre est la pente. Le modèle numérique de terrain (MNT) constitue la donnée privilégiée pour estimer la pente. L’inclinaison de versant fournie par un MNT de résolution disponible par les cartes provinciales (20 m) n’apporte pas assez de précision pour l’utiliser efficacement. Beaucoup de détails importants pour l’aménagement des sentiers passent inaperçus à cette résolution. Dans notre cas, le MNT de la zone test avait une précision de 1 m horizontalement. Cette résolution fournit une précision suffisante pour détecter les variations sur le terrain (Bouroubi, 2018). 
 Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits.
 ### Téléchargement des données  
 

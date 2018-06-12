@@ -1,23 +1,23 @@
 # ![](https://i.imgur.com/cI4QNhg.png)
-L'entièreté du plugin (M. Sentiers) offert sur notre page [GitHub](https://github.com/ESGALE/Wiki-Guide/releases) est décrit dans cette section. Pour que M. Sentiers fonctionne, la version 2.18.12 de QGIS doit être installé. Cette version est téléchargeable à cette [adresse](https://www.qgis.org/fr/site/forusers/download.html#). Cette [page](https://github.com/ESGALE/Wiki-Guide/wiki/Installation) vous présente les étapes à suivre afin d'installer QGIS et M. Sentiers.<br><br>
+L'entièreté du plugin (M. Sentiers) offert sur notre page [GitHub](https://github.com/ESGALE/Wiki-Guide/releases) est décrite dans cette section. Pour que M. Sentiers fonctionne, la version 2.18.12 de QGIS doit être installée. Cette version est téléchargeable à cette [adresse](https://www.qgis.org/fr/site/forusers/download.html#). Cette [page](https://github.com/ESGALE/Wiki-Guide/wiki/Installation) vous présente les étapes à suivre afin d'installer QGIS et M. Sentiers.<br><br>
 
-Le but de M. Sentiers est d'automatiser certaines manipulations afin de faciliter le travail de l'utilisateur pour arriver au résultat final, soit l'obtention de corridors potentiels pour élaborer des sentiers pédestres. ESGALE sait que les personnes qui utiliseront M. Sentiers ne seront pas toujours des experts en géomatique. C'est pour cette raison qu'une section complète a été créé sur le Wiki afin d'expliquer le fonctionnement de M. Sentiers. <br><br>
+Le but de M. Sentiers est d'automatiser certaines manipulations afin de faciliter le travail de l'utilisateur pour arriver au résultat final, soit l'obtention de corridors potentiels pour élaborer des sentiers pédestres. ESGALE sait que les personnes qui utiliseront M. Sentiers ne seront pas toujours des experts en géomatique. C'est pour cette raison qu'une section complète a été créée sur le Wiki afin d'expliquer le fonctionnement de M. Sentiers. <br><br>
 
 Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le fonctionnement de M. Sentiers. <br><br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Paramètres généraux
 ![](https://i.imgur.com/x7mS6zT.png)<br>
 ### MNT<br>
-La donné qui doit être inséré ici doit être un modèle numérique de terrain (MNT). ESGALE vous suggère d'utiliser des données LiDAR.
+La donnée insérée ici doit être un modèle numérique de terrain (MNT). ESGALE vous suggère d'utiliser un MNT d'une précision d'au minimum un mètre par pixel, pour avoir de meilleurs résultats.
 
 ### Couche écoforestière<br>
-La donnée qui doit être inséré ici doit être une donnée écoforestière du 4e inventaire en format vectoriel. 
+La donnée insérée ici doit être une la donnée vectorielle de la carte écoforestière du 4e inventaire. 
 
 ### Zone d'étude<br>
-La donnée qui doit être inséré ici doit être un polygone en format vectoriel. 
+La donnée insérée ici doit être le polygone délimitant la zone d'étude en format vectoriel. 
 
 ### Dossier de travail<br>
-Veuillez spécifier le dossier de travail où seront créées les données tout au long du processus. <br><br>
+Veuillez spécifier le dossier de travail. Ce dossier doit être celui où se situent les données et où les fichiers de sortie vont être sauvegardés tout au long du processus. <br><br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Génération des couches
 

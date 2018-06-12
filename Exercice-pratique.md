@@ -1,3 +1,7 @@
+Afin de vous aider à réaliser des corridors pouvant accueillir des sentiers pédestres, une mise en contexte a été créée pour simuler .....
+
+Pour faciliter l'étape de la méthode d'analyse multicritère, l'avis de différents expert 
+
 **Avis des experts** <br>
 Les pentes doivent être classées en différentes catégories. Tout d'abord, elles sont classées selon leur intensité de pente. Voici un résumé des classes désirées. <br>
    * Favorable : Entre x et x % <br>

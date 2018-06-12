@@ -20,8 +20,6 @@
 
 * [Exercice pratique](https://github.com/ESGALE/Wiki-Guide/wiki/Exercice-pratique)<br>
 
-* [Les références](https://github.com/ESGALE/Wiki-Guide/wiki/R%C3%A9f%C3%A9rences)<br>
-
 ![](https://i.imgur.com/5MmJ84c.png)
 
 

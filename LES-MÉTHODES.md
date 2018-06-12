@@ -70,12 +70,8 @@ Les variables climatiques en 2017 dans la région de Sutton sont disponibles à 
 
 ![](https://i.imgur.com/Ib9DxJj.jpg)
 
-
-## 2.7 Uniformiser les données avec la zone d'étude
-Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
-
-
 # 3. Modèle de potentialité ![](https://i.imgur.com/kEwZA9r.png) 
+Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br>
 
 ## 3.1 AHP

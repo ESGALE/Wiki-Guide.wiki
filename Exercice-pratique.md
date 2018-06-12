@@ -5,9 +5,9 @@ Pour faciliter l'étape de la méthode d'analyse multicritère, l'avis de diffé
 ### **Avis des experts** <br>
 **Pente**
 Les pentes doivent être classées en différentes catégories. Tout d'abord, elles sont classées selon leur intensité de pente. Voici un résumé des classes désirées. <br>
-   * Favorable : Entre x et x % <br>
-   * Semi-favorable : Entre x et x % <br>
-   * Non favorable : Entre x et x % <br>
+   * Favorable : Entre 3 et 20 %  <br>
+   * Semi-favorable : Entre 20 et 30 %  <br>
+   * Non favorable : Entre 0 et 3 % et entre 30 et 40 %  <br>
 
 De plus, en haut de x% les pentes sont trop abrupte pour facilement aménagé des sentiers pédestres. Donc elles doivent avoir un poids en conséquence. <br>
 

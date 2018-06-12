@@ -39,8 +39,7 @@ Il est possible de déterminer les types de drainage qui se trouvent sur le site
 * Si les codes de l'IRDA n'offre pas une classification précise pour votre site d'étude, il faut alors se pencher sur les données présente dans la carte écoforestière. Les données peuvent être téléchargées à cette adresse. [Téléchargement](Ajouter l'adresse de la carte écoforestière).   
 
 ## 2.2 Peuplements forestiers
-PARLER DU 4E INVENTAIRE
-La carte écoforestière permet d'avoir accès à plein de donnée intéressante pour l'élaboration d'un sentier.
+Il est aussi important pour le marcheur d’avoir une diversité de peuplement au cours de sa randonnée, pour la rendre plus intéressante. Grâce aux cartes écoforestières, il est possible de déterminer les zones de transitions entre les peuplements, soit les écotones dans la zone à l’étude.
 ### Téléchargement des données
 Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: [Téléchargement](Ajouter l'adresse de la carte écoforestière).      
 Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   

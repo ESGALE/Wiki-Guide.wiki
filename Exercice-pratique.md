@@ -1,6 +1,4 @@
-Afin de vous aider à réaliser des corridors pouvant accueillir des sentiers pédestres, une mise en contexte a été créée pour simuler .....
-
-Pour faciliter l'étape de la méthode d'analyse multicritère, l'avis de différents expert 
+L’exercice pratique a pour but de vous initier à l’analyse multicritère AHP, qui est une partie primordiale de la méthodologie proposée sur ce présent wiki. Considérant qu’une recherche bibliographique serait nécessaire pour aboutir à une bonne pondération et que cela ne fait pas partie des objectifs de l’exercice, l'avis de différents experts vous est fournis. Des données sont proposées à cette [adresse](https://github.com/ESGALE/Wiki-Guide/releases)
 
 ## **Avis des experts** <br>
 **Pente** <br>

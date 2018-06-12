@@ -9,7 +9,7 @@ Les pentes doivent être classées en différentes catégories. Tout d'abord, el
    * Semi-favorable : Entre 20 et 30 %  <br>
    * Non favorable : Entre 0 et 3 % et entre 30 et 40 %  <br>
 
-De plus, en haut de x% les pentes sont trop abrupte pour facilement aménagé des sentiers pédestres. Donc elles doivent avoir un poids en conséquence. <br>
+De plus, en haut de 40 % les pentes sont trop abrupte pour facilement aménagé des sentiers pédestres. Donc elles doivent avoir un poids en conséquence. <br>
 
 **Cours d'eau** <br>
 Les cours d’eau doivent être traversé le moins souvent possible car il est plus difficile de les aménager. Cependant, il y a une distinction à faire entre les cours d’eau qui sont présents à l’année, les permanents, et les cours d’eau qui ne sont pas présent toute l’année, les intermittents. Les permanents doivent avoir une pondération deux fois plus importante que les intermittents. Aussi, sachant qu’un cours d’eau peut déborder, il est essentiel de se laisser une marge de manoeuvre. Donc, pour les permanents, il faut une zone tampon de 10 mètres et une de 5 mètres pour les intermittents. <br>

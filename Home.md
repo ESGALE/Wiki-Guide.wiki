@@ -20,7 +20,7 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 > Notre zone à l'étude se situait à la réserve naturelle des montagnes vertes
 
 2. Intégration des données géomatique <br>
-![](https://i.imgur.com/AtnUUXZ.png)
+![](https://i.imgur.com/DIeHV8Z.jpg)
 > Avec le MNT, il est possible d'extraire les pentes et les cours d'eau <br>
 > L'ajout des données écoforestière permet d'extraire le type de drainage
 

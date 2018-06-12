@@ -24,7 +24,7 @@ Veuillez spécifier le dossier de travail. Ce dossier doit être celui où se si
 ## Cours d'eau<br>
 Une étape importante est la création de cours d'eau généré à partir du MNT. Cet onglet va permettre à l'utilisateur d'avoir ses cours d'eau permanents et intermittents avec une zone tampon prédéfinie.<br>
 ![](https://i.imgur.com/Oc14Z9n.png)<br> 
-Premièrement, le plugin va générer une matrice de Strahler avec l'outils "strahlerorder" de Saga GIS
+Premièrement, le plugin va générer une matrice de Strahler avec l'outils "strahlerorder" de Saga GIS.
 
 La première étape consiste à lisser les trous et les pics du MNT. Cela permet d'éviter la formation de cuvettes qui peuvent affecter les calculs d’écoulement de l’eau. La fonction « Fill sinks » (figure 4) du plugin SAGA GIS, qui est implémentée dans QGIS, permet de corriger ce problème. 
                     
@@ -39,7 +39,7 @@ On veut limiter le nombre de sentiers qui traversent les cours d’eau et leurs 
 L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètre généraux. <br>
 ![](https://i.imgur.com/hD33uei.png) <br>
 **Choisir le nombre de classe de pente** <br> 
-Pour débuter, l'utilisateur doit choisir le nombre de classe de pente qu'il désire. Pour cela, un espace (en rouge sur l'image) est disponible pour changer le nombre de classes. Une fois que le nombre de classe est déterminé, il faut remplir le tableau d'une façon précise. <br><br>
+Pour débuter, l'utilisateur doit choisir le nombre de classe de pente qu'il désire. Pour cela, un espace (en rouge sur l'image) est disponible pour changer le nombre de classes. Une fois que le nombre de classe est déterminé, il faut remplir le tableau d'une façon précise. <br>
 
 **Remplir le tableau** <br>
 Afin que le plugin fonctionne correctement, il faut saisir les entrées dans le tableau d'une façon précise. En premier lieu, il faut écrire les noms que vont porter les matrices de pentes (en bleu sur l'image) dans la colonne "Nom". <br> La colonne "1ère intervalle" sert à déterminer les pourcentages de pentes que va constituer cette matrice. Voici les règles à suivre pour écrire l'intervalle.<br>
@@ -49,7 +49,7 @@ Afin que le plugin fonctionne correctement, il faut saisir les entrées dans le 
 * **Exemple d'écriture à suivre: 10-20**
 * Exemples à ne pas suivre: 10 - 20 | 20-10 | 10 20 <br>
 
-La colonne "2ème intervalle" doit respecter les mêmes règles que la colonne "1ère intervalle". Elle sert dans le cas où l'utilisateur veut être plus précis dans les limites des pentes pour représenter un type de pente (en vert sur l'image). Lorsque cette colonne n'est pas utilisé, le mot "Valeur" doit être inscrit dans les cases. De plus, il ne doit pas avoir de valeur dans cette colonne si la colonne "1ère intervalle" n'est pas utilisée. <br><br>
+La colonne "2ème intervalle" doit respecter les mêmes règles que la colonne "1er intervalle". Elle sert dans le cas où l'utilisateur veut être plus précis dans les limites des pentes pour représenter un type de pente (en vert sur l'image). Lorsque cette colonne n'est pas utilisé, le mot "Valeur" doit être inscrit dans les cases. De plus, il ne doit pas avoir de valeur dans cette colonne si la colonne "1er intervalle" n'est pas utilisée. <br>
 
 **Générer les contraintes liés aux pentes**<br>
 Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir générer un matrice de contrainte lié aux pentes. Deux espaces blanches sont disponibles à l'utilisateur pour préciser cette matrice de contrainte. Toute fois, il faut suivre la façon précise pour que le plugin fonctionne. <br> 

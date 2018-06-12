@@ -2,7 +2,7 @@ Afin de vous aider à réaliser des corridors pouvant accueillir des sentiers p�
 
 Pour faciliter l'étape de la méthode d'analyse multicritère, l'avis de différents expert 
 
-### **Avis des experts** <br>
+## **Avis des experts** <br>
 **Pente**
 Les pentes doivent être classées en différentes catégories. Tout d'abord, elles sont classées selon leur intensité de pente. Voici un résumé des classes désirées. <br>
    * Favorable : Entre 3 et 20 %  <br>

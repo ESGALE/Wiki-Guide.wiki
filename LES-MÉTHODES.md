@@ -27,7 +27,7 @@ Il est aussi important de prendre en compte les facteurs pouvant limiter l'étab
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## 2.1 Drainage
-> AJOUTER LE TEXTE DU RAPPORT
+Le drainage constitue un autre critère important pour la mise en place des sentiers. Parmi les données disponibles, les cartes écoforestières procurent le meilleur estimé spatial disponible. Les plus petits polygones d’informations sur le drainage dans une carte écoforestière possèdent une superficie de 4 ha (MFFP, 2015).
 
 Il est possible de déterminer les types de drainage qui se trouvent sur le site d'étude avec des données à références spatiales. Toutefois, dépendamment de l'emplacement du site d'étude, ce ne seront pas les mêmes données qui seront utilisées. En effet, l'IRDA propose des données très détaillées pour le drainage dans des sites agricoles. Cependant, en milieu forestier, les codes inclus dans les attributs des cartes écoforestière du 4e inventaire seront plus précis.    
 ### Téléchargement des données

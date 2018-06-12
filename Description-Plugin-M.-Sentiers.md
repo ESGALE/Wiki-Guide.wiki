@@ -26,6 +26,14 @@ Une étape importante est la création de cours d'eau généré à partir du MNT
 ![](https://i.imgur.com/Oc14Z9n.png)<br> 
 Premièrement, le plugin va générer une matrice de Strahler avec l'outils "strahlerorder" de Saga GIS
 
+La première étape consiste à lisser les trous et les pics du MNT. Cela permet d'éviter la formation de cuvettes qui peuvent affecter les calculs d’écoulement de l’eau. La fonction « Fill sinks » (figure 4) du plugin SAGA GIS, qui est implémentée dans QGIS, permet de corriger ce problème. 
+                    
+À partir de ce nouveau MNT, dont les cuvettes et les pics ont été retirés, l’extraction des cours d’eau peut se faire. Le prochain outil à employer est « Strahler Order » de SAGA GIS. Cet outil sert à classifier le réseau hydrographique.
+La hiérarchisation de Strahler va attribuer un ordre d’importance à chaque branche du réseau, 1 étant le plus faible, car il n’a pas d’affluent. Lorsque deux branches du même ordre se rejoignent, la valeur de l’ordre est augmentée de 1. Si deux branches d’ordres différents se rejoignent, l’ordre le plus important est conservé (figure 5).
+Il faut ensuite classer les ordres obtenus de façon à pouvoir les employer comme facteur de décision. C’est pourquoi il est nécessaire d’extraire les ordres correspondants aux cours d’eau permanents et intermittents. La classification peut être effectuée en comparant la valeur des ordres obtenus avec des données de référence telles que les cours d’eau de la Base de données topographique du Québec (BDTQ). Dans notre cas, les cours d’eau permanents ont un ordre de 10 et 11, et les cours d’eau intermittents de 8 et 9.
+ 
+On veut limiter le nombre de sentiers qui traversent les cours d’eau et leurs zones inondables. Ainsi, un buffer de 10 m s’applique sur les cours d’eau permanents et de 5 m pour les cours d’eau intermittents. Aussi, on doit rajouter un buffer de 5 m supplémentaire au buffer de 10 m sur la couche des cours d’eau permanents. Cette dernière zone sera considérée comme favorable pour la potentialité.
+
 
 ## Pente<br>
 L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètre généraux. <br>

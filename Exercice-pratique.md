@@ -18,7 +18,7 @@ Les cours d’eau doivent être traversé le moins souvent possible, car il est 
    * Mésique: Code 3-4  <br>
    * Mauvais: Code 5-6 <br>
 
-De plus, les étangs d’eau doivent être exclus de la zone d’analyse. <br><br>
+De plus, les étangs d’eau doivent être exclus de la zone d’analyse. <br>
 
 ### **Attraits pour le marcheur**
 Les autres critères à considérer sont reliés à l’intérêt pour le marcheur, contrairement à ceux auparavant qui étaient plutôt reliés aux propriétés géophysiques du milieu.<br>

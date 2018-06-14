@@ -30,13 +30,13 @@ La première étape consiste à lisser les trous et les pics du MNT. Cela permet
                     
 À partir de ce nouveau MNT, dont les cuvettes et les pics ont été retirés, l’extraction des cours d’eau peut se faire. Le prochain outil à employer est « Strahler Order » de SAGA GIS. Cet outil sert à classifier le réseau hydrographique.
 La hiérarchisation de Strahler va attribuer un ordre d’importance à chaque branche du réseau, 1 étant le plus faible, car il n’a pas d’affluent. Lorsque deux branches du même ordre se rejoignent, la valeur de l’ordre est augmentée de 1. Si deux branches d’ordres différents se rejoignent, l’ordre le plus important est conservé.
-Il faut ensuite classer les ordres obtenus de façon à pouvoir les employer comme facteur de décision. C’est pourquoi il est nécessaire d’extraire les ordres correspondants aux cours d’eau permanents et intermittents. La classification peut être effectuée en comparant la valeur des ordres obtenus avec des données de référence tels que les cours d’eau de la Base de données topographique du Québec (BDTQ). Dans notre cas, les cours d’eau permanents ont un ordre de 9, 10 et 11, et les cours d’eau intermittents de 7 et 8.
+Il faut ensuite classer les ordres obtenus de façon à pouvoir les employer comme facteur de décision. C’est pourquoi il est nécessaire d’extraire les ordres correspondants aux cours d’eau permanents et intermittents. La classification peut être effectuée en comparant la valeur des ordres obtenus avec des données de référence telles que les cours d’eau de la Base de données topographique du Québec (BDTQ). Dans notre cas, les cours d’eau permanents ont un ordre de 9, 10 et 11, et les cours d’eau intermittents de 7 et 8.
  
-On veut limiter le nombre de sentiers qui traversent les cours d’eau et leurs zones inondables. Ainsi, un buffer de 10 m s’applique sur les cours d’eau permanents et de 5 m pour les cours d’eau intermittents. Aussi, on doit rajouter un buffer de 5 m supplémentaire au buffer de 10 m sur la couche des cours d’eau permanents. Cette dernière zone sera considérée comme favorable pour la potentialité.
+On veut limiter le nombre de sentiers qui traversent les cours d’eau et leurs zones inondables. Ainsi, une zone tampon de 10 m s’applique sur les cours d’eau permanents et de 5 m pour les cours d’eau intermittents. Aussi, on doit rajouter une zone tampon de 5 m supplémentaire à la zone tampon de 10 m sur la couche des cours d’eau permanents. Cette dernière zone sera considérée comme favorable pour la potentialité.
 
 
 ## Pente<br>
-L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètre généraux. <br>
+L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètres généraux. <br>
 ![](https://i.imgur.com/hD33uei.png) <br>
 **Choisir le nombre de classe de pente** <br> 
 Pour débuter, l'utilisateur doit choisir le nombre de classe de pente qu'il désire. Pour cela, un espace (en rouge sur l'image) est disponible pour changer le nombre de classes. Une fois que le nombre de classe est déterminé, il faut remplir le tableau d'une façon précise. <br>

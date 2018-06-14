@@ -36,6 +36,10 @@ La fonction fait une chose. <br>
 
 1. Elle génère trois couches qui regroupent les différentes classes de drainage possibles.
    * 1.1 Elle sélectionne les polygones dans la zone d'étude à l'aide d'un "Intersect" entre la donnée écoforestière et la zone d'étude.
+   * 1.2 Elle convertie les valeurs de drainage complexe en valeur "7" à l'aide de la calculatrice de champ.
+   * 1.3 Elle crée un nouveau champ à partir des classes de drainage à l'aide de la calculatrice de champ.
+   * 1.4 Elle rastérise la couche vectorielle de drainage avec un "Rasterize over".
+   * 1.5 Elle extrait chaque catégorie de drainage en fonction de leur classe.
 
 ### Bouton "Générer la couche d'écotone"
 **def "ecotone" dans le script Python** <br>

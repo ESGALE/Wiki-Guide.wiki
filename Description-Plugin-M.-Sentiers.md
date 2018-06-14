@@ -70,7 +70,7 @@ De plus, si l'utilisateur a coché "Générer les contraintes de pente", un rast
 ![](https://i.imgur.com/c0aCwPf.png) <br><br>
 
 ## Drainage
-Afin de générer une couche de drainage, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérés dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donnée écoforestière le champ "CL_DRAI" et les classent en trois catégories. <br>
+Afin de générer une couche de drainage, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérés dans l'onglet "Paramètres généraux". En bref, il vérifie dans la donnée écoforestière le champ "CL_DRAI" et les classent en trois catégories. <br>
 * La catégorie "Bon" équivaut aux valeurs "0,1,2". <br>
 * La catégorie "Mésique" équivaut aux valeurs "3,4". <br>
 * La catégorie "Mauvais" équivaut aux valeurs "5,6". <br>

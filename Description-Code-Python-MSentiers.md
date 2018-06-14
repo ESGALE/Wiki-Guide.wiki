@@ -32,11 +32,10 @@ La fonction fait 3 choses. <br>
 ## ![](https://i.imgur.com/MvhbK0I.png) Onglet "Autres couches"
 ### Bouton "Générer les classes de drainage"
 **def "drainage" dans le script Python** <br>
-La fonction fait X choses. <br>
+La fonction fait une chose. <br>
 
-1. Elle sélectionne les polygones qui sont dans la zone d'étude. <br>
-   * 1.1 Elle fait un "Intersect" entre la donnée écoforestière et la zone d'étude. <br>
-2. 
+1. Elle génère trois couches qui regroupent les différentes classes de drainage possibles.
+   * 1.1 Elle sélectionne les polygones dans la zone d'étude à l'aide d'un "Intersect" entre la donnée écoforestière et la zone d'étude.
 
 ### Bouton "Générer la couche d'écotone"
 **def "ecotone" dans le script Python** <br>
@@ -44,7 +43,7 @@ La fonction fait X choses. <br>
 
 ### Bouton "Générer les points d'intérêts"
 **def "pbInteret" dans le script Python** <br>
-La fonction fait 1 chose. <br>
+La fonction fait une chose. <br>
 
 1. Elle crée un raster selon la dimension du champ "val_def" du SHP qui a été inséré dans le comboBox.
    * 1.1 Elle vérifie si le champ "val_def" est dans le SHP. Si non, elle le crée et insère la valeur "1" à tous les entités. Si oui, elle passe à la prochaine étape. Sert pour le rasterize_over (1.4) <br>

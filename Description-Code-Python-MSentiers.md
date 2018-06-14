@@ -49,8 +49,8 @@ La fonction fait X choses. <br>
 **def "pbInteret" dans le script Python** <br>
 La fonction fait une chose. <br>
 
-1. Elle crée un raster selon la dimension du champ "val_def" du SHP qui a été inséré dans le comboBox.
-   * 1.1 Elle vérifie si le champ "val_def" est dans le SHP. Si non, elle le crée et insère la valeur "1" à tous les entités. Si oui, elle passe à la prochaine étape. Sert pour le rasterize_over (1.4) <br>
+1. Elle crée un raster selon la dimension du champ "Dist" du SHP qui a été inséré dans le comboBox.
+   * 1.1 Elle vérifie si le champ "Dist" est dans le SHP.
    * 1.2 Elle crée une zone tampon variable selon le champ "Dist". (fonction variabledistancebuffer de QGIS). <br>
    * 1.3 Elle crée un raster avec l'extent du MNT d'origine et met toutes les valeurs à 0. (fonction Raster Calculator de SAGA). <br>
    * 1.4 Elle ajoute les valeurs des zones tampons par dessus le nouveau raster créé. (fonction rasterize_over de GdalOgr) <br>

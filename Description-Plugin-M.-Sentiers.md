@@ -30,7 +30,7 @@ La première étape consiste à lisser les trous et les pics du MNT. Cela permet
                     
 À partir de ce nouveau MNT, dont les cuvettes et les pics ont été retirés, l’extraction des cours d’eau peut se faire. Le prochain outil à employer est « Strahler Order » de SAGA GIS. Cet outil sert à classifier le réseau hydrographique.
 La hiérarchisation de Strahler va attribuer un ordre d’importance à chaque branche du réseau, 1 étant le plus faible, car il n’a pas d’affluent. Lorsque deux branches du même ordre se rejoignent, la valeur de l’ordre est augmentée de 1. Si deux branches d’ordres différents se rejoignent, l’ordre le plus important est conservé.
-Il faut ensuite classer les ordres obtenus de façon à pouvoir les employer comme facteur de décision. C’est pourquoi il est nécessaire d’extraire les ordres correspondants aux cours d’eau permanents et intermittents. La classification peut être effectuée en comparant la valeur des ordres obtenus avec des données de référence telles que les cours d’eau de la Base de données topographique du Québec (BDTQ). Dans notre cas, les cours d’eau permanents ont un ordre de 10 et 11, et les cours d’eau intermittents de 8 et 9.
+Il faut ensuite classer les ordres obtenus de façon à pouvoir les employer comme facteur de décision. C’est pourquoi il est nécessaire d’extraire les ordres correspondants aux cours d’eau permanents et intermittents. La classification peut être effectuée en comparant la valeur des ordres obtenus avec des données de référence telles que les cours d’eau de la Base de données topographique du Québec (BDTQ). Dans notre cas, les cours d’eau permanents ont un ordre de 9, 10 et 11, et les cours d’eau intermittents de 7 et 8.
  
 On veut limiter le nombre de sentiers qui traversent les cours d’eau et leurs zones inondables. Ainsi, un buffer de 10 m s’applique sur les cours d’eau permanents et de 5 m pour les cours d’eau intermittents. Aussi, on doit rajouter un buffer de 5 m supplémentaire au buffer de 10 m sur la couche des cours d’eau permanents. Cette dernière zone sera considérée comme favorable pour la potentialité.
 
@@ -42,27 +42,27 @@ L'onglet pente permet à l'utilisateur de générer des matrices de pentes en po
 Pour débuter, l'utilisateur doit choisir le nombre de classe de pente qu'il désire. Pour cela, un espace (en rouge sur l'image) est disponible pour changer le nombre de classes. Une fois que le nombre de classe est déterminé, il faut remplir le tableau d'une façon précise. <br>
 
 **Remplir le tableau** <br>
-Afin que le plugin fonctionne correctement, il faut saisir les entrées dans le tableau d'une façon précise. En premier lieu, il faut écrire les noms que vont porter les matrices de pentes (en bleu sur l'image) dans la colonne "Nom". <br> La colonne "1ère intervalle" sert à déterminer les pourcentages de pentes que va constituer cette matrice. Voici les règles à suivre pour écrire l'intervalle.<br>
-* Cette intervalle est constitué de deux nombres. 
-* Le premier nombre doit être plus petit que le deuxième nombre
+Afin que le plugin fonctionne correctement, il faut saisir les entrées dans le tableau d'une façon précise. En premier lieu, il faut écrire les noms que vont porter les matrices de pentes (en bleu sur l'image) dans la colonne "Nom". <br> La colonne "1er intervalle" sert à déterminer les pourcentages de pentes que va constituer cette matrice. Voici les règles à suivre pour écrire l'intervalle.<br>
+* Cet intervalle est constitué de deux nombres. 
+* Le premier nombre doit être plus petit que le deuxième nombre.
 * Le premier nombre doit être suivi d'un trait d'union et du deuxième nombre.
 * **Exemple d'écriture à suivre: 10-20**
 * Exemples à ne pas suivre: 10 - 20 | 20-10 | 10 20 <br>
 
-La colonne "2ème intervalle" doit respecter les mêmes règles que la colonne "1er intervalle". Elle sert dans le cas où l'utilisateur veut être plus précis dans les limites des pentes pour représenter un type de pente (en vert sur l'image). Lorsque cette colonne n'est pas utilisé, le mot "Valeur" doit être inscrit dans les cases. De plus, il ne doit pas avoir de valeur dans cette colonne si la colonne "1er intervalle" n'est pas utilisée. <br>
+La colonne "2ème intervalle" doit respecter les mêmes règles que la colonne "1er intervalle". Elle sert dans le cas où l'utilisateur veut être plus précis dans les limites des pentes pour représenter un type de pente (en vert sur l'image). Lorsque cette colonne n'est pas utilisée, le mot "Valeur" doit être inscrit dans les cases. De plus, il ne doit pas avoir de valeur dans cette colonne si la colonne "1er intervalle" n'est pas utilisée. <br>
 
 **Générer les contraintes liés aux pentes**<br>
-Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir générer un matrice de contrainte lié aux pentes. Deux espaces blanches sont disponibles à l'utilisateur pour préciser cette matrice de contrainte. Toute fois, il faut suivre la façon précise pour que le plugin fonctionne. <br> 
-* La première case blanche sert à déterminer la valeur maximale toléré. Donc, si l'utilisateur écrit 60, les pentes en haut de 60% vont être des contraintes.<br>
-* La deuxième case blanche sert à préciser cette matrice. Par exemple, l'utilisateur détermine que des pentes entre 0% et 5% sont contraignantes. Il peut donc écrire dans la deuxième case: 0-5 . Il doit suivre les même règles d'écritures expliqué au point "Remplir le tableau".  <br>
+Un bouton à cocher est disponible afin de permettre à l'utilisateur de pouvoir générer une matrice de contraintes liée aux pentes. Deux espaces blancs sont disponibles à l'utilisateur pour préciser cette matrice de contraintes. Toutefois, il faut suivre la façon précise pour que le plugin fonctionne. <br> 
+* La première case blanche sert à déterminer la valeur maximale tolérée. Donc, si l'utilisateur écrit 60, les pentes supérieures à 60% vont être des contraintes.<br>
+* La deuxième case blanche sert à préciser cette matrice. Par exemple, l'utilisateur détermine que des pentes entre 0% et 5% sont contraignantes. Il peut donc écrire dans la deuxième case: 0-5 . Il doit suivre les même règles d'écritures expliquées au point "Remplir le tableau".  <br>
 
 **Bouton [Générer les pentes](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-pentes)**<br>
-Une fois le bouton Générer les pentes est appuyés, le résultat donne des rasters. Le nombre de raster varie selon le nombre de classe que l'utilisateur à choisit. Voici des exemples de nom de raster pour l'image présentée: <br>
+Une fois le bouton Générer les pentes est appuyé, le résultat donne des rasters. Le nombre de rasters varie selon le nombre de classes que l'utilisateur a choisi. Voici des exemples de nom de raster pour l'image présentée: <br>
 * [P_PenteFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentefavorable-) <br>
 * [P_PenteSemiFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentesemifavorable-) <br>
 * [P_PenteNonFavorable](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_pentenonfavorable-) <br>
 
-De plus, si l'utilisateur à coché "générer les contraintes de pente", un raster supplémentaire est créé. Voici le nom du raster : <br>
+De plus, si l'utilisateur a coché "Générer les contraintes de pente", un raster supplémentaire est créé. Voici le nom du raster : <br>
 * [C_slopeContrainte](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#c_slopecontrainte-) <br>
 
 
@@ -70,24 +70,24 @@ De plus, si l'utilisateur à coché "générer les contraintes de pente", un ras
 ![](https://i.imgur.com/c0aCwPf.png) <br><br>
 
 ## Drainage
-Afin de générer une couche de drainage, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donné écoforestière le champ "CL_DRAI" et les classes en trois catégories. <br>
-* La catégorie "Bon" équivaut aux champs "0,1,2". <br>
-* La catégorie "Mésique" équivaut aux champs "3,4". <br>
-* La catégorie "Mauvais" équivaut aux champs "5,6". <br>
+Afin de générer une couche de drainage, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérés dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donnée écoforestière le champ "CL_DRAI" et les classent en trois catégories. <br>
+* La catégorie "Bon" équivaut aux valeurs "0,1,2". <br>
+* La catégorie "Mésique" équivaut aux valeurs "3,4". <br>
+* La catégorie "Mauvais" équivaut aux valeurs "5,6". <br>
 
 En se basant sur le guide de la [carte écoforestière](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf), vous remarquerez que la classe "CL_DRAI" contient deux chiffres. M. Sentiers tient compte du premier seulement, car le deuxième n'est qu'une spécification supplémentaire. <br><br>
-Le bouton **"[Générer les classes de drainages](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-classes-de-drainage)"** créé trois rasters, soit une pour chaque classe de drainage. <br>
+Le bouton **"[Générer les classes de drainage](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-classes-de-drainage)"** créé trois rasters, soit un pour chaque classe de drainage. <br>
 * [P_ClasseDrainageBon](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_classedrainagebon-) <br>
 * [P_ClasseDrainageMesique](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_classedrainagemesique-) <br>
 * [P_ClasseDrainageMauvais](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_classedrainagemauvais-) <br>
 
 ## Écotone
-Afin de générer une couche d'écotone, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérées dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donnée écoforestière le champ "GR_ESS". Ce champ peut être composé de plusieurs codes différents. Un code est composé de 2 lettres. Afin de générer des écotones, soit des changements de types de peuplements, M. Sentiers ne garde que le premier code du champ. La largeur de ces écotones peuvent être spécifiée par l'utilisateur. <br>
+Afin de générer une couche d'écotone, M. Sentiers utilise la donnée écoforestière, le MNT ainsi que la zone d'étude, tous insérés dans l'onglet "Paramètre généraux". En bref, il vérifie dans la donnée écoforestière le champ "GR_ESS". À l'intérieur d'un attribut, ce champ peut contenir plusieurs codes différents. Chaque code est composé de deux lettres. Afin de générer des écotones, soit des changements de type de peuplement, M. Sentiers ne conserve que le premier code du champ, soit le peuplement principal. La largeur de ces écotones peuvent être spécifiée par l'utilisateur. <br>
 Le bouton **"[Générer la couche d'écotones](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-classes-de-drainage)"** crée un raster : <br>
 * [P_Ecotone](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_ecotone-) <br> 
 
 ## Points d'intérêts
-Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donnée du comboBox "Fichier vectoriel contenant les points d'intérêts" ainsi que le MNT de l'onglet "Paramètre généraux". En bref, il utilise le SHP fourni par l'utilisateur et crée une zone tampon pour chaque points d'intérêts. Cette zone tampon est variable pour chaque points d'intérêt et se basse sur l'attribut **"Dist"**. Il est donc primordial que le champ **"Dist"** existe dans la table attributaire du SHP. Cette valeur est en mètre. Donc, si un point d'intérêt est considéré comme important, il devrait avoir une valeur plus élevée que les autres. Le type du champ doit être en **"Double"**.   <br>
+Afin de générer une couche de points d'intérêts, M. Sentiers utilise la donnée du comboBox "Fichier vectoriel contenant les points d'intérêts" ainsi que le MNT de l'onglet "Paramètre généraux". En bref, il utilise le SHP fourni par l'utilisateur et crée une zone tampon pour chaque points d'intérêts. Cette zone tampon est variable pour chaque point d'intérêt et se base sur le champ **"Dist"**. Il est donc primordial que le champ **"Dist"** existe dans la table attributaire du SHP. Cette valeur doit être en mètre. Donc, si un point d'intérêt est considéré comme important, il devrait avoir une valeur **Dist** plus élevée que les autres. Ce champ peut être considéré comme le rayonnement qu'un point d'intérêt va avoir. Donc, plus il est intéressant, plus la zone tampon va être grande. Le type du champ doit être en **"Double"**.   <br>
 Le bouton **"[Générer les points d'intérêts](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-points-dint%C3%A9r%C3%AAts)"** crée un raster : <br>
 * [P_pts_interet](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#points-dint%C3%A9r%C3%AAts) <br>
 

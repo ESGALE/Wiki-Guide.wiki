@@ -25,11 +25,11 @@ En suivant les règles de l'art de la méthodologie proposée sur ce wiki, vous 
 > L'ajout des données écoforestières permet d'extraire le type de drainage
 
 3. Exemple de matrice de potentialité <br>
-![](https://i.imgur.com/Gd6O3Og.jpg)
+![](https://i.imgur.com/gU35Fty.jpg)
 > En additionnant l'ensemble des critères pondérés avec AHP, nous obtenons une matrice de potentialité 
 
 4. Analyse de moindre de coût <br>
-![](https://i.imgur.com/gU35Fty.jpg)
+![](https://i.imgur.com/Gd6O3Og.jpg)
 > Utilisation d'un processus itératif pour l'obtention de différents corridors potentiels servant à l'aménagement de sentier de randonnée pédestre dans la réserve naturelle des montagnes vertes
 
 

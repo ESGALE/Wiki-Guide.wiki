@@ -20,11 +20,11 @@ Ce qui ne fonctionne pas : é  èâ+-*/?@
 
 ### Gestion des fichiers temporaires
 L’outil M. Sentiers génère beaucoup de fichiers intermédiaires durant les processus. Ceux-ci sont enregistrés dans un dossier temporaire créé à cet effet par l’outil qui va se supprimer automatiquement à la fin du traitement. Cependant, certains fichiers lourds vont toutefois s’enregistrer ailleurs dans l’ordinateur. Il est donc important d’aller les vider une fois de temps en temps. Pour cela, il faut supprimer le contenu dans le dossier `AppData\Local\Temp`. La manière la plus simple pour y accéder est d’ouvrir la fenêtre d’explorateur Windows à l’aide du raccourci `Windows+e` et d’écrire dans la barre de recherche `%AppData%`. Normalement, il s’agit d’un dossier caché donc il n’apparaît pas dans l’explorateur. Les étapes pour afficher les dossiers temporaires se trouvent sur ce 
-[lien ](https://support.microsoft.com/fr-ca/help/14201/windows-show-hidden-files).
+[lien](https://support.microsoft.com/fr-ca/help/14201/windows-show-hidden-files).
 
 Exemples de chemin pour trouver le dossier AppData : 
-   * Sous Windows 7: « C:\Users\Utilisateur\AppData\Local\Temp\ »
-   * Sous Windows 10: « C:\Windows.old\Users\Utilisateur\AppData\Local\Temp\ »
+   * Sous Windows 7: `C:\Users\Utilisateur\AppData\Local\Temp\`
+   * Sous Windows 10: `C:\Windows.old\Users\Utilisateur\AppData\Local\Temp\`
 
 # ![](https://i.imgur.com/kEwZA9r.png) Paramètres généraux
 ![](https://i.imgur.com/x7mS6zT.png)<br>

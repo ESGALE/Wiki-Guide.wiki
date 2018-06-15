@@ -10,7 +10,7 @@ Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le f
 ### Barre de progression
 Une interface interactive a été programmée (barre de progression et affichage des traitements en temps réel). Cependant, pour que cela fonctionne, l'utilisateur doit afficher l'interface graphique en premier plan sur son bureau. Si l'utilisateur ouvre une autre application (internet, courriel, etc), l'interface graphique ne sera plus interactive jusqu'à la fin du processus. Cependant, le traitement fonctionnera quand même. <br>
 ### Modifier l'affichage de la matrice de potentialité
-Afin d'afficher un beau résultat pour la matrice de potentialité finale sur QGIS, l'utilisateur devra jouer avec les paramètres d'affichage. Pour ce faire, une série de manipulation devront être fait. Pour plus d'information, veuillez cliquer sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/Affichage-matrice-de-potentialit%C3%A9).
+Afin d'afficher un beau résultat pour la matrice de potentialité finale sur QGIS, l'utilisateur devra jouer avec les paramètres d'affichage. Pour cela, une série de manipulations devront être faites. Pour plus d'informations, veuillez cliquer sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/Affichage-matrice-de-potentialit%C3%A9).
 
 ### Gestion des caractères spéciaux
 Pour s’assurer de ne pas causer de problème dans la méthodologie, il est très fortement recommandé d’utiliser des noms sans caractère particulier (ex : espace, accent, caractères spéciaux). Certains traitements ne supportent pas ces caractères de sorte qu’ils vont échouer à coup sûr. Nous vous suggérons de remplacer vos espaces par des _ dans l’éventualité où vous désirez distinguer des mots.

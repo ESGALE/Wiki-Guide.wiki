@@ -1,7 +1,7 @@
 # ![](https://i.imgur.com/cI4QNhg.png)
 L'entièreté du plugin (M. Sentiers) offert sur notre page [GitHub](https://github.com/ESGALE/Wiki-Guide/releases) est décrite dans cette section. Pour que M. Sentiers fonctionne, la version 2.18.12 de QGIS doit être installée. Cette version est téléchargeable à cette [adresse](https://www.qgis.org/fr/site/forusers/download.html#). Cette [page](https://github.com/ESGALE/Wiki-Guide/wiki/Installation) vous présente les étapes à suivre afin d'installer QGIS et M. Sentiers.<br><br>
 
-Le but de M. Sentiers est d'automatiser certaines manipulations afin de faciliter le travail de l'utilisateur pour arriver au résultat final, soit l'obtention de corridors potentiels pour élaborer des sentiers pédestres. ESGALE sait que les personnes qui utiliseront M. Sentiers ne seront pas toujours des experts en géomatique. C'est pour cette raison qu'une section complète a été créée sur le Wiki afin d'expliquer le fonctionnement de M. Sentiers. <br><br>
+Le but de M. Sentiers est d'automatiser certaines manipulations afin de faciliter le travail de l'utilisateur pour arriver au résultat final, soit l'obtention de corridors potentiels pour élaborer des sentiers pédestres. ESGALE sait que les personnes qui utiliseront M. Sentiers ne seront pas toujours des experts en géomatique. C'est pour cette raison qu'une section complète a été créée sur le Wiki afin d'expliquer le fonctionnement de M. Sentiers. Cette extension se décompose en quatre onglets principaux, représentant les grandes étapes de la méthodologie.<br><br>
 
 Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le fonctionnement de M. Sentiers. <br><br>
 

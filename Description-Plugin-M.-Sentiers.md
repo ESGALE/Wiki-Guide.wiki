@@ -21,7 +21,7 @@ Ce qui ne fonctionne pas : é  èâ+-*/?@
 ### Mise à jour manuelle dans la section Pondération
 Dans l'onglet **Pondération -> Choix des critères**, les listes déroulantes ne mettent pas à jour automatiquement les couches présentes. Pour cela, il suffit de modifier le nombre de critères à utiliser à l'aide de la boîte à numéros pour tout mettre à jour. 
 
-[insérer l'image de la pondération]
+# ![](https://i.imgur.com/kOWE12p.png)
 
 ### Gestion des fichiers temporaires
 L’outil M. Sentiers génère beaucoup de fichiers intermédiaires durant les processus. Ceux-ci sont enregistrés dans un dossier temporaire créé à cet effet par l’outil qui va se supprimer automatiquement à la fin du traitement. Cependant, certains fichiers lourds vont toutefois s’enregistrer ailleurs dans l’ordinateur. Il est donc important d’aller les vider une fois de temps en temps. Pour cela, il faut supprimer le contenu dans le dossier `AppData\Local\Temp`. La manière la plus simple pour y accéder est d’ouvrir la fenêtre d’explorateur Windows à l’aide du raccourci `Windows+e` et d’écrire dans la barre de recherche `%AppData%`. Normalement, il s’agit d’un dossier caché donc il n’apparaît pas dans l’explorateur. Les étapes pour afficher les dossiers temporaires se trouvent sur ce 

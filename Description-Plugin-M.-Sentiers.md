@@ -6,8 +6,25 @@ Le but de M. Sentiers est d'automatiser certaines manipulations afin de facilite
 Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le fonctionnement de M. Sentiers. <br><br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Trucs et astuces
-* Une interface interactive a été programmer (barre de progression et affichage des traitements en temps réel). Cependant, pour que cela fonctionne, l'utilisateur doit afficher l'interface graphique en premier plan sur son bureau. Si l'utilisateur ouvre une autre application (internet, courriel, etc), l'interface graphique ne sera plus interactive jusqu'à la fin du processus. Cependant, le traitement fonctionnera quand même. <br>
-* Afin d'afficher un beau résultat pour la matrice de potentialité finale sur QGIS, l'utilisateur devra jouer avec les paramètres d'affichage. Pour ce faire, une série de manipulation devront être fait. Pour plus d'information, veuillez cliquer sur ce [lien]()
+
+### Barre de progression
+Une interface interactive a été programmée (barre de progression et affichage des traitements en temps réel). Cependant, pour que cela fonctionne, l'utilisateur doit afficher l'interface graphique en premier plan sur son bureau. Si l'utilisateur ouvre une autre application (internet, courriel, etc), l'interface graphique ne sera plus interactive jusqu'à la fin du processus. Cependant, le traitement fonctionnera quand même. <br>
+### Modifier l'affichage de la matrice de potentialité
+Afin d'afficher un beau résultat pour la matrice de potentialité finale sur QGIS, l'utilisateur devra jouer avec les paramètres d'affichage. Pour ce faire, une série de manipulation devront être fait. Pour plus d'information, veuillez cliquer sur ce [lien]()
+
+### Gestion des caractères spéciaux
+Pour s’assurer de ne pas causer de problème dans la méthodologie, il est très fortement recommandé d’utiliser des noms sans caractère particulier (ex : espace, accent, caractères spéciaux). Certains traitements ne supportent pas ces caractères de sorte qu’ils vont échouer à coup sûr. Nous vous suggérons de remplacer vos espaces par des _ dans l’éventualité où vous désirez distinguer des mots.
+
+Ce qui fonctionne : _ <br>
+Ce qui ne fonctionne pas : é  èâ+-*/?@
+
+### Gestion des fichiers temporaires
+L’outil M. Sentiers génère beaucoup de fichiers intermédiaires durant les processus. Ceux-ci sont enregistrés dans un dossier temporaire créé à cet effet par l’outil qui va se supprimer automatiquement à la fin du traitement. Cependant, certains fichiers lourds vont toutefois s’enregistrer ailleurs dans l’ordinateur. Il est donc important d’aller les vider une fois de temps en temps. Pour cela, il faut supprimer le contenu dans le dossier `AppData\Local\Temp`. La manière la plus simple pour y accéder est d’ouvrir la fenêtre d’explorateur Windows à l’aide du raccourci `Windows+e` et d’écrire dans la barre de recherche `%AppData%`. Normalement, il s’agit d’un dossier caché donc il n’apparaît pas dans l’explorateur. Les étapes pour afficher les dossiers temporaires se trouvent sur ce 
+[lien ](https://support.microsoft.com/fr-ca/help/14201/windows-show-hidden-files).
+
+Exemples de chemin pour trouver le dossier AppData : 
+   * Sous Windows 7: « C:\Users\Utilisateur\AppData\Local\Temp\ »
+   * Sous Windows 10: « C:\Windows.old\Users\Utilisateur\AppData\Local\Temp\ »
 
 # ![](https://i.imgur.com/kEwZA9r.png) Paramètres généraux
 ![](https://i.imgur.com/x7mS6zT.png)<br>

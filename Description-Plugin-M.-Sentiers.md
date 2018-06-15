@@ -19,7 +19,7 @@ Ce qui fonctionne : _ <br>
 Ce qui ne fonctionne pas : é  èâ+-*/?@
 
 ### Mise à jour manuelle dans la section Pondération
-Dans l'onglet **Pondération**, les listes déroulantes ne mettent pas à jour automatiquement les couches présentes. Pour cela, il suffit de modifier le nombre de critères à utiliser à l'aide de la boîte à numéros pour tout mettre à jour. 
+Dans l'onglet **Pondération -> Choix des critères**, les listes déroulantes ne mettent pas à jour automatiquement les couches présentes. Pour cela, il suffit de modifier le nombre de critères à utiliser à l'aide de la boîte à numéros pour tout mettre à jour. 
 
 [insérer l'image de la pondération]
 

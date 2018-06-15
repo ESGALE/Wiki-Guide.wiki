@@ -5,6 +5,9 @@ Le but de M. Sentiers est d'automatiser certaines manipulations afin de facilite
 
 Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le fonctionnement de M. Sentiers. <br><br>
 
+# ![](https://i.imgur.com/kEwZA9r.png) Trucs et astuces
+Une interface interactive a été programmer (barre de progression et affichage des traitements en temps réel). Cependant, pour que cela fonctionne, l'utilisateur doit afficher l'interface graphique en premier plan sur son bureau. Si l'utilisateur ouvre une autre application (internet, courriel, etc), l'interface graphique ne sera plus interactive jusqu'à la fin du processus. Cependant, le traitement fonctionnera quand même. 
+
 # ![](https://i.imgur.com/kEwZA9r.png) Paramètres généraux
 ![](https://i.imgur.com/x7mS6zT.png)<br>
 ### MNT<br>
@@ -14,7 +17,12 @@ La donnée insérée ici doit être un modèle numérique de terrain (MNT). ESGA
 La donnée insérée ici doit être une la donnée vectorielle de la carte écoforestière du 4e inventaire. 
 
 ### Zone d'étude<br>
-La donnée insérée ici doit être le polygone délimitant la zone d'étude en format vectoriel. 
+La donnée insérée ici doit être le polygone délimitant la zone d'étude en format vectoriel. Fait important, le polygone ne doit pas comporter de trou "donut hole". <br>
+![](https://i.imgur.com/3AoWwd6.png)
+> Exemple de "donut hole"
+
+![](https://i.imgur.com/EoEJkzK.png)
+> Il faut donc le corriger
 
 ### Dossier de travail<br>
 Veuillez spécifier le dossier de travail. Ce dossier doit être celui où se situent les données et où les fichiers de sortie vont être sauvegardés tout au long du processus. <br><br>

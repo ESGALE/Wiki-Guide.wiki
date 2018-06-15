@@ -6,7 +6,7 @@ Le but de M. Sentiers est d'automatiser certaines manipulations afin de facilite
 Voici la [vidéo](https://www.youtube.com/watch?v=wZZ7oFKsKzY) qui explique le fonctionnement de M. Sentiers. <br><br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Trucs et astuces
-Une interface interactive a été programmer (barre de progression et affichage des traitements en temps réel). Cependant, pour que cela fonctionne, l'utilisateur doit afficher l'interface graphique en premier plan sur son bureau. Si l'utilisateur ouvre une autre application (internet, courriel, etc), l'interface graphique ne sera plus interactive jusqu'à la fin du processus. Cependant, le traitement fonctionnera quand même. 
+* Une interface interactive a été programmer (barre de progression et affichage des traitements en temps réel). Cependant, pour que cela fonctionne, l'utilisateur doit afficher l'interface graphique en premier plan sur son bureau. Si l'utilisateur ouvre une autre application (internet, courriel, etc), l'interface graphique ne sera plus interactive jusqu'à la fin du processus. Cependant, le traitement fonctionnera quand même. 
 
 # ![](https://i.imgur.com/kEwZA9r.png) Paramètres généraux
 ![](https://i.imgur.com/x7mS6zT.png)<br>

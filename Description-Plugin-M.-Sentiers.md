@@ -162,13 +162,14 @@ Nous entrons maintenant dans la dernière grosse partie du plugin. Il s'agît de
    
 ![](https://i.imgur.com/cIblgcs.png)
 
-Il faut choisir le point de départ au **Point A** et le point d'arrivée au **Point B**. Ensuite, il faut choisir le nombre de corridors que l'on souhaite créer. Finalement, il reste à choisir la largeur désirée pour les corridors en mètres. **Attention**, il s'agît ici d'une largeur de corridor, et non d'un rayon.
+Il faut choisir le point de départ à **Point de départ** et le point d'arrivée à **Point d'arrivée**. Ensuite, il faut choisir le nombre de corridors que l'on souhaite créer. Finalement, il reste à choisir la largeur désirée pour les corridors en mètres. **Attention**, il s'agît ici d'une largeur de corridor, et non d'un rayon.
 
 Il ne reste plus qu'à appuyer sur le bouton [**Générer les corridors**](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers#bouton-g%C3%A9n%C3%A9rer-les-corridors) qui va créer la couche vectorielle suivante:
-* [nom du Point A]vers[nom du Point B]I[nombre d'itération]L[largeur des corridors].shp
+* [nom du Point de départ]vers[nom du Point d'arrivée]I[nombre d'itération]L[largeur des corridors].shp
 
 ## Hiérarchisation des corridors
 La dernière étape consiste à hiérarchiser les corridors créés. La méthode de hiérarchisation retenue est d'utiliser les critères faisant partie de l'intérêt du marcheur. La première étape est de choisir la couche vectorielle contenant les corridors. Ensuite, il faut choisir le nombre de critères utilisés pour caractériser l'intérêt du marcheur et indiquer quelles couches contiennent les informations sur ces couches.
+> NB La couche vectorielle contenant les corridors doit être dans le dossier de travail défini dans les paramètres généraux. Cela ne devrait pas poser de problème car ils sont automatiquement générés dans le bon dossier. Cela peut devenir problématique lorsque l'utilisateur déplace le fichier entre le moment où les corridors sont générés et le moment où il les hiérarchise.
 
 ![](https://i.imgur.com/Odoby3v.png)
 

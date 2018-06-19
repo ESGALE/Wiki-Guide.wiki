@@ -33,7 +33,7 @@ La diversité des peuplements forestiers apporte un intérêt ajouté pour le ma
 La présence de points d’intérêts est essentielle pour stimuler la curiosité du marcheur. Ces informations nécessitent une prospection sur le terrain pour identifier les attraits. Une couche de données vectorielles en points représente la forme la plus simple pour représenter cette donnée. La précision des points dépendent donc de la précision du GPS utilisé. 
 
 ## **Pondération des experts**
-Voilà des indications qui vont vous aider à pondérer les différents critères pour la méthode AHP.
+Voilà des indications qui vont vous aider à pondérer les différents critères pour la méthode AHP:
 * Plus la pente est favorable, mieux c'est. <br>
 * Le même principe s'applique pour le drainage. Plus il draine l'eau rapidement, mieux c'est. <br>
 * La pente favorable est un peu plus importante que le drainage "bon". <br>

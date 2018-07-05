@@ -8,7 +8,7 @@ La méthodologie élaborée pour la mise en place de sentiers de randonnée péd
 
 # SCHÉMA MÉTHODOLOGIQUE
 
-![](https://i.imgur.com/2mLWFdV.jpg)
+![](https://i.imgur.com/UFjfZng.jpg)
 
 # 1. Choix des critères ![](https://i.imgur.com/kEwZA9r.png) 
 La détermination des critères s’est faite à partir de ce qui a été lu dans divers ouvrages du domaine. De plus, plusieurs consultations avec nos partenaires ont permis d’ajuster la liste de critères. Sur cette liste, on retrouve l’intensité de la pente, la classe de drainage, la proximité d’un cours d’eau et les écotones forestiers. Également, il existe des zones de contraintes qu’il faut prendre en compte telles que les cours d’eau et les habitats d’espèces à statut. D’autres critères n’ont pu être retenus en raison des limites de disponibilité et de qualité des données tels que l'érodibilité du sol ainsi que la pente directionnelle.

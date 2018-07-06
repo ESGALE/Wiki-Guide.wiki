@@ -19,7 +19,7 @@ La détermination des [critères](https://github.com/ESGALE/Wiki-Guide/wiki/D%C3
 > Résumé des facteurs environnementaux pour les critères, les contraintes et les zones d'exclusion
 
 # 2. Données et leurs prétraitements ![](https://i.imgur.com/kEwZA9r.png) 
-Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
+La planification de futurs sentiers pédestres nécessite plusieurs données géospatiales de différentes sources. La méthodologie nécessite un MNT LiDAR, des cartes écoforestières du 4e inventaire en format vectoriel, une zone d’étude en format vectoriel ainsi que des points d’intérêts. Ces derniers peuvent être identifiés durant des prospections sur le terrain. De plus, les zones d’exclusion doivent eux aussi être en format vectoriel.
 
 ## 2.1 Drainage
 Le drainage constitue un autre critère important pour la mise en place des sentiers. Parmi les données disponibles, les cartes écoforestières procurent le meilleur estimé spatial disponible. Les plus petits polygones d’informations sur le drainage dans une carte écoforestière possèdent une superficie de 4 ha (MFFP, 2015).

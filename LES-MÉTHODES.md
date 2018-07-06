@@ -24,6 +24,7 @@ La planification de futurs sentiers pédestres nécessite plusieurs données gé
 ## 2.1 Prétraitements liés au MNT
 Un MNT, produit à l’aide de relevés LiDAR, a été employé à la base de plusieurs des analyses du projet. Ce MNT servait à produire une matrice d’intensité de la pente ainsi que les cours d’eau. <br><br>
 **Téléchargement des données** <br>
+
 Les MNT LiDAR peuvent être téléchargés gratuitement depuis différentes sources. <br>
 Fédéral : https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995 
 Provincial (Québec) : https://www.donneesquebec.ca/recherche/fr/dataset/produits-derives-de-base-du-lidar 
@@ -35,8 +36,13 @@ Le premier traitement pour déterminer la pente a nécessité l’application d�
 ### Cours d'eau
 La première étape de ce prétraitement consistait à lisser les trous et les pics du MNT. Cela permettait d'éviter la formation de cuvettes qui pourrait affecter les calculs d’écoulement de l’eau. La fonction « Fill sinks » de SAGA GIS, qui est implémentée dans QGIS, permet de corriger ce problème. La deuxième étape de ce prétraitement servait à ordonner le réseau hydrographique. Pour y arriver, l’outil « Strahler Order » de SAGA GIS a dû être employé. Cet outil sert à classifier le réseau hydrographique selon la hiérarchisation de Strahler, en attribuant un ordre d’importance à chaque segment du réseau, 1 étant le plus faible ordre. Lorsque deux branches du même ordre se rejoignent, l’ordre est augmenté de un. Si deux branches d’ordres différents se rejoignent, l’ordre le plus important est conservé. Ces ordres ont servi à les classer selon leur aire de drainage sur le terrain, donc soit permanent ou intermittent pour notre méthodologie. La classification s’effectuait en comparant les résultats obtenus avec des données de référence telles que les cours d’eau de la Base de données topographique du Québec (BDTQ). Pour cette zone d’étude, les cours d’eau permanents avaient un ordre de 9, 10 et 11, et les cours d’eau intermittents de 7 et 8. Les ordres sélectionnés devaient être convertis en lignes. La troisième étape de ce prétraitement servait à délimiter l’étendue de la zone inondable des cours d’eau. Ainsi, une zone tampon de 10 m de rayon s’appliquait pour les cours d’eau permanents et de 5 m pour les cours d’eau intermittents. Aussi, une zone tampon de 5 m a été ajoutée à celle des cours d’eau permanents afin de créer la zone d’intérêt à proximité des cours d’eau. <br>
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
+
 ## 2.2 Prétraitements liés à la donnée écoforestière
-Les données vectorielles du 4e inventaire écoforestier du Québec méridional ont été utilisées en raison de la quantité importante d’informations fournies. Un total de quatre feuillets cartographiques étaient nécessaires afin de couvrir cette zone d’étude (31H01NO, 31H01SO, 31H02NE et 31H02SE). Ces feuillets se devaient donc d’être combinés. Seuls les classes de drainage et les groupes d’essences ont été utilisés. Le premier prétraitement consistait à créer des états de drainage. Le deuxième prétraitement nécessitait de déterminer l'emplacement des écotones. <br>
+Les données vectorielles du 4e inventaire écoforestier du Québec méridional ont été utilisées en raison de la quantité importante d’informations fournies. Un total de quatre feuillets cartographiques étaient nécessaires afin de couvrir cette zone d’étude (31H01NO, 31H01SO, 31H02NE et 31H02SE). Ces feuillets se devaient donc d’être combinés. Seuls les classes de drainage et les groupes d’essences ont été utilisés. Le premier prétraitement consistait à créer des états de drainage. Le deuxième prétraitement nécessitait de déterminer l'emplacement des écotones. <br><br>
+**Téléchargement des données** <br>
+
+La donnée écoforestière peut être téléchargée sur le site du MFFP (Québec). <br>
+https://www.donneesquebec.ca/recherche/fr/dataset/carte-ecoforestiere-avec-perturbations 
 
 ### Drainage
 Les données écoforestières vectorielles ont été converties en raster en ne conservant que le champ de classes de drainage « CL_DRAI » comme attribut. Les classes de drainage ont ensuite été regroupées en plusieurs états et les lacs ont été classifiés comme zone d’exclusion.<br>

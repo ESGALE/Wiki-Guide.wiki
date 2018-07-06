@@ -1,4 +1,4 @@
-Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer les matrices des pentes pour finalement les inclures dans la matrice de potentialité. Le but de cette étape est de classifier les types de drainages (nul, faible, élevé...) afin de pouvoir mettre un poids sur ces classes. Le poids a été déterminé à l'étape précédente avec la méthode AHP.
+Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer les matrices des pentes pour finalement les inclures dans la matrice de potentialité. Le but de cette étape est de classifier les types de drainage (nul, faible, élevé...) afin de pouvoir mettre un poids sur ces classes. 
 
 1. Intégration de la donnée écorforestières dans un SIG. <br>
 * Tout d'abord, dans un SIG, il faut intégrer la donnée écoforestière, soit la carte écoforestière 4e inventaire. <br><br>

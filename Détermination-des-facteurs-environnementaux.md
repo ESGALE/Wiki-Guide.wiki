@@ -17,5 +17,5 @@ La présence de points d’intérêts est essentielle pour stimuler la curiosit�
 ## Contraintes
 Au-delà des critères, il faut également prendre en compte les contraintes pouvant limiter l'établissement de corridors de sentier potentiel ainsi que les zones d’exclusions. Une contrainte représente une valeur fixe avec un coût de déplacement élevé, limitant les passages, sans toutefois les rejeter complètement de l’analyse. Les contraintes contiennent les éléments hydrographiques (cours d’eau permanents et intermittents) et les pentes extrêmes. Ces informations proviennent de traitements faits à partir du MNT. Même si les contraintes limitent le potentiel d’établissement d’un sentier, elles n’amènent pas nécessairement à l’exclusion. Elles contribuent plutôt à une pondération négative.
 
-## Zones d'exlusions
-Pour leur part, les zones d’exclusions regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude.
+## Zones d'exlusion
+Pour leur part, les zones d’exclusion regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude.

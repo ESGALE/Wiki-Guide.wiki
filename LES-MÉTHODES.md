@@ -75,8 +75,7 @@ Les cartes de l'IRDA peuvent fournir des détails intéressants sur les dépôts
 Le document expliquant les données se télécharge à l'adresse suivante : [Téléchargement](https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf)    
 
 # 3. Matrice de potentialité ![](https://i.imgur.com/kEwZA9r.png) 
-Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
-Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br>
+Trois grandes étapes devaient être complétées afin de délimiter les corridors potentiels. La première consistait à pondérer chaque critère avec la MAMC AHP. La deuxième avait pour objectif d’attribuer une valeur fixe pour les contraintes. La troisième servait à créer une matrice de potentialité en combinant les critères et les contraintes puis en enlevant les zones d’exclusions. <br>
 
 ## 3.1 AHP
 Pour la première étape, il est nécessaire d'utiliser la méthode AHP pour y arriver. Si vous n'êtes pas familier avec cette méthode, [ce lien permet de connaitre les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process)) N'oubliez pas de vérifier la cohérence dans votre pondération afin d'avoir des résultats logiques.
@@ -84,17 +83,6 @@ Pour la première étape, il est nécessaire d'utiliser la méthode AHP pour y a
 ## 3.2 Création de la matrice de potentialité
 Trois étapes sont nécessaires afin de créer la matrice de potentialité. En effet, il faut tout d’abord faire un prétraitement sur les données afin qu’ils correspondent aux critères de AHP. Deuxièmement, il faut attribuer la valeur obtenue par la méthode AHP aux différentes couches de données. Finalement, il faut additionner ces couches afin d’avoir la résultante, soit la matrice de potentialité. 
 
-### 3.2.1 Méthode pour la pente en pourcentage
-En ce qui concerne ce critère, il faut utiliser le MNT afin de créer les pentes en pourcentage et de les classifier selon les différentes classes qui sont présente dans la matrice AHP. Par la suite, il faut leur associer la pondération déterminé avec AHP. [Cliquez ici afin de connaitre les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Pente) <br>
-
-### 3.2.2 Méthode pour le drainage
-Ce critère se trouve dans la donnée écoforestière. Les codes de drainages doivent être divisés afin de les classifier selon les différentes classes qui sont présente dans la matrice AHP. Ensuite, il faut leur attribuer la pondération déterminé par la méthode AHP. [Cliquez ici afin de développer les étapes.](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Drainage) <br>
-
-### 3.2.3 Intérêt du marcheur
-Intégrer texte du rapport
-
-### 3.2.4 Les contraintes
-Intégrer texte du rapport
 
 # 4.Détermination des corridors potentiels ![](https://i.imgur.com/kEwZA9r.png) 
 Cette partie consiste à faire des itérations de chemins de moindre coût entre des points d'intérêts à partir de la matrice de potentialité générée précédemment. Cette étape peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin. Pour les besoins de l'exercice, la méthode manuelle et automatisée seront présentées.

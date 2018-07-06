@@ -10,7 +10,7 @@ La méthodologie élaborée pour la mise en place de sentiers de randonnée péd
 
 ![](https://i.imgur.com/UFjfZng.jpg)
 
-# 1. Détermination des choix des facteurs environnementaux ![](https://i.imgur.com/kEwZA9r.png) 
+# 1. Détermination des facteurs environnementaux ![](https://i.imgur.com/kEwZA9r.png) 
 Les facteurs environnementaux comportent des critères, des contraintes et des zones d’exclusions qui sont tous utiles à l’analyse. Pour débuter, les critères sont les facteurs environnementaux qui sont pondérés pour être pris en considération dans l’analyse multicritère. Ces critères fournissent un apport positif dans l’élaboration de la matrice de potentialité. Les contraintes représentent des éléments limitants, mais tout de même accessibles à l’aide d’une pondération fixe. Les contraintes sont aussi prises en compte dans le calcul de la potentialité et mis en relation avec les critères, mais selon une contribution négative. Enfin, les zones d’exclusion sont des zones à retirer de l’analyse où il n’est pas permis d’y installer un sentier.
 
 Le critère le plus important pour l’aménagement de sentiers de randonnée pédestre est la pente. Le modèle numérique de terrain (MNT) constitue la donnée privilégiée pour estimer la pente. L’inclinaison de versant fournie par un MNT de résolution disponible par les cartes provinciales (20 m) n’apporte pas assez de précision pour l’utiliser efficacement. Beaucoup de détails importants pour l’aménagement des sentiers passent inaperçus à cette résolution. Dans notre cas, le MNT de la zone test avait une précision de 1 m horizontalement. Cette résolution fournit une précision suffisante pour détecter les variations sur le terrain (Bouroubi, 2018). 

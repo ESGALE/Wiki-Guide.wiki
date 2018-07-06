@@ -62,6 +62,10 @@ Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <
 Les points de raccordements ont été créés pour relier les nouveaux sentiers à ceux qui sont déjà existants et pour diriger ceux qui seront générés. Ces points sont ciblés selon les besoins de l’utilisateur. Ils sont définis exclusivement pour l’analyse de moindre coût. Ceux-ci peuvent être créés ou bien provenir de la liste des points d’intérêts existants. Dans cette zone d’étude, sept points de raccordements, dont cinq points ont été créés et deux provenant de points d’intérêts, ont été nécessaires pour l’analyse du chemin de moindre coût.  <br>
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
+## 2.5 Prétraitements liés aux zones d’exclusions
+les zones d’exclusions regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude. <br>
+Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
+
 ## 2.5 Autres données
 Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation. En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche. Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci. <br>
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>

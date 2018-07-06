@@ -79,15 +79,15 @@ Trois grandes étapes doivent être complétées afin de délimiter les corridor
 
 ## 3.1 Pondération des critères
 Afin de pondérer les neuf critères, la MAMC AHP a été utilisée. Pour y arriver, une série d’étapes doit être réalisée afin d’obtenir le poids de chacun des critères. Tout d’abord, les critères doivent été regroupés dans la matrice originale (tableau 8). Cette matrice permet de faire une comparaison par paires pour chacun des critères en évaluant leur priorité. La priorité correspond au degré d’importance attribué par l’utilisateur, d’un critère par rapport à un autre. <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-Analytic-Hierarchy-Process)
+Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process))
 
 ## 3.2 Pondération des contraintes
 Afin de pondérer les trois contraintes, une valeur fixe doit leur être appliquée. Cette façon de procéder a été choisie, car la comparaison des contraintes avec les critères aurait brisé la cohérence en déséquilibrant les pondérations de manière significative. Deux niveaux de contraintes ont été identifiés. Les contraintes importantes avec un poids de 1000 et les contraintes mineures avec un poids de 500. Deux des trois contraintes ont été jugées comme étant importantes pour l’élaboration de sentiers pédestres, soit les pentes extrêmes et les cours d’eau permanents. La dernière contrainte, les cours d’eau intermittents, se devaient d’être jugées moins sévèrement, car elle est plus facilement franchissable que les deux premières. <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-Analytic-Hierarchy-Process)
+Pour plus d’information sur la façon de procéder, cliquez sur ce [lien]()
 
 ## 3.3 Création de la matrice de potentialité
 Deux étapes sont nécessaires afin de créer la matrice de potentialité. Premièrement, il faut attribuer la valeur obtenue par la méthode AHP aux différentes couches de données. Deuxièmement, il faut additionner ces couches afin d’avoir la résultante, soit la matrice de potentialité. <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-Analytic-Hierarchy-Process)
+Pour plus d’information sur la façon de procéder, cliquez sur ce [lien]()
 
 
 # 4.Détermination des corridors potentiels ![](https://i.imgur.com/kEwZA9r.png) 

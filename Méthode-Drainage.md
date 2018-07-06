@@ -4,9 +4,9 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 * Tout d'abord, dans un SIG, il faut intégrer la donnée écoforestière, soit la carte écoforestière du 4e inventaire. <br><br>
 `La valeur “CL_DRAI” correspond au drainage.` <br>
 
-2. Filtrer les données de drainage en ne conservant que le premier chiffre du code. Celui-ci correspond à la classe de drainage, alors que le deuxième chiffre correspond au modificateur de drainage. Pour cela, il faut créer un nouveau champ dans la table attributaire. Ce champ doit avoir une longueur de "1" pour ne conserver que le premier chiffre. 
+2. Filtrer les données de drainage en ne conservant que le premier chiffre du code. Celui-ci correspond à la classe de drainage, alors que le deuxième chiffre correspond au modificateur de drainage. Pour cela, il faut créer un nouveau champ dans la table attributaire. Ce champ doit avoir une longueur de "1" pour ne conserver que le premier chiffre. À l'aide de la calculatrice de champ, il est possible d'ajouter les valeurs du champ CL_DRAI dans le nouveau champ
 
-3. Attribuer la valeur des codes CL_DRAI dans un nouveau champ de drainage. Le but de cette étape servira à faciliter la technique pour créer des rasters pour chaque classe de drainage. Ici, nous allons simuler qu'on désire avoir 4 classes de drainage.
+3. Attribuer la valeur des codes CL_DRAI filtrées dans un nouveau champ de drainage. Le but de cette étape servira à faciliter la technique pour créer des rasters pour chaque classe de drainage. Ici, nous allons simuler qu'on désire avoir 4 classes de drainage.
 
 * Tout d'abord, créer un nouveau champ **Drain** dans la table attributaire (nombre entier).<br><br>
 ![](https://image.ibb.co/cLxcFS/New_Champ_Drain.png)

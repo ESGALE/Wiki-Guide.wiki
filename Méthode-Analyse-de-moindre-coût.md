@@ -1,16 +1,16 @@
-# 4.1. Intégrer les points d'intérêts
-Dans un premier temps, il faut importer deux points d'intérêts dans le logiciel dans le but de tracer des corridors potentiels entre ceux-ci. Les points doivent être sur des fichiers shapefiles séparés, donc un point par shapefile.
+# 4.1. Intégrer les points de raccordements
+Dans un premier temps, il faut importer deux points de raccordements dans le logiciel dans le but de tracer des corridors potentiels entre ceux-ci. Les points doivent être sur des fichiers shapefiles séparés, donc un point par shapefile.
 
 # 4.2. Créer la matrice de coût cumulatif
-Dans un deuxième temps, il faut concevoir la matrice de coût cumulatif. Cette matrice sert à calculer pour chaque pixel, le coût de déplacement minimal pour s'y rendre à partir d'un point de départ, dans notre cas, un point d'intérêt. Cette matrice va servir dans l'élaboration du chemin de moindre coût. Pour cela, il faut utiliser l'algorithme **r.cost.points** issu de Grass GIS*.
+Dans un deuxième temps, il faut concevoir la matrice de coût cumulatif. Cette matrice sert à calculer pour chaque pixel, le coût de déplacement minimal pour s'y rendre à partir d'un point de départ, dans notre cas, un point de raccordement. Cette matrice va servir dans l'élaboration du chemin de moindre coût. Pour cela, il faut utiliser l'algorithme **r.cost.points** issu de GRASS GIS*.
 
 > *Cet algorithme se trouve dans la boîte à outils. Celle-ci se retrouve sous l'onglet **Traitement**. Il est possible que la boîte à outils ne s'y retrouve pas. Dans ce cas, il faut aller sous l'onglet **Extension** -> **Installer/gérer les extensions** et installer l'extension **Processing**. Suite à cela, la boîte à outils devraient se retrouver sous l'onglet **Traitement**.
 
 ![](https://i.imgur.com/b9YilWn.png)
 
 * La première boîte, **Unit cost layer**, doit contenir la matrice de potentialité obtenue suite à l'étape générale 3.   
-* La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point d'intérêt de départ.   
-* La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point d'intérêt d'arrivée.   
+* La deuxième boîte, **Start points**, doit contenir le fichier de forme avec le point de raccordement de départ.   
+* La troisième boîte, **Stop points**, doit contenir le fichier de forme avec le point de raccordement d'arrivée.   
 * Finalement, la boîte **Cumulative cost** doit contenir le chemin ainsi que le nom du fichier désiré en sortie.   
 
 Les autres options n'ont pas besoin d'être modifiées pour que le processus fonctionne convenablement. 
@@ -18,11 +18,11 @@ Les autres options n'ont pas besoin d'être modifiées pour que le processus fon
 ![](https://i.imgur.com/RxQL23W.png)
 
 # 4.3 Créer le chemin de moindre coût
-Dans un troisième temps, il faut calculer le chemin de moindre coût à partir de l'algorithme **Least cost paths** issu de **Saga GIS**. L'algorithme peut se trouver en allant dans la barre de recherche de la boîte à outils. Sa fonction est de calculer le chemin le moins coûteux avec la matrice de coût cumulatif entre les points de départ et d'arrivée.
+Dans un troisième temps, il faut calculer le chemin de moindre coût à partir de l'algorithme **Least cost paths** issu de **SAGA GIS**. L'algorithme peut se trouver en allant dans la barre de recherche de la boîte à outils. Sa fonction est de calculer le chemin le moins coûteux à partir de la matrice de coût cumulatif entre les points de départ et d'arrivée.
 
 ![](https://i.imgur.com/tkHTqmH.png)
 
-* La première boîte, **Source Point(s)**, doit contenir **uniquement le deuxième point**, soit le point d'arrivée. La raison est que la matrice du coût cumulatif commence à partir du point de départ, donc laisser le point de départ présent à l'étape du chemin de moindre coût ferait en sorte que l'algorithme choisirait le point de départ comme point d'arrivée puisque c'est le moins coûteux.
+* La première boîte, **Source Point(s)**, doit contenir **uniquement le deuxième point**, soit le point d'arrivée. La raison est que la matrice du coût cumulatif commence à partir du point de départ, donc laisser le point de départ présent à l'étape du chemin de moindre coût ferait en sorte que l'algorithme choisirait le point de départ comme point d'arrivée puisque ce serait le chemin le moins coûteux.
 * La deuxième boîte, **Accumulated cost**, doit contenir la matrice de coût cumulatif.
 * La dernière boîte, **Profile (lines)**, doit contenir le chemin et le nom du fichier de sortie désiré.
 

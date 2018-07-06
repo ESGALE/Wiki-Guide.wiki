@@ -63,7 +63,7 @@ Les points de raccordements ont été créés pour relier les nouveaux sentiers 
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
 ## 2.5 Prétraitements liés aux zones d’exclusions
-les zones d’exclusions regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude. <br>
+Les zones d’exclusions regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude. <br>
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
 ## 2.5 Autres données

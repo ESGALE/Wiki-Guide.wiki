@@ -43,7 +43,7 @@ Les données vectorielles du 4e inventaire écoforestier du Québec méridional 
 
 La donnée écoforestière peut être téléchargée sur le site du MFFP (Québec). <br>
 https://www.donneesquebec.ca/recherche/fr/dataset/carte-ecoforestiere-avec-perturbations <br>
-Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)
+Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf) <br>
 Considérant que le fichier de téléchargement est en format .gdb, vous pourrez l'ouvrir dans QGIS en suivant [ces étapes](https://gis.stackexchange.com/questions/26285/installing-file-geodatabase-gdb-support-in-qgis).
 
 ### Drainage

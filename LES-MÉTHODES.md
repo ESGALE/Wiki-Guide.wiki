@@ -42,8 +42,9 @@ Les données vectorielles du 4e inventaire écoforestier du Québec méridional 
 **Téléchargement des données** <br>
 
 La donnée écoforestière peut être téléchargée sur le site du MFFP (Québec). <br>
-https://www.donneesquebec.ca/recherche/fr/dataset/carte-ecoforestiere-avec-perturbations 
-Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
+https://www.donneesquebec.ca/recherche/fr/dataset/carte-ecoforestiere-avec-perturbations <br>
+Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)
+Considérant que le fichier de téléchargement est en format .gdb, vous pourrez l'ouvrir dans QGIS en suivant [ces étapes](https://gis.stackexchange.com/questions/26285/installing-file-geodatabase-gdb-support-in-qgis).
 
 ### Drainage
 Les données écoforestières vectorielles ont été converties en raster en ne conservant que le champ de classes de drainage « CL_DRAI » comme attribut. Les classes de drainage ont ensuite été regroupées en plusieurs états et les lacs ont été classifiés comme zone d’exclusion.<br>
@@ -54,14 +55,14 @@ Il fallait d'abord regrouper les polygones forestiers partageant des caractéris
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
   
 ## 2.5 Autres données
-Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation (Brisson, 2018). En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche (Brisson, 2018). Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci.
+Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation. En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche. Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci.
 
 **IRDA**   
-* On vérifie ce que l'IRDA offre pour le site d'étude. Les données vectorielles de l'IRDA sont payantes. Cependant, les données matricielles sont disponibles gratuitement. Pour ce faire, il faut téléchargée les données en format KML à l'adresse suivante:  [Téléchargement](https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/)   
+* On vérifie ce que l'IRDA offre pour le site d'étude. Les données vectorielles de l'IRDA sont payantes. Cependant, les données matricielles sont disponibles gratuitement. Pour ce faire, il faut télécharger les données en format KML à l'adresse suivante:  [Téléchargement](https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/)   
 * Le document expliquant les données se télécharge à l'adresse suivante : [Téléchargement](https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf)    
 
 **Milieux humides**   
-Les milieux humides sont des éléments qu'il faut considérer comme zone de à éviter. En premier lieu, il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici](http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195).
+Les milieux humides sont des éléments qu'il faut considérer comme zone d'exclusion. Il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici](http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195).
 
 ## 2.6 Site d'étude
 LSDE veut développer des sentiers dans la RNMV, qui compte plus de 6 900 ha, entre Sutton et Bolton. Avec plus de 20 km de sentiers ouverts au public depuis 2009 et qui rejoignent un réseau global de 135 km, le site est situé dans la région administrative de l’Estrie. Ce site, qui ne fait que 3,5 km², représente une petite portion de la RNMV. Cette réserve naturelle est le plus vaste territoire protégé en terres privées au Québec et s’étend sur presque 70 km² avec la protection récente du secteur Sutton par Conservation de la Nature Canada. Elle fait partie intégrante de la chaîne des Appalaches, qui part de la Gaspésie jusque dans l’Alabama aux États-Unis, s’étendant sur plus de 2 400 km de long. La RNMV forme un des segments des Appalaches, et forme un corridor important dans la région entre différents monts, dont certains des plus hauts sommets du sud du Québec tel que le mont Sutton à 950 m d’altitude.

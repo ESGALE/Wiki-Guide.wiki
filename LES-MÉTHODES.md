@@ -23,9 +23,12 @@ La planification de futurs sentiers pédestres nécessite plusieurs données gé
 
 ## 2.1 Prétraitements liés au MNT
 Un MNT, produit à l’aide de relevés LiDAR, a été employé à la base de plusieurs des analyses du projet. Ce MNT servait à produire une matrice d’intensité de la pente ainsi que les cours d’eau. <br>
+
 ### Pente
 Le premier traitement pour déterminer la pente a nécessité l’application d’un filtre de moyenne sur le MNT afin d’accroître son uniformité. Par la suite, le MNT a dû être converti en une matrice d’intensité de la pente. Cette conversion a été effectuée à l’aide de l’outil « Pente » du logiciel QGIS de façon à obtenir une matrice d’intensité de la pente en pourcentage. Les pentes ont ensuite été regroupées en états (tableau 6) et celles supérieures à 40% ont été catégorisées comme étant des contraintes. Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
-###Cours d'eau
+
+### Cours d'eau
+
 
 ## 2.1 Drainage
 Le drainage constitue un autre critère important pour la mise en place des sentiers. Parmi les données disponibles, les cartes écoforestières procurent le meilleur estimé spatial disponible. Les plus petits polygones d’informations sur le drainage dans une carte écoforestière possèdent une superficie de 4 ha (MFFP, 2015).

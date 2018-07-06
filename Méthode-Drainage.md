@@ -12,12 +12,11 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 ![](https://image.ibb.co/cLxcFS/New_Champ_Drain.png)
 > Création d'un nouveau champ
 
-* Par la suite, il faut mettre dans le champ **Drain** les valeurs suivantes afin de créer les 4 classes:<br><br>
+* Par la suite, il faut mettre dans le champ **Drain** les valeurs suivantes afin de créer les 3 classes:<br><br>
 `Les codes CL_DRAI 0-1-2 signifie un bon drainage --> 1`    
 `Les codes CL_DRAI 3-4 signifie un drainage correcte --> 2`    
 `Les codes CL_DRAI 5-6 signifie un drainage mauvais --> 3`    
-`Le code CO_TER **"EAU"** signifie de la présence d’eau --> 9`   
-* Prendre note que la valeur 9 est considérée comme étant interdite, car il s'agit d'un lac<br><br>
+<br>
 ![](https://image.ibb.co/hu2SFS/Champ_Drain_Vs_Cl_Drain.png)
 > Exemple de résultat suite à la manipulation
 

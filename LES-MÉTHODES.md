@@ -43,6 +43,7 @@ Les données vectorielles du 4e inventaire écoforestier du Québec méridional 
 
 La donnée écoforestière peut être téléchargée sur le site du MFFP (Québec). <br>
 https://www.donneesquebec.ca/recherche/fr/dataset/carte-ecoforestiere-avec-perturbations 
+Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
 
 ### Drainage
 Les données écoforestières vectorielles ont été converties en raster en ne conservant que le champ de classes de drainage « CL_DRAI » comme attribut. Les classes de drainage ont ensuite été regroupées en plusieurs états et les lacs ont été classifiés comme zone d’exclusion.<br>
@@ -51,39 +52,13 @@ Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](http
 ### Écotone
 Il fallait d'abord regrouper les polygones forestiers partageant des caractéristiques similaires pour le marcheur. Pour cela, un filtre dans la table attributaire était appliqué afin de regrouper les polygones en fonction du principal peuplement forestier. La première étape consistait à créer un nouveau champ de type texte avec seulement deux caractères. Il fallait ensuite remplir celui-ci avec les valeurs du champ « GR_ESS » (peuplement forestier). Seuls les deux premiers caractères ont été conservés. De cette manière, uniquement l’essence forestière principale se retrouvait transférée. La deuxième étape servait à unifier les polygones adjacents en effectuant un dissolve sur ce nouvel attribut. Pour terminer, la couche écoforestière a dû être convertie en lignes avec l’outil « Polygon to line » tout en lui appliquant une zone tampon de 5 m de rayon. <br>
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
+  
+## 2.5 Autres données
+Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation (Brisson, 2018). En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche (Brisson, 2018). Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci.
 
-
-## 2.1 Drainage
-Le drainage constitue un autre critère important pour la mise en place des sentiers. Parmi les données disponibles, les cartes écoforestières procurent le meilleur estimé spatial disponible. Les plus petits polygones d’informations sur le drainage dans une carte écoforestière possèdent une superficie de 4 ha (MFFP, 2015).
-
-Il est possible de déterminer les types de drainage qui se trouvent sur le site d'étude avec des données à références spatiales. Toutefois, dépendamment de l'emplacement du site d'étude, ce ne seront pas les mêmes données qui seront utilisées. En effet, l'IRDA propose des données très détaillées pour le drainage dans des sites agricoles. Cependant, en milieu forestier, les codes inclus dans les attributs des cartes écoforestière du 4e inventaire seront plus précis.    
-### Téléchargement des données
 **IRDA**   
 * On vérifie ce que l'IRDA offre pour le site d'étude. Les données vectorielles de l'IRDA sont payantes. Cependant, les données matricielles sont disponibles gratuitement. Pour ce faire, il faut téléchargée les données en format KML à l'adresse suivante:  [Téléchargement](https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/)   
 * Le document expliquant les données se télécharge à l'adresse suivante : [Téléchargement](https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf)    
-
-**Écoforestière**
-* Si les codes de l'IRDA n'offre pas une classification précise pour votre site d'étude, il faut alors se pencher sur les données présente dans la carte écoforestière. Les données peuvent être téléchargées à cette adresse. [Téléchargement](Ajouter l'adresse de la carte écoforestière).   
-
-## 2.2 Peuplements forestiers
-Il est aussi important pour le marcheur d’avoir une diversité de peuplement au cours de sa randonnée, pour la rendre plus intéressante. Grâce aux cartes écoforestières, il est possible de déterminer les zones de transitions entre les peuplements, soit les écotones dans la zone à l’étude.
-### Téléchargement des données
-Les données du 4e inventaire peuvent être téléchargée en format vectoriel ici: [Téléchargement](Ajouter l'adresse de la carte écoforestière).      
-Le document explicatif peut être retrouvé ici: [Téléchargement](https://www.mffp.gouv.qc.ca/forets/inventaire/pdf/norme-stratification.pdf)   
-
-## 2.3 Pentes
-Le critère le plus important pour l’aménagement de sentiers de randonnée pédestre est la pente. Le modèle numérique de terrain (MNT) constitue la donnée privilégiée pour estimer la pente. L’inclinaison de versant fournie par un MNT de résolution disponible par les cartes provinciales (20 m) n’apporte pas assez de précision pour l’utiliser efficacement. Beaucoup de détails importants pour l’aménagement des sentiers passent inaperçus à cette résolution. Dans notre cas, le MNT de la zone test avait une précision de 1 m horizontalement. Cette résolution fournit une précision suffisante pour détecter les variations sur le terrain (Bouroubi, 2018). 
-Afin de calculer les pentes pour le site d'étude, il est nécessaire de posséder une modèle numérique de terrain (MNT). Il peut être téléchargé à plusieurs endroits.
-### Téléchargement des données  
-
-**Canada Ouvert**   
-Le ministère de Ressources naturelles Canada offre des données MNT de haute précision avec la technologie LiDAR. Il existe à cet endroit un index en format KML afin de visualiser où sont les données disponibles. [Téléchargement](https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995)
-
-## 2.4 Proximité des cours d'eau
-La proximité des cours d’eau influence aussi l’établissement de corridors d’aménagement de sentier. Il est ainsi préférable d’aménager des chemins à proximité des cours d’eau permanents dans l’objectif d’offrir une expérience plus agréable au marcheur. Ces cours d’eau sont déterminés à l’aide du MNT.
-
-## 2.5 Autres données
-Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation (Brisson, 2018). En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche (Brisson, 2018). Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci.
 
 **Milieux humides**   
 Les milieux humides sont des éléments qu'il faut considérer comme zone de à éviter. En premier lieu, il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici](http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195).

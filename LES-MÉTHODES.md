@@ -67,16 +67,12 @@ Les zones d’exclusions regroupent les endroits où l’aménagement d’un sen
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
 ## 2.6 Autres données
-Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation. En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche. Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci. <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
-
-**IRDA**   
-* On vérifie ce que l'IRDA offre pour le site d'étude. Les données vectorielles de l'IRDA sont payantes. Cependant, les données matricielles sont disponibles gratuitement. Pour ce faire, il faut télécharger les données en format KML à l'adresse suivante:  [Téléchargement](https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/)   
-* Le document expliquant les données se télécharge à l'adresse suivante : [Téléchargement](https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf)    
-
 **Milieux humides**   
 Les milieux humides sont des éléments qu'il faut considérer comme zone d'exclusion. Il est possible de consulter les cartes de milieux humides de Canards illimités à l'adresse suivante: [ici](http://ducksunlimited.maps.arcgis.com/apps/MapTools/index.html?appid=77c2d088f93d44a1b2ef3edaf030ec30&extent=-77.5327,44.1868,-66.6563,48.9195).
 
+**IRDA**   
+Les cartes de l'IRDA peuvent fournir des détails intéressants sur les dépôts de surface et les types de sol tout dépendant de la localisation du site d'étude. Par contre, ces données en format shapefiles sont payantes. Cependant, les données matricielles sont disponibles gratuitement. Pour les récupérer, il faut télécharger les données en format KML ou PDF à l'adresse suivante:  [Téléchargement](https://www.irda.qc.ca/fr/outils-et-services/informations-sur-les-sols/etudes-pedologiques/feuillets-cartographiques/)   
+Le document expliquant les données se télécharge à l'adresse suivante : [Téléchargement](https://www.irda.qc.ca/assets/documents/Publications/documents/gagne-et-al-2013_rapport_classement_sols_mineraux_groupes_hydro.pdf)    
 
 # 3. Matrice de potentialité ![](https://i.imgur.com/kEwZA9r.png) 
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.

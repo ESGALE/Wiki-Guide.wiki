@@ -8,29 +8,25 @@ Sur cette page, l'ensemble des étapes à suivre seront détailé afin de créer
 
 3. Attribuer la valeur des codes CL_DRAI filtrées dans un nouveau champ de drainage. Le but de cette étape servira à faciliter la technique pour créer des rasters pour chaque classe de drainage. Ici, nous allons simuler qu'on désire avoir 4 classes de drainage.
 
-* Tout d'abord, créer un nouveau champ **Drain** dans la table attributaire (nombre entier).<br><br>
+* Tout d'abord, créer un nouveau champ **Drain** dans la table attributaire (nombre entier). <br><br>
 ![](https://image.ibb.co/cLxcFS/New_Champ_Drain.png)
 > Création d'un nouveau champ
 
 * Par la suite, il faut mettre dans le champ **Drain** les valeurs suivantes afin de créer les 3 classes:<br><br>
 `Les codes CL_DRAI 0-1-2 signifie un bon drainage --> 1`    
 `Les codes CL_DRAI 3-4 signifie un drainage correcte --> 2`    
-`Les codes CL_DRAI 5-6 signifie un drainage mauvais --> 3`    
-<br>
+`Les codes CL_DRAI 5-6 signifie un drainage mauvais --> 3`
+<br><br>
 ![](https://image.ibb.co/hu2SFS/Champ_Drain_Vs_Cl_Drain.png)
 > Exemple de résultat suite à la manipulation
 
 3. Faire une donnée matricielle avec la donnée vectorielle (Polygon to Raster) <br>
 * Pour ce faire, il faut utiliser l'outil "Rastériser" <br><br>
 ![](https://image.ibb.co/kBdsFS/Rasteriser.png) <br>
-* Dans l'outil, il faut le rastériser avec le champ **Drain**. <br><br>
- `Donne le RasterDrainage` <br>
-> **---------------------Intégrer l'image de Dominic-----------------------------**
+* Dans l'outil, il faut le rastériser avec le champ **Drain**. <br>
 
 4. Création des rasters pour chacun des types de drainage
 * Ouvrir l'outil **Raster Calculator**
-* Pour les valeurs interdites <br>
-`RasterDrainage => 9 Donne DrainageInterdit`
 * Pour les valeurs de drainage bon<br>
  `RasterDrainage = 1 Donne DrainageBon`
 * Pour les valeurs de drainage mésique<br>

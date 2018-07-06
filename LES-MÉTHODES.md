@@ -10,7 +10,7 @@ La méthodologie élaborée pour la mise en place de sentiers de randonnée péd
 
 ![](https://i.imgur.com/UFjfZng.jpg)
 
-# 1. Choix des facteurs environnementaux ![](https://i.imgur.com/kEwZA9r.png) 
+# 1. Détermination des choix des facteurs environnementaux ![](https://i.imgur.com/kEwZA9r.png) 
 Les facteurs environnementaux comportent des critères, des contraintes et des zones d’exclusions qui sont tous utiles à l’analyse. Pour débuter, les critères sont les facteurs environnementaux qui sont pondérés pour être pris en considération dans l’analyse multicritère. Ces critères fournissent un apport positif dans l’élaboration de la matrice de potentialité. Les contraintes représentent des éléments limitants, mais tout de même accessibles à l’aide d’une pondération fixe. Les contraintes sont aussi prises en compte dans le calcul de la potentialité et mis en relation avec les critères, mais selon une contribution négative. Enfin, les zones d’exclusion sont des zones à retirer de l’analyse où il n’est pas permis d’y installer un sentier.
 
 Le critère le plus important pour l’aménagement de sentiers de randonnée pédestre est la pente. Le modèle numérique de terrain (MNT) constitue la donnée privilégiée pour estimer la pente. L’inclinaison de versant fournie par un MNT de résolution disponible par les cartes provinciales (20 m) n’apporte pas assez de précision pour l’utiliser efficacement. Beaucoup de détails importants pour l’aménagement des sentiers passent inaperçus à cette résolution. Dans notre cas, le MNT de la zone test avait une précision de 1 m horizontalement. Cette résolution fournit une précision suffisante pour détecter les variations sur le terrain (Bouroubi, 2018). 
@@ -23,7 +23,7 @@ La proximité des cours d’eau influence aussi l’établissement de corridors 
 Il est aussi important de prendre en compte les facteurs pouvant limiter l'établissement de corridors de sentier potentiel. Parmi ceux-ci, on retrouve des contraintes physiques comme l’hydrographie et des contraintes écologiques telle que des zones de conservation (Brisson, 2018). En ce qui concerne l’hydrographie, les cours d’eau doivent être traversés par les corridors de sentiers pédestres le moins souvent possible afin de diminuer l’impact des marcheurs sur l’écosystème environnant. Dans notre cas, les zones de restrictions écologiques sur notre site d’étude regroupent les milieux humides, les habitats d’espèces à statut et les zones de recherche (Brisson, 2018). Il est important de localiser ces zones afin de limiter l'impact des sentiers sur celles-ci.
 
 
-# 2. Prétraitement des données ![](https://i.imgur.com/kEwZA9r.png) 
+# 2. Données et leurs prétraitements ![](https://i.imgur.com/kEwZA9r.png) 
 Tour d'abord, pour élaborer des corridors potentiel de sentier pédestre, il faut des données. Les données qui vont y être présentées sont majoritairement "ouverte". Voici donc une description des données offertes pour chacun des critères jugés important pour le projet.
 
 ## 2.1 Drainage
@@ -70,7 +70,7 @@ Les variables climatiques en 2017 dans la région de Sutton sont disponibles à 
 
 ![](https://i.imgur.com/Ib9DxJj.jpg)
 
-# 3. Modèle de potentialité ![](https://i.imgur.com/kEwZA9r.png) 
+# 3. Matrice de potentialité ![](https://i.imgur.com/kEwZA9r.png) 
 Une fois que les critères ont été déterminé, il faut maintenant les pondérer. Dans cette première section, la méthode AHP va être expliqué avec un exemple qui touche à l'élaboration d'un sentier.
 Deux grandes étapes doivent être complétées afin de délimiter les corridors potentiels. **La première** consiste à pondérer chaque facteur facilitant et contraintes avec un tableau AHP. **La deuxième** sert à créer une matrice de potentialité selon les critères définis plus tôt avec AHP. <br>
 
@@ -92,7 +92,7 @@ Intégrer texte du rapport
 ### 3.2.4 Les contraintes
 Intégrer texte du rapport
 
-# 4. Analyse du chemin de moindre coût ![](https://i.imgur.com/kEwZA9r.png) 
+# 4.Détermination des corridors potentiels ![](https://i.imgur.com/kEwZA9r.png) 
 Cette partie consiste à faire des itérations de chemins de moindre coût entre des points d'intérêts à partir de la matrice de potentialité générée précédemment. Cette étape peut être longue et complexe lorsque faite manuellement. C'est pourquoi celle-ci est comprise dans un plugin. Pour les besoins de l'exercice, la méthode manuelle et automatisée seront présentées.
 
 Allez sur le lien suivant pour voir le processus complet, étape par étape [ici](https://github.com/ESGALE/Wiki-Guide/wiki/M%C3%A9thode-Analyse-de-moindre-co%C3%BBt).

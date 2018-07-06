@@ -22,7 +22,12 @@ La détermination des [critères](https://github.com/ESGALE/Wiki-Guide/wiki/D%C3
 La planification de futurs sentiers pédestres nécessite plusieurs données géospatiales de différentes sources. La méthodologie nécessite un MNT LiDAR, des cartes écoforestières du 4e inventaire en format vectoriel, une zone d’étude en format vectoriel ainsi que des points d’intérêts. Ces derniers peuvent être identifiés durant des prospections sur le terrain. De plus, les zones d’exclusion doivent eux aussi être en format vectoriel.
 
 ## 2.1 Prétraitements liés au MNT
-Un MNT, produit à l’aide de relevés LiDAR, a été employé à la base de plusieurs des analyses du projet. Ce MNT servait à produire une matrice d’intensité de la pente ainsi que les cours d’eau. <br>
+Un MNT, produit à l’aide de relevés LiDAR, a été employé à la base de plusieurs des analyses du projet. Ce MNT servait à produire une matrice d’intensité de la pente ainsi que les cours d’eau. <br> 
+**Téléchargement des données** <br>
+Les MNT LiDAR peuvent être téléchargés gratuitement depuis différentes sources. <br>
+Fédéral : https://ouvert.canada.ca/data/fr/dataset/957782bf-847c-4644-a757-e383c0057995 
+Provincial (Québec) : https://www.donneesquebec.ca/recherche/fr/dataset/produits-derives-de-base-du-lidar 
+
 
 ### Pente
 Le premier traitement pour déterminer la pente a nécessité l’application d’un filtre de moyenne sur le MNT afin d’accroître son uniformité. Par la suite, le MNT a dû être converti en une matrice d’intensité de la pente. Cette conversion a été effectuée à l’aide de l’outil « Pente » du logiciel QGIS de façon à obtenir une matrice d’intensité de la pente en pourcentage. Les pentes ont ensuite été regroupées en états (tableau 6) et celles supérieures à 40% ont été catégorisées comme étant des contraintes. <br> Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>

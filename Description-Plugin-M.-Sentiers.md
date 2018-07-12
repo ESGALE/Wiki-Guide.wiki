@@ -3,7 +3,7 @@ L'entièreté du plugin (M. Sentiers) offert sur notre page [GitHub](https://git
 
 Le but de M. Sentiers est d'automatiser certaines manipulations afin de faciliter le travail de l'utilisateur pour arriver au résultat final, soit l'obtention de corridors potentiels pour élaborer des sentiers pédestres. ESGALE sait que les personnes qui utiliseront M. Sentiers ne seront pas toujours des experts en géomatique. C'est pour cette raison qu'une section complète a été créée sur le Wiki afin d'expliquer le fonctionnement de M. Sentiers. Cette extension se décompose en quatre onglets principaux, représentant les grandes étapes de la méthodologie.<br>
 
-Voici la [vidéo](https://youtu.be/sE84gmGkck4) qui explique le fonctionnement de M. Sentiers. <br>
+Voici la [vidéo](https://youtu.be/knHgJJ3xYCw) qui explique le fonctionnement de M. Sentiers. <br>
 
 # ![](https://i.imgur.com/kEwZA9r.png) Trucs et astuces
 

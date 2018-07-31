@@ -62,8 +62,7 @@ Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <
 Les points de raccordements ont été créés pour relier les nouveaux sentiers à ceux qui sont déjà existants et pour diriger ceux qui seront générés. Ces points sont ciblés selon les besoins de l’utilisateur. Ils sont définis exclusivement pour l’analyse de moindre coût. Ceux-ci peuvent être créés ou bien provenir de la liste des points d’intérêts existants.
 
 ## 2.5 Prétraitements liés aux zones d’exclusions
-Les zones d’exclusions regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude. <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
+Les zones d’exclusions regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude. Les différents polygones doivent être unis dans une même couche.
 
 ## 2.6 Autres données
 **Milieux humides**   

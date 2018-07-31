@@ -71,6 +71,11 @@ Il faut ensuite classer les ordres obtenus de façon à pouvoir les employer com
  
 On veut limiter le nombre de sentiers qui traversent les cours d’eau et leurs zones inondables. Ainsi, une zone tampon de 10 m s’applique sur les cours d’eau permanents et de 5 m pour les cours d’eau intermittents. Aussi, on doit rajouter une zone tampon de 5 m supplémentaire à la zone tampon de 10 m sur la couche des cours d’eau permanents. Cette dernière zone sera considérée comme favorable pour la potentialité.
 
+Le bouton Généer cours d'eau créé trois rasters:
+<br>
+* [C_Cour_deau_intermittent](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#c_cour_deau_intermittent) <br>
+* [C_Cour_deau_permanent](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#c_cour_deau_permanent) <br>
+* [P_Bon_Cour_deau_permanent ](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#p_bon_cour_deau_permanent-) <br>
 
 ## Pente<br>
 L'onglet pente permet à l'utilisateur de générer des matrices de pentes en pourcentage à partir du MNT fourni dans l'onglet paramètres généraux. <br>

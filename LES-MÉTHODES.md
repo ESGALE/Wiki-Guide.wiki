@@ -59,8 +59,7 @@ Afin de favoriser le passage près des points d’intérêts, une zone tampon de
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
 ## 2.4 Prétraitements liés aux points de raccordements
-Les points de raccordements ont été créés pour relier les nouveaux sentiers à ceux qui sont déjà existants et pour diriger ceux qui seront générés. Ces points sont ciblés selon les besoins de l’utilisateur. Ils sont définis exclusivement pour l’analyse de moindre coût. Ceux-ci peuvent être créés ou bien provenir de la liste des points d’intérêts existants. Dans cette zone d’étude, sept points de raccordements, dont cinq points ont été créés et deux provenant de points d’intérêts, ont été nécessaires pour l’analyse du chemin de moindre coût.  <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
+Les points de raccordements ont été créés pour relier les nouveaux sentiers à ceux qui sont déjà existants et pour diriger ceux qui seront générés. Ces points sont ciblés selon les besoins de l’utilisateur. Ils sont définis exclusivement pour l’analyse de moindre coût. Ceux-ci peuvent être créés ou bien provenir de la liste des points d’intérêts existants.
 
 ## 2.5 Prétraitements liés aux zones d’exclusions
 Les zones d’exclusions regroupent les endroits où l’aménagement d’un sentier de randonnée pédestre doit être évité à tout prix. Elles contiennent les lacs, les milieux humides et les habitats d’espèce à statut. Ces données proviennent habituellement des gestionnaires de la zone d’étude. <br>

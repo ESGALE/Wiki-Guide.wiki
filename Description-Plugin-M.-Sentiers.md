@@ -40,7 +40,7 @@ La donnée insérée ici doit être un modèle numérique de terrain (MNT). ESGA
 <br> Pour plus d’information sure où trouver les données, cliquez sur ce  [lien](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#21-pr%C3%A9traitements-li%C3%A9s-au-mnt). <br>
 
 ### Couche écoforestière<br>
-La donnée insérée ici doit être une la donnée vectorielle de la carte écoforestière du 4e inventaire. 
+La donnée insérée ici doit être une la donnée vectorielle de la carte écoforestière du 4e inventaire.<br> Pour plus d’information sure où trouver les données, cliquez sur ce  [lien](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#22-pr%C3%A9traitements-li%C3%A9s-%C3%A0-la-donn%C3%A9e-%C3%A9coforesti%C3%A8re). <br>
 
 ### Zone d'étude<br>
 La donnée insérée ici doit être le polygone délimitant la zone d'étude en format vectoriel. Fait important, le polygone ne doit pas comporter de trou "donut hole". <br>

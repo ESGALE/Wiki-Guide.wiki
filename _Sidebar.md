@@ -6,7 +6,7 @@
 * [Méthodologie](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)<br>
    * [Critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#1-d%C3%A9termination-des-facteurs-environnementaux-)<br>
    * [Prétraitement](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#2-donn%C3%A9es-et-leurs-pr%C3%A9traitements-)<br>
-   * [Modèle de potentialité](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-mod%C3%A8le-de-potentialit%C3%A9-)<br>
+   * [Modèle de potentialité](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-matrice-de-potentialit%C3%A9-)<br>
    * [Analyse de moindre coût](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4d%C3%A9termination-des-corridors-potentiels-)<br>
 * [Les résultats attendus](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus)<br>
 

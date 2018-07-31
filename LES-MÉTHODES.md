@@ -38,7 +38,7 @@ La première étape de ce prétraitement consistait à lisser les trous et les p
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
 ## 2.2 Prétraitements liés à la donnée écoforestière
-Les données vectorielles du 4e inventaire écoforestier du Québec méridional ont été utilisées en raison de la quantité importante d’informations fournies. Un total de quatre feuillets cartographiques étaient nécessaires afin de couvrir cette zone d’étude (31H01NO, 31H01SO, 31H02NE et 31H02SE). Ces feuillets se devaient donc d’être combinés. Seuls les classes de drainage et les groupes d’essences ont été utilisés. Le premier prétraitement consistait à créer des états de drainage. Le deuxième prétraitement nécessitait de déterminer l'emplacement des écotones. <br><br>
+Les données vectorielles du 4e inventaire écoforestier du Québec méridional ont été utilisées en raison de la quantité importante d’informations fournies. Si plusieurs feuillets cartographiques couvre la zone d'étude, il faudra les merger. Seuls les classes de drainage et les groupes d’essences ont été utilisés. Le premier prétraitement consistait à créer des états de drainage. Le deuxième prétraitement nécessitait de déterminer l'emplacement des écotones. <br><br>
 **Téléchargement des données** <br>
 
 La donnée écoforestière peut être téléchargée sur le site du MFFP (Québec). <br>

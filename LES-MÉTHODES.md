@@ -76,7 +76,7 @@ Le document expliquant les données se télécharge à l'adresse suivante : [Té
 Trois grandes étapes doivent être complétées afin de délimiter les corridors potentiels. La première consiste à pondérer chaque critère avec la MAMC AHP. La deuxième a pour objectif d’attribuer une valeur fixe pour les contraintes. La troisième sert à créer une matrice de potentialité en combinant les critères et les contraintes puis en enlevant les zones d’exclusions. <br>
 
 ## 3.1 Pondération des critères
-Afin de pondérer les neuf critères, la MAMC AHP a été utilisée. Pour y arriver, une série d’étapes doit être réalisée afin d’obtenir le poids de chacun des critères. Tout d’abord, les critères doivent été regroupés dans la matrice originale (tableau 8). Cette matrice permet de faire une comparaison par paires pour chacun des critères en évaluant leur priorité. La priorité correspond au degré d’importance attribué par l’utilisateur, d’un critère par rapport à un autre. <br>
+Afin de pondérer les neuf critères, la MAMC AHP a été utilisée. Pour y arriver, une série d’étapes doit être réalisée afin d’obtenir le poids de chacun des critères. Tout d’abord, les critères doivent été regroupés dans la matrice originale. Cette matrice permet de faire une comparaison par paires pour chacun des critères en évaluant leur priorité. La priorité correspond au degré d’importance attribué par l’utilisateur, d’un critère par rapport à un autre. <br>
 Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process))
 
 ## 3.2 Pondération des contraintes

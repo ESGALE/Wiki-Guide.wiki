@@ -13,6 +13,9 @@ Une interface interactive a été programmée (barre de progression et affichage
 ### Modifier l'affichage de la matrice de potentialité
 Afin d'afficher un beau résultat pour la matrice de potentialité finale sur QGIS, l'utilisateur devra jouer avec les paramètres d'affichage. Pour cela, une série de manipulations devront être faites. Pour plus d'informations, veuillez cliquer sur ce [lien](https://github.com/ESGALE/Wiki-Guide/wiki/Affichage-matrice-de-potentialit%C3%A9).
 
+### Projection
+Il est primordial que toutes les couches employer au cours de l'utilisation de ce plugin partagent la même projection. De plus, le projet dans QGIS devrait aussi partager cette même projection.
+
 ### Gestion des caractères spéciaux
 Pour s’assurer de ne pas causer de problème dans la méthodologie, il est très fortement recommandé d’utiliser des noms sans caractère particulier (ex : espace, accent, caractères spéciaux). Certains traitements ne supportent pas ces caractères de sorte qu’ils vont échouer à coup sûr. Nous vous suggérons de remplacer vos espaces par des _ dans l’éventualité où vous désirez distinguer des mots.
 

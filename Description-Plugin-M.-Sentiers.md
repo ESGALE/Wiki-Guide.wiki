@@ -37,6 +37,7 @@ Exemples de chemin pour trouver le dossier AppData :
 ![](https://i.imgur.com/x7mS6zT.png)<br>
 ### MNT<br>
 La donnée insérée ici doit être un modèle numérique de terrain (MNT). ESGALE vous suggère d'utiliser un MNT d'une précision d'au minimum un mètre par pixel, pour avoir de meilleurs résultats.
+<br> Pour plus d’information sure où trouver les données, cliquez sur ce  [lien](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#21-pr%C3%A9traitements-li%C3%A9s-au-mnt). <br>
 
 ### Couche écoforestière<br>
 La donnée insérée ici doit être une la donnée vectorielle de la carte écoforestière du 4e inventaire. 

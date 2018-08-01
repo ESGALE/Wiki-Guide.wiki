@@ -147,6 +147,7 @@ La première étape sert à déterminer le nombre de critère qui va être pond�
 ![](https://i.imgur.com/8w7DIhW.png) <br>
 
 Cet onglet permet d'appliquer la logique de comparaison par paire que la méthode d'analyse multicritère AHP permet de faire. Pour plus d'informations sur le fonctionnement de AHP [cliquez ici](https://github.com/ESGALE/Wiki-Guide/wiki/AHP-(Analytic-Hierarchy-Process)). <br>
+
 ### Le fonctionnement du plugin
 Pour compléter la matrice AHP, l'utilisateur doit uniquement écrire des valeurs dans les cases blanches de la matrice. Les valeurs acceptées sont des chiffres entiers entre 1 et 9 ou des fractions entre 1/2 et 1/9. Si des valeurs négatives doivent être inscrites, par exemple le cas de la pente semi favorable face à la pente favorable dans l'exemple, l'utilisateur doit utiliser une fraction, dans ce cas-ci **1/4**. Les symboles et les lettres ne sont pas acceptés par le plugin. <br>
 
@@ -154,6 +155,7 @@ Pour compléter la matrice AHP, l'utilisateur doit uniquement écrire des valeur
 ![](https://i.imgur.com/ZOY6Zoh.png) <br>
 
 Sur cet onglet, l'utilisateur a la possibilité d'ajouter des rasters afin de les unir en un seul raster. Pour cela, l'utilisateur doit déterminer le nombre de contraintes qu'il possède. Dans la première colonne, il doit écrire un poids qui va être attribué au raster correspondant. Habituellement, les valeurs se retrouvent dans un intervalle entre 500 et 1250. <br>
+Pour plus d'informations sur le poids des contraintes [cliquez ici](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#32-pond%C3%A9ration-des-contraintes). <br>
 
 ## Matrice de potentialité
 ![](https://i.imgur.com/SXlwg0w.png) <br>

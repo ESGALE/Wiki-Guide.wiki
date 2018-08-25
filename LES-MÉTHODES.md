@@ -51,7 +51,6 @@ Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](http
 
 ### Écotone
 Il fallait d'abord regrouper les polygones forestiers partageant des caractéristiques similaires pour le marcheur. Pour cela, un filtre dans la table attributaire était appliqué afin de regrouper les polygones en fonction du principal peuplement forestier. La première étape consistait à créer un nouveau champ de type texte avec seulement deux caractères. Il fallait ensuite remplir celui-ci avec les valeurs du champ « GR_ESS » (peuplement forestier). Seuls les deux premiers caractères ont été conservés. De cette manière, uniquement l’essence forestière principale se retrouvait transférée. La deuxième étape servait à unifier les polygones adjacents en effectuant un dissolve sur ce nouvel attribut. Pour terminer, la couche écoforestière a dû être convertie en lignes avec l’outil « Polygon to line » tout en lui appliquant une zone tampon de 5 m de rayon. <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
 ## 2.3 Prétraitements liés aux points d’intérêts
 Afin de favoriser le passage près des points d’intérêts, une zone tampon de 100 m peut être placée autour de chacun d’entre eux. Les points d’intérêts peuvent regrouper des points de vue, des structures naturelles impressionnantes, des falaises, des chutes d’eau, etc. <br>

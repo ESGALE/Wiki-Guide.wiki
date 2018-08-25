@@ -81,7 +81,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 # ![](https://i.imgur.com/kEwZA9r.png) Pondération
 ## Poids contraintes
 ### C_contrainteFin <br>
-![](https://i.imgur.com/PMeo1XB.png) <br><br>
+![](blob:https://imgur.com/e9b01886-4dd0-4cc7-bac2-a97d920bd390) <br><br>
 
 
 ## Matrice potentialité

@@ -166,6 +166,8 @@ Le bouton **"Générer les contraintes"** crée un raster : <br>
 Les critères entrés dans l'onglet "Choix des critères" sont affichés avec leurs valeurs correspondantes. Une couleur de fond est affichée en fonction du résultat. Si les cases sont vertes, cela signifie que le CR (Ratio de cohérence) est inférieur à 10% (0,10), soit la valeur seuil de la méthode AHP. Si les cases sont rouges, cela signifie que la pondération des critères ne suit pas un ordre logique. L'utilisateur doit donc changer la pondération des critères dans l'onglet "Pondération des critères".<br>
 Une fois que le CR est inférieur à 10%, l'utilisateur peut ajouter un raster de **zone d'exclusion**. Cette couche sert de masque sur la matrice de potentialité où les pixels vont avoir des valeurs null. De plus, l'utilisateur peut ajouter un raster de **zone de contrainte**. Ce raster est créé dans l'onglet "Poids des contraintes". 
 <br>
+Le bouton **"Attribuer les poids aux critères"** crée un raster : <br>
+* [MatricePotentialiteFin](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#matrice-potentialit%C3%A9) <br> 
 
 # ![](https://i.imgur.com/kEwZA9r.png) Génération des corridors <br>
 ## Création des corridors

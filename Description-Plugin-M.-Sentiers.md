@@ -134,7 +134,8 @@ Le bouton **"[Générer les points d'intérêts](https://github.com/ESGALE/Wiki-
 * [P_pts_interet](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#points-dint%C3%A9r%C3%AAts) <br>
 
 ## Zone d'exclusion
-
+Le bouton **"Générer les zones d'exclusion"** crée un raster : <br>
+* [E_zone_exlusion](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#zone-dexclusion) <br> 
 
 # ![](https://i.imgur.com/kEwZA9r.png) Pondération
 

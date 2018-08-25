@@ -54,7 +54,6 @@ Il fallait d'abord regrouper les polygones forestiers partageant des caractéris
 
 ## 2.3 Prétraitements liés aux points d’intérêts
 Afin de favoriser le passage près des points d’intérêts, une zone tampon de 100 m peut être placée autour de chacun d’entre eux. Les points d’intérêts peuvent regrouper des points de vue, des structures naturelles impressionnantes, des falaises, des chutes d’eau, etc. <br>
-Pour plus d’information sur la façon de procéder, cliquez sur ce [lien](). <br>
 
 ## 2.4 Prétraitements liés aux points de raccordements
 Les points de raccordements ont été créés pour relier les nouveaux sentiers à ceux qui sont déjà existants et pour diriger ceux qui seront générés. Ces points sont ciblés selon les besoins de l’utilisateur. Ils sont définis exclusivement pour l’analyse de moindre coût. Ceux-ci peuvent être créés ou bien provenir de la liste des points d’intérêts existants.

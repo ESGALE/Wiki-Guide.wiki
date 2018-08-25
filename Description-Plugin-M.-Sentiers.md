@@ -156,6 +156,8 @@ Pour compléter la matrice AHP, l'utilisateur doit uniquement écrire des valeur
 
 Sur cet onglet, l'utilisateur a la possibilité d'ajouter des rasters afin de les unir en un seul raster. Pour cela, l'utilisateur doit déterminer le nombre de contraintes qu'il possède. Dans la première colonne, il doit écrire un poids qui va être attribué au raster correspondant. Habituellement, les valeurs se retrouvent dans un intervalle entre 500 et 1250. <br>
 Pour plus d'informations sur le poids des contraintes [cliquez ici](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#32-pond%C3%A9ration-des-contraintes). <br>
+Le bouton **"[Générer les contraintes]"** crée un raster : <br>
+* [C_contrainteFin](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#c_contraintefin-) <br> 
 
 ## Matrice de potentialité
 ![](https://i.imgur.com/SXlwg0w.png) <br>

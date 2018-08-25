@@ -91,9 +91,9 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 # ![](https://i.imgur.com/kEwZA9r.png) Génération corridors
 ## Création des corridors
-### corridorMerge <br>
+### [nom du Point de départ]vers[nom du Point d'arrivée]I[nombre d'itération]L[largeur des corridors].shp<br>
 ![](https://i.imgur.com/mE9s9FX.png)
 
 ## Hiérarchisation des corridors
-### corridorMerge <br>
+### Score_sum<br>
 ![](https://i.imgur.com/zous2c8.png)

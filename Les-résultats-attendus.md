@@ -74,7 +74,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 ## Zone d'exclusion
 ### E_zone_exlusion <br>
-![]() <br><br>
+![](https://i.imgur.com/JpmXlOy.png) <br><br>
 
 
 

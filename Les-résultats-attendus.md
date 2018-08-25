@@ -86,7 +86,7 @@ Selon l'image présentée sur la page du Wiki, voici ce à quoi devrait ressembl
 
 ## Matrice potentialité
 ### MatricePotentialiteFin <br>
-![](https://i.imgur.com/aVCjZGd.png) <br><br>
+![](https://i.imgur.com/EWOVych.png) <br><br>
 
 
 # ![](https://i.imgur.com/kEwZA9r.png) Génération corridors

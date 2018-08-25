@@ -134,7 +134,9 @@ Le bouton **"[Générer les points d'intérêts](https://github.com/ESGALE/Wiki-
 * [P_pts_interet](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#points-dint%C3%A9r%C3%AAts) <br>
 
 ## Zone d'exclusion
-Les zones d’exclusion peuvent être générées de trois façons. La première utilise la carte écoforestière afin de convertir les polygones de l’hydrographie en zone d’exclusion. Cette option est sélectionnée par défaut. La deuxième utilise le même principe que la génération des contraintes liées aux pentes de l’onglet **"[ pente]( https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers#pente)"**. La troisième façon permet de mettre en comment plusieurs SHP de polygone des zones à exclure. Plusieurs fonctions peuvent être utilisées à la fois. De plus, tout ce qui n’est pas dans le polygone de la zone d’étude est automatiquement considéré comme exclu.  <br>
+![](https://i.imgur.com/Nlikgzz.png) <br>
+
+Les zones d’exclusion peuvent être générées de trois façons. La première utilise la carte écoforestière afin de convertir les polygones de l’hydrographie en zone d’exclusion. Cette option est sélectionnée par défaut. La deuxième utilise le même principe que la génération des contraintes liées aux pentes de l’onglet **"[Pente]( https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers#pente)"**. La troisième façon permet de mettre en comment plusieurs SHP de polygone des zones à exclure. Plusieurs fonctions peuvent être utilisées à la fois. De plus, tout ce qui n’est pas dans le polygone de la zone d’étude est automatiquement considéré comme exclu.  <br>
 Le bouton **"Générer les zones d'exclusion"** crée un raster : <br>
 * [E_zone_exlusion](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus#zone-dexclusion) <br> 
 
